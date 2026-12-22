@@ -54,7 +54,7 @@ Every day has 10 reels: **3 Plan A** (animated Hindi stories), **5 Plan B** (tem
 Same tool, 18 to 25 seconds, 6 or 7 scenes: a character with a real business problem, three simple steps, a happy ending, the end card "Order: Link in bio 👇". Over a week use website about 7 times, app 4, game 3.
 
 ## Plan B
-12 to 17 seconds. `clips/` holds the footage: NAME-hero (opening), NAME-play (the interactive part), NAME-shop (products). Look at a clip before you write about it, and only claim what it shows.
+12 to 17 seconds. `clips/` holds the footage: NAME-hero (opening), NAME-play (the interactive part), NAME-shop (products). Look at a clip before you write about it, and only claim what it shows. Good ones without photos: streetwear-brand, custom-shoe-studio, sofa-showroom, modern-furniture-store, speaker-showroom, luxury-fashion-runway (3D objects that turn), digital-banking-website, personal-portfolio, beauty-salon-website (cards that flip). Do not use burger-experience.
 ```json
 {"title":"..","bpm":132,"style":"phonk","seed":7,"key":0,"theme":["#14060a","#8c1020","#ff4a4a"],
  "hook":"Is website ka|*engine* start|hota hai 🔊",
