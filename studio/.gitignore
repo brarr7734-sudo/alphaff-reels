@@ -1,0 +1,12 @@
+out/
+cache/
+cf/
+cf30/
+kokoro-multi-lang-v1_0
+node_modules
+__pycache__/
+*.log
+story_data.js
+show_data.js
+t.jpg
+k.tar.bz2

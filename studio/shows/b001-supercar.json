@@ -1,0 +1,33 @@
+{
+"title": "Supercar showroom",
+"bpm": 132,
+"style": "phonk",
+"seed": 2,
+"theme": [
+"#14060a",
+"#8c1020",
+"#ff4a4a"
+],
+"hook": "Is website ka|*engine* start|hota hai 🔊",
+"shots": [
+{
+"clip": "supercar-showroom-hero",
+"beats": 5,
+"head": "Car showroom|*website*",
+"tag": "Real photos"
+},
+{
+"clip": "supercar-showroom-play",
+"beats": 8,
+"speed": 1.0,
+"head": "START dabao,|*engine* chalu",
+"tag": "Rev meter bhi"
+},
+{
+"clip": "supercar-showroom-shop",
+"beats": 6,
+"head": "Har car ka|*showcase*",
+"tag": "Scroll karo"
+}
+]
+}

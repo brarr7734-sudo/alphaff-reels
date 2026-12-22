@@ -1,0 +1,9 @@
+{"title":"Website banwani hai","scenes":[
+{"set":"shop","cam":"close","music":"beat","setOpts":{"sign":"AAPKI DUKAAN"},"chars":[{"who":"harjeet","at":"C","mood":"think","act":"chin"}],"line":{"who":"harjeet","text":"वेबसाइट बनवानी है, पर कहाँ से?","cap":"*Website* banwani hai,|par kahan se? 🤔"}},
+{"set":"studio","cam":"mid","chars":[{"who":"rahul","at":"C","mood":"happy","act":"pointcam","enter":"drop"}],"line":{"who":"rahul","text":"अल्फ़ा एफ़ एफ़ डॉट इन पर आओ! बस तीन स्टेप!","cap":"*alphaff.in* par aao!|Bas *3 step!*"},"fx":[["thud",0.3]],"flash":0.7},
+{"set":"studio","cam":"wide","chars":[{"who":"rahul","at":"C"}],"overlay":{"type":"site","page":"website","head":"1. Apna *idea* batao"},"line":{"who":"promo","text":"पहला, वेबसाइट खोलो और अपना आइडिया लिखो।","cap":""},"post":0.4},
+{"set":"studio","cam":"wide","chars":[{"who":"rahul","at":"C"}],"overlay":{"type":"text","head":"2. *Price* tay karo","emoji":"💬","title":"WhatsApp par|baat","sub":"Kaam shuru hone se pehle fixed price"},"line":{"who":"promo","text":"दूसरा, व्हाट्सएप पर कीमत तय करो और पेमेंट करो।","cap":""}},
+{"set":"studio","cam":"wide","chars":[{"who":"rahul","at":"C"}],"overlay":{"type":"clip","clip":"restaurant-website-hero","head":"3. *7 din* mein ready"},"line":{"who":"promo","text":"तीसरा, सात दिन में आपकी वेबसाइट तैयार।","cap":""},"post":0.4},
+{"set":"shop","cam":"mid","music":"win","setOpts":{"sign":"AAPKI DUKAAN"},"chars":[{"who":"harjeet","at":"C","mood":"love","act":"celebrate"}],"line":{"who":"harjeet","text":"ओए होए! ये तो कमाल हो गया!","cap":"Oye hoye! Ye to *kamaal* ho gaya! 🔥"},"fx":[["sparkle",0.2]]},
+{"set":"studio","cam":"title","music":"win","chars":[{"who":"rahul","at":"C","mood":"happy","act":"pointdown"}],"overlay":{"type":"cta","title":"Apni website|*banwao*","price":"Order: Link in bio 👇"},"line":{"who":"promo","text":"आज ही ऑर्डर करो। लिंक बायो में है!"},"post":0.9,"flash":0.7}
+]}

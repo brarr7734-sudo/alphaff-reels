@@ -1,0 +1,34 @@
+{
+"title": "Coaching website",
+"bpm": 140,
+"style": "trap",
+"seed": 4,
+"theme": [
+"#070d2a",
+"#2B55FF",
+"#ffb347"
+],
+"hook": "Coaching centre|ki website *itni*|cool? 📚",
+"shots": [
+{
+"clip": "education-platform-hero",
+"beats": 6,
+"head": "Students ko|*yaad* rahegi",
+"tag": "Hindi + English"
+},
+{
+"clip": "education-platform-play",
+"beats": 9,
+"from": 6.0,
+"speed": 1.25,
+"head": "Lamp on,|*kitaab* kholo",
+"tag": "Tap karke dekho"
+},
+{
+"clip": "education-platform-shop",
+"beats": 7,
+"head": "Courses,|*fees* ke saath",
+"tag": "Add to bag"
+}
+]
+}

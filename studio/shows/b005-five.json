@@ -1,0 +1,44 @@
+{
+"title": "5 dhande 5 websites",
+"bpm": 124,
+"style": "house",
+"seed": 5,
+"theme": [
+"#0a0820",
+"#5a2bff",
+"#ffd23f"
+],
+"hookSize": 132,
+"hook": "5 business.|5 websites.|*₹99* each 🤯",
+"shots": [
+{
+"clip": "supercar-showroom-play",
+"beats": 5,
+"from": 0.3,
+"head": "1. Car *showroom*"
+},
+{
+"clip": "restaurant-website-play",
+"beats": 5,
+"from": 0.8,
+"head": "2. *Restaurant*"
+},
+{
+"clip": "lighting-showroom-play",
+"beats": 5,
+"from": 0.5,
+"head": "3. *Light* shop"
+},
+{
+"clip": "education-platform-play",
+"beats": 5,
+"from": 7.8,
+"head": "4. *Coaching*"
+},
+{
+"clip": "coffee-brand-website-hero",
+"beats": 5,
+"head": "5. *Cafe*"
+}
+]
+}

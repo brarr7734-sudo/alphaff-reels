@@ -1,0 +1,32 @@
+{
+"title": "Restaurant menu",
+"bpm": 96,
+"style": "bhangra",
+"seed": 1,
+"theme": [
+"#140d06",
+"#8a4b12",
+"#ffb84a"
+],
+"hook": "Menu card|ab *kitaab*|ki tarah 📖",
+"shots": [
+{
+"clip": "restaurant-website-hero",
+"beats": 4,
+"head": "Restaurant ki|*website*",
+"tag": "Phone par perfect"
+},
+{
+"clip": "restaurant-website-play",
+"beats": 5,
+"head": "Lamp on karo,|*menu* kholo",
+"tag": "Tap karke dekho"
+},
+{
+"clip": "restaurant-website-shop",
+"beats": 5,
+"head": "Har dish|*price* ke saath",
+"tag": "Add to bag"
+}
+]
+}

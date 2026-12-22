@@ -1,0 +1,32 @@
+{
+"title": "Cafe website",
+"bpm": 84,
+"style": "lofi",
+"seed": 3,
+"theme": [
+"#1a0f0a",
+"#7a3b1c",
+"#f0a35e"
+],
+"hook": "Aisi cafe|website *kabhi*|dekhi hai? ☕",
+"shots": [
+{
+"clip": "coffee-brand-website-hero",
+"beats": 4,
+"head": "Cafe ke liye|*premium* look",
+"tag": "Real photos"
+},
+{
+"clip": "coffee-brand-website-play",
+"beats": 4,
+"head": "Tap karo,|*bhaap* uthegi",
+"tag": "Live effect"
+},
+{
+"clip": "coffee-brand-website-shop",
+"beats": 4,
+"head": "Poora menu|*ek scroll* mein",
+"tag": "Add to bag"
+}
+]
+}
