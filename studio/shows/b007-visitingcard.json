@@ -1,0 +1,38 @@
+{
+ "title": "Visiting card website",
+ "bpm": 140,
+ "style": "trap",
+ "seed": 21,
+ "key": 2,
+ "hookBeats": 3,
+ "theme": [
+  "#050a24",
+  "#1a34d6",
+  "#6fa0ff"
+ ],
+ "hook": "Visiting card|*phenk do* 🗑️",
+ "shots": [
+  {
+   "clip": "personal-portfolio-play",
+   "beats": 8,
+   "head": "Tap karo,|card *palatta* hai",
+   "tag": "Naam, kaam",
+   "speed": 0.68
+  },
+  {
+   "clip": "personal-portfolio-play",
+   "beats": 7,
+   "from": 0.7,
+   "speed": 0.6,
+   "head": "Peeche *email*|aur website",
+   "tag": "Apna naam daalo"
+  },
+  {
+   "clip": "digital-banking-website-play",
+   "beats": 7,
+   "head": "Card ka *design*|alag bhi milega",
+   "tag": "Dusra template"
+  }
+ ],
+ "end": "100+ website|*templates*"
+}

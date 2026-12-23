@@ -1,0 +1,36 @@
+{
+ "title": "1 2 ya 3",
+ "bpm": 126,
+ "style": "house",
+ "seed": 45,
+ "key": 5,
+ "hookBeats": 3,
+ "theme": [
+  "#16051f",
+  "#a3189a",
+  "#ff7ae0"
+ ],
+ "hook": "Sirf *EK* chuno|1, 2 ya 3? 🤔",
+ "shots": [
+  {
+   "clip": "speaker-showroom-play",
+   "beats": 7,
+   "head": "1. *Music* shop",
+   "tag": "Speaker 3D mein",
+   "speed": 0.7
+  },
+  {
+   "clip": "luxury-fashion-runway-play",
+   "beats": 7,
+   "head": "2. *Boutique*",
+   "tag": "Silai har side se"
+  },
+  {
+   "clip": "streetwear-brand-play",
+   "beats": 7,
+   "head": "3. *Joote* ki shop",
+   "tag": "Colour badlo"
+  }
+ ],
+ "end": "Comment karo:|*1, 2 ya 3?*"
+}

@@ -1,0 +1,31 @@
+{
+ "title": "Sofa 3D",
+ "bpm": 86,
+ "style": "lofi",
+ "seed": 33,
+ "key": -2,
+ "hookBeats": 3,
+ "theme": [
+  "#1a130b",
+  "#7a5a34",
+  "#ffd9a0"
+ ],
+ "hook": "Sofa ko|*ungli se*|ghumao 🛋️",
+ "shots": [
+  {
+   "clip": "sofa-showroom-play",
+   "beats": 7,
+   "head": "Aage, peeche,|*har side* se",
+   "tag": "Asli 3D",
+   "speed": 0.62
+  },
+  {
+   "clip": "modern-furniture-store-play",
+   "beats": 4,
+   "speed": 0.9,
+   "head": "*Kursi* bhi|ghoomti hai",
+   "tag": "Dusra template"
+  }
+ ],
+ "end": "Furniture shop ki|*website*"
+}

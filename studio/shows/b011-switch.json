@@ -1,0 +1,32 @@
+{
+ "title": "Light switch",
+ "bpm": 132,
+ "style": "phonk",
+ "seed": 64,
+ "key": -4,
+ "hookBeats": 3,
+ "theme": [
+  "#120a04",
+  "#a04d10",
+  "#ffb054"
+ ],
+ "hook": "Is website mein|asli *switch* hai 💡",
+ "shots": [
+  {
+   "clip": "lighting-showroom-play",
+   "beats": 9,
+   "speed": 0.5,
+   "head": "*OFF* se ON,|dekho lamp",
+   "tag": "Switch dabao"
+  },
+  {
+   "clip": "lighting-showroom-play",
+   "beats": 9,
+   "from": 1.2,
+   "speed": 0.4,
+   "head": "Lamp ko|*ghumao* bhi",
+   "tag": "3D lamp"
+  }
+ ],
+ "end": "Light shop ki|*website*"
+}

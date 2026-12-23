@@ -7,3 +7,9 @@
 - C c002 Golu is not playing, he is getting his own game made
 - B b006 3D shoes and chair you can spin (phonk)
 - B b001 supercar engine (phonk), b002 restaurant menu book (bhangra), b003 cafe steam (lofi), b004 coaching lamp and book (trap), b005 five businesses five websites (house)
+- A a005 Rahul part 3: sir keeps Rahul after class, secretly wants his own name on Google, Bobby reminds him about homework, double homework
+- A a006 Aunty's achaar sells out, papa gets none, orders his own wife's achaar at 2 AM under a false name
+- A a007 Sharma ji gets 50 calls "khuli hai kya?", website brings peace, he misses the calls, Priya still asks
+- C c003 Harjeet loses the parchi, gets an app made
+- C c004 Boss: "kursi courier kar dun kya?", website with a chair you can turn
+- B b007 visiting card that flips (trap), b008 sofa and chair you turn (lofi), b009 pick 1, 2 or 3: music shop, boutique, shoes (house), b010 parlour gift card (bhangra), b011 light switch OFF to ON (phonk)

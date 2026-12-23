@@ -1,0 +1,32 @@
+{
+ "title": "Beauty parlour gift card",
+ "bpm": 104,
+ "style": "bhangra",
+ "seed": 52,
+ "key": 4,
+ "hookBeats": 3,
+ "theme": [
+  "#240a14",
+  "#b0476a",
+  "#ffb3c7"
+ ],
+ "hook": "Parlour wali|didi, ye *aapke*|liye hai 💅",
+ "shots": [
+  {
+   "clip": "beauty-salon-website-play",
+   "beats": 7,
+   "head": "Website par|*gift card*",
+   "tag": "Tap karo, palto",
+   "speed": 0.55
+  },
+  {
+   "clip": "beauty-salon-website-play",
+   "beats": 7,
+   "from": 0.6,
+   "speed": 0.6,
+   "head": "Peeche likha:|*With love* 💌",
+   "tag": "Dost ko bhejo"
+  }
+ ],
+ "end": "Beauty parlour ki|*website*"
+}
