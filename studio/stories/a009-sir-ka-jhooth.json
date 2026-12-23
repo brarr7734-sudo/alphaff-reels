@@ -1,0 +1,378 @@
+{
+"title": "Sir ka jhooth",
+"tune": 4,
+"scenes": [
+{
+"set": "school",
+"cam": "two",
+"chars": [
+{
+"who": "aunty",
+"at": "L",
+"mood": "think",
+"act": "chin"
+},
+{
+"who": "sir",
+"at": "R",
+"mood": "happy",
+"act": "hips"
+}
+],
+"line": {
+"who": "aunty",
+"text": "सर, कोचिंग की वेबसाइट तो होगी ना?",
+"cap": "Sir, coaching ki|*website* to hogi na? 🤨"
+},
+"music": "comic",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+}
+},
+{
+"set": "school",
+"cam": "close",
+"chars": [
+{
+"who": "sir",
+"at": "C",
+"mood": "proud",
+"act": "chin"
+}
+],
+"line": {
+"who": "sir",
+"text": "हाँ हाँ! बहुत बड़ी वेबसाइट है!",
+"cap": "Haan haan!|*Bahut badi* website hai! 😅"
+},
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+}
+},
+{
+"set": "school",
+"cam": "close",
+"chars": [
+{
+"who": "sir",
+"at": "C",
+"mood": "shock",
+"act": "idle"
+}
+],
+"line": {
+"who": "narrator",
+"text": "सर के पास कोई वेबसाइट नहीं थी।",
+"cap": "Sir ke paas|*koi website nahi thi.* 💀"
+},
+"music": "none",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"fx": [
+[
+"wrong",
+0.2
+],
+[
+"boom",
+1.6
+]
+],
+"post": 0.2
+},
+{
+"set": "school",
+"cam": "two",
+"chars": [
+{
+"who": "aunty",
+"at": "L",
+"mood": "happy",
+"act": "showphone"
+},
+{
+"who": "sir",
+"at": "R",
+"mood": "scared",
+"act": "namaste"
+}
+],
+"line": {
+"who": "aunty",
+"text": "अच्छा! लिंक भेजो। अभी!",
+"cap": "Achha! *Link bhejo.*|Abhi! 📱"
+},
+"music": "tense",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+}
+},
+{
+"set": "school",
+"cam": "close",
+"chars": [
+{
+"who": "sir",
+"at": "C",
+"mood": "scared",
+"act": "handshead"
+}
+],
+"line": {
+"who": "sir",
+"text": "एक मिनट! नेटवर्क नहीं है!",
+"cap": "Ek minute!|*Network* nahi hai! 😰"
+},
+"music": "panic",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"shake": 0.1,
+"words": [
+"LINK?!"
+]
+},
+{
+"set": "school",
+"cam": "two",
+"chars": [
+{
+"who": "bobby",
+"at": "L",
+"mood": "smug",
+"act": "showphone",
+"enter": "drop"
+},
+{
+"who": "sir",
+"at": "R",
+"mood": "shock",
+"act": "idle"
+}
+],
+"line": {
+"who": "bobby",
+"text": "सर, नाम लिखो। दस सेकंड लगेंगे!",
+"cap": "Sir, *naam likho.*|10 second lagenge! 🤫"
+},
+"music": "comic",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"fx": [
+[
+"thud",
+0.3
+]
+]
+},
+{
+"set": "school",
+"cam": "wide",
+"chars": [
+{
+"who": "bobby",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "sir",
+"text": "वर्मा कोचिंग... जल्दी, जल्दी!",
+"cap": "Verma Coaching...|*jaldi, jaldi!*"
+},
+"overlay": {
+"type": "clip",
+"clip": "free-coaching-type"
+},
+"music": "tense",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"fx": [
+[
+"tick",
+0.4
+],
+[
+"tick",
+1.0
+],
+[
+"tick",
+1.6
+],
+[
+"tick",
+2.2
+]
+],
+"min": 2.9
+},
+{
+"set": "school",
+"cam": "wide",
+"chars": [
+{
+"who": "bobby",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "aunty",
+"text": "अरे वाह! ये तो सच में है!",
+"cap": "Arre wah!|Ye to *sach mein* hai! 😍"
+},
+"overlay": {
+"type": "clip",
+"clip": "free-coaching-site"
+},
+"music": "win",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"fx": [
+[
+"ding",
+0.7
+],
+[
+"sparkle",
+1.0
+]
+],
+"pre": 0.6,
+"min": 3.2
+},
+{
+"set": "school",
+"cam": "close",
+"chars": [
+{
+"who": "sir",
+"at": "C",
+"mood": "cry",
+"act": "namaste"
+}
+],
+"line": {
+"who": "sir",
+"text": "सच बोलूँ? ये सैंपल है। असली भी बनवा रहा हूँ!",
+"cap": "Sach bolun? Ye *sample* hai.|Asli bhi banwa raha hoon! 🙏"
+},
+"music": "sad",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+}
+},
+{
+"set": "school",
+"cam": "two",
+"chars": [
+{
+"who": "aunty",
+"at": "L",
+"mood": "laugh",
+"act": "point",
+"dir": 1
+},
+{
+"who": "sir",
+"at": "R",
+"mood": "sad",
+"act": "facepalm"
+}
+],
+"line": {
+"who": "aunty",
+"text": "झूठ पकड़ा गया! अब फ़ीस आधी!",
+"cap": "Jhooth pakda gaya!|Ab *fees aadhi!* 😂"
+},
+"music": "comic",
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"words": [
+"HA",
+"HA"
+],
+"fx": [
+"laugh",
+"boom"
+]
+},
+{
+"set": "school",
+"cam": "close",
+"chars": [
+{
+"who": "sir",
+"at": "C",
+"mood": "angry",
+"act": "fist"
+}
+],
+"line": {
+"who": "sir",
+"text": "बॉबी! कल डबल होमवर्क!",
+"cap": "*BOBBY!* Kal|double homework! 😤"
+},
+"setOpts": {
+"board": "VERMA COACHING",
+"board2": "Maths, Science",
+"board3": "Class 6 se 12"
+},
+"fx": [
+"boom"
+],
+"shake": 0.08
+},
+{
+"set": "studio",
+"cam": "title",
+"chars": [
+{
+"who": "bobby",
+"at": "C",
+"mood": "happy",
+"act": "pointdown"
+}
+],
+"line": {
+"who": "promo",
+"text": "अपना नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!"
+},
+"music": "win",
+"overlay": {
+"type": "cta",
+"title": "Apni website|*free mein dekho*",
+"price": "Link in bio 👇",
+"pill": "alphaff.in/free"
+},
+"post": 0.9,
+"flash": 0.7
+}
+]
+}

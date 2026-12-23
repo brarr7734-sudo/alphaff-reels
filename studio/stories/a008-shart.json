@@ -1,0 +1,360 @@
+{
+"title": "Das second ki shart",
+"tune": 2,
+"scenes": [
+{
+"set": "shop",
+"cam": "close",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "angry",
+"act": "pointcam"
+}
+],
+"line": {
+"who": "uncle",
+"text": "वेबसाइट बनने में महीने लगते हैं, महीने!",
+"cap": "Website banne mein|*mahine* lagte hain! 😤"
+},
+"music": "comic",
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"fx": [
+"boom"
+],
+"shake": 0.1
+},
+{
+"set": "shop",
+"cam": "two",
+"chars": [
+{
+"who": "golu",
+"at": "L",
+"mood": "smug",
+"act": "crossed",
+"enter": "left"
+},
+{
+"who": "uncle",
+"at": "R",
+"mood": "angry",
+"act": "hips"
+}
+],
+"line": {
+"who": "golu",
+"text": "अंकल, शर्त लगा लो। दस सेकंड में दिखाता हूँ!",
+"cap": "Uncle, *shart* laga lo.|*10 second* mein dikhata hoon! 😏"
+},
+"setOpts": {
+"sign": "SHARMA DHABA"
+}
+},
+{
+"set": "shop",
+"cam": "close",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "laugh",
+"act": "belly"
+}
+],
+"line": {
+"who": "uncle",
+"text": "मैं हारा, तो दस समोसे तेरे!",
+"cap": "Main haara, to|*10 samose* tere! 🥟"
+},
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"fx": [
+[
+"laugh",
+0.1
+]
+]
+},
+{
+"set": "shop",
+"cam": "crowd",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "proud",
+"act": "crossed"
+},
+{
+"who": "golu",
+"at": "BL",
+"mood": "smug"
+},
+{
+"who": "priya",
+"at": "BR",
+"mood": "shock"
+},
+{
+"who": "harjeet",
+"at": "BRR",
+"mood": "happy"
+},
+{
+"who": "bobby",
+"at": "BLL",
+"mood": "happy"
+}
+],
+"line": {
+"who": "narrator",
+"text": "पूरा बाज़ार इकट्ठा हो गया।",
+"cap": "Poora *bazaar*|ikattha ho gaya. 👀"
+},
+"music": "tense",
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"fx": [
+"thud"
+]
+},
+{
+"set": "shop",
+"cam": "wide",
+"chars": [
+{
+"who": "golu",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "golu",
+"text": "बस, दुकान का नाम लिखो!",
+"cap": "Bas, *dukaan ka naam* likho!"
+},
+"overlay": {
+"type": "clip",
+"clip": "free-dhaba-type"
+},
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"fx": [
+[
+"tick",
+0.3
+],
+[
+"tick",
+0.9
+],
+[
+"tick",
+1.5
+]
+],
+"min": 2.5
+},
+{
+"set": "shop",
+"cam": "wide",
+"chars": [
+{
+"who": "golu",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "bobby",
+"text": "आठ... नौ... आ गई!",
+"cap": "8... 9... *AA GAYI!* 🤯"
+},
+"overlay": {
+"type": "clip",
+"clip": "free-dhaba-site"
+},
+"music": "beat",
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"fx": [
+[
+"ding",
+1.0
+],
+[
+"sparkle",
+1.4
+]
+],
+"min": 3.0
+},
+{
+"set": "shop",
+"cam": "close",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "shock",
+"act": "handshead"
+}
+],
+"line": {
+"who": "uncle",
+"text": "ये तो मेरी दुकान है!",
+"cap": "Ye to *MERI dukaan* hai! 😱"
+},
+"music": "none",
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"words": [
+"KYA?!"
+],
+"fx": [
+"boom"
+],
+"shake": 0.1,
+"post": 0.2
+},
+{
+"set": "shop",
+"cam": "two",
+"chars": [
+{
+"who": "golu",
+"at": "L",
+"mood": "smug",
+"act": "crossed",
+"shades": "drop"
+},
+{
+"who": "uncle",
+"at": "R",
+"mood": "cry",
+"act": "namaste"
+}
+],
+"line": {
+"who": "golu",
+"text": "समोसे गरम लाना!",
+"cap": "Samose *garam* laana! 😎"
+},
+"music": "win",
+"setOpts": {
+"sign": "SHARMA DHABA"
+},
+"fx": [
+[
+"boom",
+0.45
+]
+]
+},
+{
+"set": "night",
+"cam": "close",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "love",
+"act": "phone"
+}
+],
+"line": {
+"who": "uncle",
+"text": "चाचा की दुकान, मामा की दुकान, सबकी देखूँगा!",
+"cap": "Chacha ki dukaan,|mama ki dukaan,|*sabki dekhunga!* 😍"
+},
+"music": "lullaby",
+"label": "Raat 2 baje"
+},
+{
+"set": "night",
+"cam": "two",
+"chars": [
+{
+"who": "aunty",
+"at": "L",
+"mood": "angry",
+"act": "hips"
+},
+{
+"who": "uncle",
+"at": "R",
+"mood": "scared",
+"act": "phone"
+}
+],
+"line": {
+"who": "aunty",
+"text": "सो जाओ! फ़ोन रखो!",
+"cap": "*So jao!* Phone rakho! 😡"
+},
+"music": "comic",
+"fx": [
+"thud"
+],
+"shake": 0.06
+},
+{
+"set": "night",
+"cam": "close",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "cry",
+"act": "phone"
+}
+],
+"line": {
+"who": "uncle",
+"text": "बस एक और नाम!",
+"cap": "Bas *ek aur* naam! 🥺"
+},
+"fx": [
+[
+"laugh",
+0.9
+]
+],
+"post": 0.3
+},
+{
+"set": "studio",
+"cam": "title",
+"chars": [
+{
+"who": "golu",
+"at": "C",
+"mood": "happy",
+"act": "pointdown"
+}
+],
+"line": {
+"who": "promo",
+"text": "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!"
+},
+"music": "win",
+"overlay": {
+"type": "cta",
+"title": "Apni website|*free mein dekho*",
+"price": "Link in bio 👇",
+"pill": "alphaff.in/free"
+},
+"post": 0.9,
+"flash": 0.7
+}
+]
+}

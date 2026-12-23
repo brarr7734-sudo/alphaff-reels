@@ -1,0 +1,335 @@
+{
+"title": "Family group pagal",
+"tune": 6,
+"scenes": [
+{
+"set": "night",
+"cam": "close",
+"chars": [
+{
+"who": "harjeet",
+"at": "C",
+"mood": "shock",
+"act": "phone"
+}
+],
+"line": {
+"who": "harjeet",
+"text": "मैंने तो बस एक लिंक भेजा था!",
+"cap": "Maine to bas *ek link*|bheja tha! 😱"
+},
+"music": "panic",
+"fx": [
+[
+"buzz",
+0
+],
+[
+"buzz",
+0.7
+],
+[
+"buzz",
+1.4
+]
+],
+"shake": 0.12
+},
+{
+"set": "home",
+"cam": "mid",
+"chars": [
+{
+"who": "harjeet",
+"at": "C",
+"mood": "proud",
+"act": "showphone"
+}
+],
+"line": {
+"who": "harjeet",
+"text": "देखो, मेरे शोरूम की वेबसाइट कैसी लगेगी!",
+"cap": "Dekho, mere showroom ki|*website* kaisi lagegi! 😎"
+},
+"rewind": true,
+"music": "comic",
+"label": "1 ghanta pehle",
+"fx": [
+[
+"scratch",
+0
+]
+]
+},
+{
+"set": "home",
+"cam": "wide",
+"chars": [
+{
+"who": "harjeet",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "harjeet",
+"text": "सिंह मोटर्स! वाह जी वाह!",
+"cap": "*Singh Motors!*|Wah ji wah! 🏎️"
+},
+"overlay": {
+"type": "clip",
+"clip": "free-car-site"
+},
+"music": "beat",
+"fx": [
+[
+"ding",
+0.7
+]
+],
+"pre": 0.6,
+"min": 3.0
+},
+{
+"set": "home",
+"cam": "wide",
+"chars": [
+{
+"who": "harjeet",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "narrator",
+"text": "बस! फ़ैमिली ग्रुप पागल हो गया।",
+"cap": "Bas! *Family group*|paagal ho gaya. 📱"
+},
+"overlay": {
+"type": "msg",
+"time": "9:14",
+"gap": 0.7,
+"msgs": [
+[
+"Mummy",
+"Mujhe bhi karna hai 😍"
+],
+[
+"Mama ji",
+"Naam kahan likhna hai?"
+],
+[
+"Bua ji",
+"Beta, kaunsa button? 🥺"
+]
+]
+},
+"music": "comic",
+"fx": [
+[
+"buzz",
+0.35
+],
+[
+"buzz",
+1.05
+],
+[
+"buzz",
+1.75
+]
+],
+"min": 3.2
+},
+{
+"set": "home",
+"cam": "close",
+"chars": [
+{
+"who": "aunty",
+"at": "C",
+"mood": "love",
+"act": "phone"
+}
+],
+"line": {
+"who": "aunty",
+"text": "मम्मी की रसोई! मेरी भी आ गई!",
+"cap": "*Mummy ki Rasoi!*|Meri bhi aa gayi! 😍"
+}
+},
+{
+"set": "home",
+"cam": "wide",
+"chars": [
+{
+"who": "aunty",
+"at": "C",
+"mood": "happy"
+}
+],
+"line": {
+"who": "aunty",
+"text": "हाय! कितनी सुंदर है!",
+"cap": "Haaye! Kitni *sundar* hai!"
+},
+"overlay": {
+"type": "clip",
+"clip": "free-rasoi-site"
+},
+"music": "beat",
+"fx": [
+[
+"sparkle",
+0.7
+]
+],
+"pre": 0.6,
+"min": 2.6
+},
+{
+"set": "room",
+"cam": "mid",
+"chars": [
+{
+"who": "uncle",
+"at": "C",
+"mood": "sleepy",
+"act": "belly"
+}
+],
+"line": {
+"who": "uncle",
+"text": "मेरी भी देखो! मामा जी का आराम घर!",
+"cap": "Meri bhi dekho!|*Mama ji ka Aaram Ghar!* 😴"
+},
+"music": "lullaby"
+},
+{
+"set": "room",
+"cam": "two",
+"chars": [
+{
+"who": "aunty",
+"at": "L",
+"mood": "angry",
+"act": "hips"
+},
+{
+"who": "uncle",
+"at": "R",
+"mood": "scared",
+"act": "namaste"
+}
+],
+"line": {
+"who": "aunty",
+"text": "आराम घर? दुकान कौन खोलेगा?",
+"cap": "Aaram ghar?|*Dukaan* kaun kholega? 😡"
+},
+"music": "comic",
+"fx": [
+"boom"
+],
+"shake": 0.07
+},
+{
+"set": "night",
+"cam": "wide",
+"chars": [
+{
+"who": "harjeet",
+"at": "C",
+"mood": "sleepy"
+}
+],
+"line": {
+"who": "harjeet",
+"text": "बुआ जी, सो जाओ!",
+"cap": "*Bua ji, so jao!* 😭"
+},
+"overlay": {
+"type": "msg",
+"time": "1:07",
+"gap": 0.8,
+"msgs": [
+[
+"Bua ji",
+"14 website dekh li 😍"
+],
+[
+"Bua ji",
+"Ek aur dikhao na 🥺"
+]
+]
+},
+"fx": [
+[
+"buzz",
+0.35
+],
+[
+"buzz",
+1.15
+]
+],
+"pre": 1.5
+},
+{
+"set": "home",
+"cam": "two",
+"chars": [
+{
+"who": "uncle",
+"at": "L",
+"mood": "happy",
+"act": "point",
+"dir": 1
+},
+{
+"who": "harjeet",
+"at": "R",
+"mood": "love",
+"act": "celebrate"
+}
+],
+"line": {
+"who": "uncle",
+"text": "भांजे, शोरूम वाली सच में बनवा ले!",
+"cap": "Bhanje, showroom wali|*sach mein* banwa le! 🔥"
+},
+"music": "win",
+"fx": [
+[
+"sparkle",
+0.6
+]
+]
+},
+{
+"set": "studio",
+"cam": "title",
+"chars": [
+{
+"who": "rahul",
+"at": "C",
+"mood": "happy",
+"act": "pointdown"
+}
+],
+"line": {
+"who": "promo",
+"text": "अपना नाम लिखो, फ्री में देखो, और फ़ैमिली ग्रुप में भेजो। लिंक बायो में है!"
+},
+"music": "win",
+"overlay": {
+"type": "cta",
+"title": "Apni website|*free mein dekho*",
+"price": "Link in bio 👇",
+"pill": "alphaff.in/free"
+},
+"post": 0.9,
+"flash": 0.7
+}
+]
+}

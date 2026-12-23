@@ -13,3 +13,6 @@
 - C c003 Harjeet loses the parchi, gets an app made
 - C c004 Boss: "kursi courier kar dun kya?", website with a chair you can turn
 - B b007 visiting card that flips (trap), b008 sofa and chair you turn (lofi), b009 pick 1, 2 or 3: music shop, boutique, shoes (house), b010 parlour gift card (bhangra), b011 light switch OFF to ON (phonk)
+- A a008 Golu bets 10 samose that uncle's website takes 10 seconds, whole bazaar watches, uncle loses, then types names till 2 AM
+- A a009 Sir lies to a mother about the coaching website, she wants the link now, Bobby saves him, he admits it is a sample, fees half
+- A a010 Harjeet sends one link to the family group, everyone makes their own, Mama ji ka Aaram Ghar, Bua ji still at it at 1 AM
