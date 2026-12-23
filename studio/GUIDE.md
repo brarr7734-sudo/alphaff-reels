@@ -22,6 +22,7 @@ Every day has 10 reels: **3 Plan A** (animated Hindi stories), **5 Plan B** (tem
 
 ## Keep it safe for the account
 - No real people, celebrities, politicians, brands, film dialogues, song lyrics or known characters. Only the cast below.
+- Stories with students stay innocent in the caption too. No hook that hints at a secret between a teacher or other adult and a student, and never #teacherstudent. Say the funny part plainly.
 - No jokes about religion, caste, skin colour, body weight, disability or gender. Turbans and faith are never the joke. Friends can tease about ego, homework, chai, phones, business.
 - No beef (do not use burger clips). No alcohol, smoking, gambling, violence, or romance between the school characters (they are children). In stories with children, a parent agrees before anything is bought.
 - Do not repeat an idea. Read the names in `stories/` and `shows/` and `ideas.md` first, and add yours to `ideas.md`.
