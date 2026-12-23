@@ -15,6 +15,17 @@ What the first two days showed: stories got 122 to 538 views and 31 to 44% left 
 - `python3 show.py shows/ID.json --still` and then without `--still`: Plan B, about 2 minutes.
 - `python3 publish.py plan.json` checks the plan and puts the reels in the posting queue.
 
+## The goal is customers, not only views
+Karan needs orders. On 23 December, 979 people saw the reels, 2 opened the profile and nobody tapped the link. So:
+- **Talk to buyers.** Of the 6 stories, 4 have a business owner as the hero with a problem they know from daily life: shop, parlour, coaching centre, dhaba, garage, boutique, gym, property, freelancer. Cities as well as villages. The other 2 are for reach (Rahul and friends, family comedy).
+- **One thing to do.** Every reel ends with the same single step, in the voice, on the end card and in the caption. Never two.
+- **The step is the free page**, `alphaff.in/free`: type your shop's name and see a website with that name in a few seconds, no login. Then one tap sends the order on WhatsApp. First check that it is live, with the Composio remote bash tool: `curl -s -o /dev/null -w "%{http_code}" https://alphaff.in/free`. If the answer is not 200, use "link in bio (alphaff.in)" as before and never mention the free page.
+  - Voice: "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है।" Card title `Apni website|*free mein dekho*`, price `Link in bio 👇`. Caption: "Apni dukaan ka naam likho, website free mein dekho 👉 link in bio (alphaff.in)".
+  - Clips of it for overlays: `free-dhaba` (Sharma Dhaba), `free-coaching` (Verma Coaching), `free-cafe` (Mitha Cafe), `free-car` (Singh Motors). About 7 seconds: name typed, then the site with that name. The moment the name appears is the best shot we have, so let the character react to it.
+  - Truth: **looking is free, a finished website is not.** Say "free mein dekho". Never "free website" or "website free milegi". The price is agreed on WhatsApp before work starts.
+  - Name on Google stories keep their own step: "₹999, link in bio".
+- In the last message to Karan also give profile visits, link taps and followers (INSTAGRAM_GET_USER_INSIGHTS: profile_views, website_clicks), next to the views.
+
 ## What is true (never say more than this)
 - **Your name on Google, ₹999**: we build a personal page and submit it to Google. Google decides if, when and where it shows. It takes days to weeks. Money back if it does not show for full name + place within 30 days. Never promise first position, a date, or "guaranteed on Google".
 - **Templates, ₹99 + 18% GST each**, 100+ of them, instant download after payment. Always write "+ GST".
