@@ -2,7 +2,9 @@
 
 Makes the 10 daily reels for Instagram **@alphaforfacult**, which sells the services of **alphaff.in**. Owner: Karan (Punjab, India).
 
-Every day has 10 reels: **3 Plan A** (animated Hindi stories), **5 Plan B** (template showcases with an original beat), **2 Plan C** (website, app or game orders).
+Every day has 10 reels: **6 Plan A** (animated Hindi stories), **2 Plan C** (website, app or game orders), **2 Plan B** (template showcases with an original beat). Karan chose this mix on 23 December 2026 because the stories bring the traffic.
+
+What the first two days showed: stories got 122 to 538 views and 31 to 44% left in the first 3 seconds. The game reel (Plan C with characters) got 113. Plain template showcases got 8 to 35 views and 74 to 100% left in the first 3 seconds. Best so far: Rahul part 2 (school, friends, a jealous rival, the teacher's twist).
 
 ## Set up (new computer)
 `cd studio && bash setup.sh` installs the tools and downloads the Hindi voice (Kokoro, Apache 2.0, free for business use). About 2 minutes. If the voice model is missing nothing can be spoken.
@@ -30,6 +32,8 @@ Every day has 10 reels: **3 Plan A** (animated Hindi stories), **5 Plan B** (tem
 ## Plan A: how to write a story that people finish
 35 to 45 seconds, 10 to 13 scenes, one line per scene, 4 to 10 words per line. Hook in the first scene: the angriest, funniest or strangest moment, then "rewind" to how it began. One clear problem, one twist near the end, a joke after the solution. Sell in at most 2 scenes plus the last card. Mix the products: name on Google, templates, website. Bring back characters people comment on. End with a question or a "Part 2" when the story deserves one.
 
+Six stories a day must feel like six different videos. In one day use at least 4 different settings or casts (school, home, shop, street, office), at most 2 parts of a running series such as Rahul, and spread the products: about 2 name on Google, 2 templates, 2 website, app or game. Vary the first shot too: a shout, a question, a strange object, a phone message, silence. Render each story on its own, one after the other; six take about an hour.
+
 `text` is what is spoken: simple Hindi in **Devanagari**, numbers and English words written as they sound (नौ सौ निन्यानवे रुपये, वेबसाइट, अल्फ़ा एफ़ एफ़ डॉट इन). `cap` is the caption: the same line in Roman letters, `|` splits it into screens, `*word*` is highlighted, one emoji at most. Keep each caption screen under 28 letters.
 
 ```json
@@ -55,7 +59,9 @@ Every day has 10 reels: **3 Plan A** (animated Hindi stories), **5 Plan B** (tem
 Same tool, 18 to 25 seconds, 6 or 7 scenes: a character with a real business problem, three simple steps, a happy ending, the end card "Order: Link in bio 👇". Over a week use website about 7 times, app 4, game 3.
 
 ## Plan B
-12 to 17 seconds. `clips/` holds the footage: NAME-hero (opening), NAME-play (the interactive part), NAME-shop (products). Look at a clip before you write about it, and only claim what it shows. Good ones without photos: streetwear-brand, custom-shoe-studio, sofa-showroom, modern-furniture-store, speaker-showroom, luxury-fashion-runway (3D objects that turn), digital-banking-website, personal-portfolio, beauty-salon-website (cards that flip). Do not use burger-experience.
+Only 2 a day, so make them count. A showcase that opens on a phone with text loses almost everyone in 3 seconds. At least one of the two should be made with `build.py` instead: a character reacts first (surprise, a bet, an argument), then the template on the phone with overlay `clip`, then the end card with ₹99 + GST. 15 to 22 seconds.
+
+For the plain showcase: 12 to 17 seconds. `clips/` holds the footage: NAME-hero (opening), NAME-play (the interactive part), NAME-shop (products). Look at a clip before you write about it, and only claim what it shows. Good ones without photos: streetwear-brand, custom-shoe-studio, sofa-showroom, modern-furniture-store, speaker-showroom, luxury-fashion-runway (3D objects that turn), digital-banking-website, personal-portfolio, beauty-salon-website (cards that flip). Do not use burger-experience.
 ```json
 {"title":"..","bpm":132,"style":"phonk","seed":7,"key":0,"theme":["#14060a","#8c1020","#ff4a4a"],
  "hook":"Is website ka|*engine* start|hota hai 🔊",
@@ -70,4 +76,4 @@ Hinglish, warm and funny, first line works as a hook. Ask one easy question that
 ```json
 [{"date":"2026-12-24","hour":6,"plan":"B","id":"b006-x","thumb_ms":1500,"caption":"..."}]
 ```
-Hours 6 to 15 (India time), one reel each. Order: 6 B, 7 A, 8 B, 9 C, 10 B, 11 A, 12 B, 13 C, 14 A, 15 B.
+Hours 6 to 15 (India time), one reel each. Order: 6 A, 7 A, 8 C, 9 A, 10 B, 11 A, 12 A, 13 C, 14 A, 15 B. Put the running series (Rahul) at 7, and the strongest new story at 11.
