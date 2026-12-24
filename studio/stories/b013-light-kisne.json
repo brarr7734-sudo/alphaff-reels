@@ -1,0 +1,168 @@
+{
+ "title": "Light kisne jalayi",
+ "tune": 7,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये लाइट किसने जला के छोड़ी?!",
+    "cap": "Ye *light kisne*|jala ke chhodi?! 😡"
+   },
+   "music": "comic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा, ये वेबसाइट की लाइट है!",
+    "cap": "Papa, ye *website ki*|*light* hai! 💡"
+   },
+   "fx": [
+    [
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "स्विच दबाओ, और शोरूम जगमगा जाए!",
+    "cap": "Switch dabao,|*showroom jagmag!* ✨"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "lighting-showroom-play",
+    "head": "Template sirf *₹99* + GST"
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "sparkle",
+     0.9
+    ]
+   ],
+   "min": 3.3
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "और इसका बिल कौन भरेगा?!",
+    "cap": "Aur iska *bill*|kaun bharega?! 😱"
+   },
+   "music": "panic"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "proud",
+     "act": "phone"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "cry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बंद कर दी। आदत है!",
+    "cap": "*Band kar di.*|Aadat hai! 😌"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "tick",
+     0.2
+    ],
+    "laugh"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "लाइट की दुकान है? टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Lighting shop|*template*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

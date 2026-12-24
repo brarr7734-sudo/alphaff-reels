@@ -1,0 +1,413 @@
+{
+ "title": "Bobby malik",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "दादा जी, आप नौकरी से निकाले गए!",
+    "cap": "Dada ji, aap|*naukri se* nikaale gaye! 😎"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     1.5
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "अपनी ही दुकान से?!",
+    "cap": "Apni hi *dukaan se?!*"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "laugh",
+     "act": "belly"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "sad"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "वेबसाइट? फ़ालतू की चीज़!",
+    "cap": "Website?|*Faltu ki cheez!* 😂"
+   },
+   "rewind": true,
+   "label": "Aaj subah",
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "ठीक है! आज से मालिक मैं!",
+    "cap": "Theek hai! Aaj se|*maalik main!* 😤"
+   },
+   "fx": [
+    [
+     "thud",
+     0.5
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": true
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "इंटरव्यू दो! दुकान का लिंक बताओ!",
+    "cap": "*Interview* do! Dukaan|ka *link* batao!"
+   },
+   "music": "tense",
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "think",
+     "act": "chin",
+     "then": {
+      "at": 0.45,
+      "mood": "proud",
+      "act": "pointup"
+     }
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "लिंक? वो... गली नंबर चार!",
+    "cap": "Link? Wo...|*Gali number 4!* 😅"
+   },
+   "fx": [
+    [
+     "wrong",
+     1.5
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "angry",
+     "act": "facepalm"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "sad"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "फ़ेल! देखो, बस नाम लिखो।",
+    "cap": "*Fail!* Dekho,|bas *naam likho.*"
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "शर्मा ढाबा...",
+    "cap": "Sharma Dhaba..."
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-dhaba-type"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.6
+    ],
+    [
+     "tick",
+     2.2
+    ]
+   ],
+   "min": 2.6,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "अरे! ये तो अपना ढाबा है!",
+    "cap": "Arre! Ye to|*apna dhaba* hai! 😍"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-dhaba-site"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.7
+    ],
+    [
+     "sparkle",
+     1
+    ]
+   ],
+   "pre": 0.6,
+   "min": 3.3,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "smug",
+     "act": "hips",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "मालिक, मुझे वापस रख लो!",
+    "cap": "Maalik, mujhe|*wapas rakh lo!* 🙏"
+   },
+   "music": "sad",
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "left"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मालिक साहब! बर्तन कौन धोएगा?",
+    "cap": "Maalik sahab!|*Bartan* kaun dhoyega?"
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "laugh",
+     "act": "point",
+     "dir": 1,
+     "shades": "drop"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "पहला नियम। मालिक ही बर्तन धोता है!",
+    "cap": "Pehla rule: *maalik hi*|bartan dhota hai! 😂"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh",
+    [
+     "boom",
+     0.5
+    ]
+   ],
+   "post": 0.3,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "title": "Rahul part 4: asli Rahul kaun",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "हाँ आंटी! मैं ही राहुल हूँ!",
+    "cap": "Haan aunty!|*Main hi Rahul* hoon! 😏"
+   },
+   "label": "PART 4",
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.9
+    ]
+   ],
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "तो फिर मैं कौन हूँ?",
+    "cap": "To phir *main*|*kaun hoon?!* 😳"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.08,
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "wave",
+     "z": 0.4
+    },
+    {
+     "who": "golu",
+     "at": "BL",
+     "mood": "happy"
+    },
+    {
+     "who": "vicky",
+     "at": "BR",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "गूगल वाला राहुल कौन है? मिठाई लाई हूँ!",
+    "cap": "*Google wala Rahul*|kaun hai? Mithai laayi hoon! 🍬"
+   },
+   "rewind": true,
+   "label": "2 minute pehle",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55,
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "love",
+     "act": "belly",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मिठाई? मैं हूँ राहुल!",
+    "cap": "Mithai? *Main* hoon Rahul! 😋"
+   },
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "drop"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "नहीं! मैं हूँ राहुल!",
+    "cap": "Nahi! *Main hoon Rahul!*"
+   },
+   "fx": [
+    [
+     "thud",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "then": {
+      "at": 0.3,
+      "mood": "angry",
+      "act": "fist"
+     }
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? तो मेरी खिड़की किस राहुल ने तोड़ी?",
+    "cap": "Achha? To meri *khidki*|*kis Rahul ne* todi? 😡"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.0
+    ]
+   ],
+   "shake": 1.0,
+   "post": 0.25,
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "scared",
+     "act": "idle",
+     "z": 0.5
+    },
+    {
+     "who": "vicky",
+     "at": "BL",
+     "mood": "scared",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "golu",
+     "at": "BR",
+     "mood": "scared",
+     "act": "point",
+     "dir": -1
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "ये है! असली राहुल यही है!",
+    "cap": "*Ye hai!* Asli Rahul|yahi hai! 👉"
+   },
+   "music": "panic",
+   "fx": [
+    "whoosh"
+   ],
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "pointup"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "रुको! गेंद पर नाम लिखा है।",
+    "cap": "Ruko! *Gend par*|naam likha hai. 🏏"
+   },
+   "music": "tense",
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "वी, आई, सी, के, वाई!",
+    "cap": "V... I... C... K... *Y!*"
+   },
+   "music": "none",
+   "words": [
+    "VICKY?!"
+   ],
+   "fx": [
+    [
+     "boom",
+     1.2
+    ]
+   ],
+   "post": 0.2,
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "आंटी, मैं तो राहुल हूँ ना!",
+    "cap": "Aunty, main to|*Rahul hoon na!* 😭"
+   },
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "happy"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मिठाई असली राहुल की! मेरा नाम भी गूगल पर चाहिए!",
+    "cap": "Mithai *asli Rahul* ki!|Mera naam bhi *Google par!*"
+   },
+   "music": "win",
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "नाम, गाँव और काम लिखो। आपका अपना पेज, सिर्फ़ नौ सौ निन्यानवे रुपये में।",
+    "cap": "Naam, gaon, kaam likho.|Apna page sirf *₹999*"
+   },
+   "overlay": {
+    "type": "reel"
+   },
+   "music": "beat",
+   "setOpts": {
+    "board": "Cricket team",
+    "board2": "Captain: Rahul",
+    "board3": "Khidki se door khelo!"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आपका नाम आता है गूगल पर? लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

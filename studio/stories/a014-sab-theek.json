@@ -1,0 +1,389 @@
+{
+ "title": "Sab kuch theek karta hoon",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "श्श! बोल दो, मैं घर पर नहीं हूँ!",
+    "cap": "Shhh! Bol do, main|*ghar par nahi* hoon! 🤫"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ],
+    [
+     "thud",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist",
+     "z": 0.4
+    },
+    {
+     "who": "papa",
+     "at": "BL",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "golu",
+     "at": "BR",
+     "mood": "sad"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "बाहर आओ! मेरा पंखा कौन ठीक करेगा?",
+    "cap": "Bahar aao! Mera *pankha*|kaun theek karega?"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "smug",
+     "act": "hips",
+     "shades": "drop"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "think",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "पेज पर लिखो, सब कुछ ठीक करता हूँ!",
+    "cap": "Page par likho: *sab kuch*|*theek karta hoon!* 😎"
+   },
+   "rewind": true,
+   "label": "3 hafte pehle",
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "laugh",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "अरे, कौन पढ़ेगा!",
+    "cap": "Arre, *kaun padhega!*"
+   },
+   "fx": [
+    "laugh"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "नाम, गाँव और काम लिखो। अपना पेज, सिर्फ़ नौ सौ निन्यानवे रुपये।",
+    "cap": "Naam, gaon, kaam likho.|Apna page sirf *₹999*"
+   },
+   "overlay": {
+    "type": "reel"
+   },
+   "music": "beat"
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "proud",
+     "act": "celebrate",
+     "then": {
+      "at": 0.6,
+      "mood": "shock",
+      "act": "idle"
+     }
+    }
+   ],
+   "line": {
+    "who": "narrator",
+    "text": "कुछ हफ़्ते बाद, सबने पढ़ लिया।",
+    "cap": "*Sabne* padh liya. 💀"
+   },
+   "label": "Kuch hafte baad",
+   "music": "win",
+   "overlay": {
+    "type": "result",
+    "query": "Rohan Mehta Rampura",
+    "title": "Rohan Mehta, Rampura",
+    "desc": "Sab kuch theek karta hoon!"
+   },
+   "post": 0.5,
+   "fx": [
+    [
+     "ding",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "पंखा? नल? मिक्सी भी?!",
+    "cap": "Pankha? Nal?|*Mixi bhi?!* 😱"
+   },
+   "overlay": {
+    "type": "msg",
+    "time": "8:15",
+    "gap": 0.6,
+    "msgs": [
+     [
+      "Aunty",
+      "Pankha band hai, aa jao!"
+     ],
+     [
+      "Verma ji",
+      "Nal tapak raha hai 💧"
+     ],
+     [
+      "Golu",
+      "Bhaiya, meri cycle bhi!"
+     ]
+    ]
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0.35
+    ],
+    [
+     "buzz",
+     0.95
+    ],
+    [
+     "buzz",
+     1.55
+    ]
+   ],
+   "min": 2.9
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug",
+     "z": 0.4
+    },
+    {
+     "who": "papa",
+     "at": "BL",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "aunty",
+     "at": "BR",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पंखा ठीक किया, पूरे मोहल्ले की बत्ती गुल!",
+    "cap": "Pankha theek kiya, poore|*mohalle ki batti gul!*"
+   },
+   "music": "sad",
+   "fx": [
+    [
+     "boom",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "सच बोलूँ? मुझे सिर्फ़ डांस सिखाना आता है!",
+    "cap": "Sach bolun? Mujhe sirf|*dance* sikhana aata hai! 😭"
+   },
+   "music": "none"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "facepalm"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "sad"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "तो वही लिखो ना!",
+    "cap": "To *wahi likho* na!"
+   },
+   "music": "comic",
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate",
+     "z": 0.5,
+     "shades": true
+    },
+    {
+     "who": "aunty",
+     "at": "BL",
+     "mood": "laugh",
+     "act": "celebrate"
+    },
+    {
+     "who": "papa",
+     "at": "BR",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पंखा छोड़ो, अगला स्टेप सिखाओ!",
+    "cap": "Pankha chhodo,|*agla step* sikhao! 💃"
+   },
+   "music": "win",
+   "words": [
+    "DANCE!"
+   ],
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "post": 0.5,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम और असली काम लिखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

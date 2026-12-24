@@ -1,0 +1,341 @@
+{
+ "title": "Raat do baje kiska message",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रात के दो बजे, किसका मैसेज है?",
+    "cap": "Raat ke 2 baje|*kiska message* hai?"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "buzz",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कि... किसी का नहीं!",
+    "cap": "Ki... *kisi ka nahi!* 😰"
+   },
+   "fx": [
+    [
+     "boom",
+     0.2
+    ]
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? तो ये प्रिया कौन है?!",
+    "cap": "Achha? To ye|*Priya kaun hai?!* 😡"
+   },
+   "overlay": {
+    "type": "msg",
+    "time": "2:04",
+    "msgs": [
+     [
+      "Priya Shoes",
+      "Uncle, pink wali ya blue wali?"
+     ]
+    ]
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0.35
+    ]
+   ],
+   "min": 2.4
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "sleepy",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "अंकल, सौ फ़ोटो भेज दी। अब सोने दो!",
+    "cap": "Uncle, *100 photo* bhej di.|Ab sone do! 😩"
+   },
+   "rewind": true,
+   "label": "1 hafta pehle",
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55,
+   "setOpts": {
+    "sign": "PRIYA SHOES"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बस एक और! नीली वाली दिखाओ!",
+    "cap": "Bas ek aur!|*Neeli wali* dikhao! 👟"
+   },
+   "fx": [
+    [
+     "buzz",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "दीदी, वेबसाइट बना लो! टेम्पलेट निन्यानवे रुपये का है!",
+    "cap": "Didi, *website* bana lo!|Template *₹99* + GST!"
+   },
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "PRIYA SHOES"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "जूता घुमाओ, रंग बदलो। ग्राहक सब खुद देख ले!",
+    "cap": "Joota ghumao, *rang badlo!*|Grahak khud dekh le!"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "custom-shoe-studio-play",
+    "head": "Template sirf *₹99* + GST"
+   },
+   "music": "beat",
+   "setOpts": {
+    "sign": "PRIYA SHOES"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "और ये गुलाबी जूते, किसके लिए?!",
+    "cap": "Aur ye *gulaabi joote*|kiske liye?! 😤"
+   },
+   "label": "Wapas raat 2 baje",
+   "music": "tense"
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "love",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तुम्हारे लिए! कल हमारी सालगिरह है!",
+    "cap": "*Tumhare liye!* Kal|hamari saalgirah hai!"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "love",
+     "then": {
+      "at": 0.42,
+      "mood": "angry",
+      "act": "fist"
+     }
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सच में? पर सालगिरह तो पिछले हफ़्ते थी!",
+    "cap": "Sach mein? Par wo to|*pichhle hafte* thi! 😡"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.5
+    ]
+   ],
+   "shake": 1.5,
+   "post": 0.25
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तो... दो जोड़ी ले लो!",
+    "cap": "To... *do jodi* le lo! 😭"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

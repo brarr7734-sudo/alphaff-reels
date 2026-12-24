@@ -1,0 +1,393 @@
+{
+ "title": "Kutta jahan soya hai",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "मेरी क्लास में पच्चीस लोग चाय माँग रहे हैं!",
+    "cap": "Meri class mein *25 log*|*chai* maang rahe hain! 😱"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "board": "VERMA COACHING",
+    "board2": "Aaj: ganit (maths)",
+    "board3": "Shaant raho!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "wave",
+     "z": 0.4
+    },
+    {
+     "who": "sir",
+     "at": "BL",
+     "mood": "shock"
+    },
+    {
+     "who": "golu",
+     "at": "BR",
+     "mood": "happy",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "भैया, दो चाय, एक समोसा!",
+    "cap": "Bhaiya, *do chai,*|ek samosa! ☕"
+   },
+   "music": "comic",
+   "setOpts": {
+    "board": "VERMA COACHING",
+    "board2": "Aaj: ganit (maths)",
+    "board3": "Shaant raho!"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "आ जाओ जी! जहाँ कुत्ता सोया है, वहाँ से राइट!",
+    "cap": "Aa jao ji! Jahan *kutta*|*soya hai,* wahan se right! 🐕"
+   },
+   "rewind": true,
+   "label": "1 ghanta pehle",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "narrator",
+    "text": "पर आज, कुत्ता कहीं और सो गया।",
+    "cap": "Par aaj kutta|*kahin aur* so gaya. 💀"
+   },
+   "music": "none",
+   "overlay": {
+    "type": "text",
+    "head": "",
+    "emoji": "🐕",
+    "title": "Aaj yahan|*so raha hoon*",
+    "sub": "Verma Coaching ke bahar 💤",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   },
+   "fx": [
+    [
+     "boom",
+     1.3
+    ]
+   ],
+   "post": 0.2,
+   "setOpts": {
+    "sign": "GALI NO. 7"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "sad",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "चाय ठंडी हो गई, कोई आया ही नहीं!",
+    "cap": "Chai thandi ho gayi,|*koi aaya hi nahi!* 😢"
+   },
+   "music": "sad",
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "वीर जी, कुत्ता नहीं, लिंक भेजो!",
+    "cap": "Veer ji, kutta nahi,|*link bhejo!* 😂"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "बस, कैफ़े का नाम लिखो!",
+    "cap": "Bas, cafe ka|*naam likho!*"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-cafe-type"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.6
+    ],
+    [
+     "tick",
+     2.2
+    ]
+   ],
+   "min": 2.6,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "ओ जी! मेरा कैफ़े तो चमक गया!",
+    "cap": "O ji! Mera cafe|to *chamak gaya!* 🤩"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-cafe-site"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.7
+    ],
+    [
+     "sparkle",
+     1
+    ]
+   ],
+   "pre": 0.6,
+   "min": 3.3,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1,
+     "enter": "left"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "smug",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "सर जी, मेरे ग्राहक वापस करो!",
+    "cap": "Sir ji, mere|*grahak wapas* karo!"
+   },
+   "music": "comic",
+   "setOpts": {
+    "board": "VERMA COACHING",
+    "board2": "Aaj: ganit (maths)",
+    "board3": "Shaant raho!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointup",
+     "z": 0.5
+    },
+    {
+     "who": "priya",
+     "at": "BL",
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "golu",
+     "at": "BR",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "पहले सवाल हल करेंगे, फिर चाय मिलेगी!",
+    "cap": "Pehle *sawaal hal* karenge,|phir chai milegi! 🤓"
+   },
+   "setOpts": {
+    "board": "25 chai x ₹10 = ?",
+    "board2": "Jo batayega, wahi jayega",
+    "board3": "Chai baad mein!"
+   },
+   "fx": [
+    [
+     "boom",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "भैया, अगली बार लिंक भेज देना!",
+    "cap": "Bhaiya, agli baar|*link* bhej dena! 😭"
+   },
+   "setOpts": {
+    "board": "25 chai x ₹10 = ?",
+    "board2": "Jo batayega, wahi jayega",
+    "board3": "Chai baad mein!"
+   },
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.2
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

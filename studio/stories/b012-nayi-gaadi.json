@@ -1,0 +1,207 @@
+{
+ "title": "Nayi gaadi phone mein",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सुनो! मैंने लाल गाड़ी ले ली!",
+    "cap": "Suno! Maine *laal gaadi*|le li! 🏎️"
+   },
+   "music": "win",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead",
+     "z": 0.4,
+     "enter": "left"
+    },
+    {
+     "who": "simran",
+     "at": "BR",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "right"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "कहाँ है? कहाँ है?!",
+    "cap": "Kahan hai?|*Kahan hai?!* 😍"
+   },
+   "music": "panic",
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "smug",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "यहाँ! फ़ोन में!",
+    "cap": "Yahan! *Phone mein!*"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.6
+    ]
+   ],
+   "post": 0.15,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "अरे! ये तो शोरूम की वेबसाइट है!",
+    "cap": "Arre! Ye to *showroom*|ki website hai!"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "supercar-showroom-hero",
+    "head": "Website *template*"
+   },
+   "music": "beat",
+   "fx": [
+    "whoosh"
+   ],
+   "min": 2.8,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बटन दबाओ, इंजन चालू!",
+    "cap": "Button dabao,|*engine chalu!* 🔥"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "supercar-showroom-play",
+    "head": "Sirf *₹99* + GST"
+   },
+   "fx": [
+    [
+     "tick",
+     0.5
+    ]
+   ],
+   "min": 3,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो पेट्रोल भी फ़ोन में डालना!",
+    "cap": "To *petrol* bhi|phone mein daalna!"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "गाड़ियों का शोरूम है? टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Car showroom|*template*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "title": "Sir chhutti mat karo",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste",
+     "z": 0.5
+    },
+    {
+     "who": "anu",
+     "at": "BL",
+     "mood": "sad",
+     "act": "namaste"
+    },
+    {
+     "who": "rahul",
+     "at": "BR",
+     "mood": "sad",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "सर, छुट्टी मत करो! एक और सवाल!",
+    "cap": "Sir, *chhutti mat karo!*|Ek aur sawaal! 😭"
+   },
+   "music": "comic",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "board": "Maths game",
+    "board2": "7 x 8 = ?",
+    "board3": "Level 4"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "smug",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "सर, ये मैथ्स वाला गेम है!",
+    "cap": "Sir, ye *maths wala*|*game* hai! 🎮"
+   },
+   "fx": [
+    [
+     "ding",
+     0.5
+    ]
+   ],
+   "setOpts": {
+    "board": "Maths game",
+    "board2": "7 x 8 = ?",
+    "board3": "Level 4"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "पहला, अपने गेम का आइडिया लिखो।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. Game ka *idea* likho",
+    "emoji": "💡",
+    "title": "Quiz, maths,|puzzle",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.7
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दूसरा, व्हाट्सएप पर कीमत तय करो।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "तीसरा, हम आपका गेम बनाना शुरू करते हैं।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Hum *game* banate hain",
+    "emoji": "🎮",
+    "title": "Aapka naam,|aapka game",
+    "sub": "Aapke idea ke hisaab se",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "angry",
+     "act": "pointup"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "कल टेस्ट है!",
+    "cap": "Kal *test* hai!"
+   },
+   "music": "tense",
+   "setOpts": {
+    "board": "Maths game",
+    "board2": "7 x 8 = ?",
+    "board3": "Level 4"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "वाह सर! कौन सा लेवल?",
+    "cap": "Waah sir!|*Kaun sa level?* 🤩"
+   },
+   "music": "win",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "setOpts": {
+    "board": "Maths game",
+    "board2": "7 x 8 = ?",
+    "board3": "Level 4"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना गेम बनवाओ। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna game|*banwao*",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

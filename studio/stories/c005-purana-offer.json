@@ -1,0 +1,193 @@
+{
+ "title": "2015 ka offer",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "laugh",
+     "act": "showphone"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सर, आपकी वेबसाइट पर दो हज़ार पंद्रह का ऑफ़र है!",
+    "cap": "Sir, aapki website par|*2015 ka offer* hai! 😂"
+   },
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "setOpts": {
+    "sign": "MEHTA TRAVELS"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "वो तो भतीजे ने बनाई थी!",
+    "cap": "Wo to *bhatije ne*|banayi thi! 😅"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "MEHTA TRAVELS"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "पहला, अल्फ़ा एफ़ एफ़ डॉट इन पर अपना काम बताओ।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. Apna *kaam* batao",
+    "emoji": "📝",
+    "title": "Kya bechte|ho?",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.7
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दूसरा, व्हाट्सएप पर कीमत तय करो।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "तीसरा, सात दिन में वेबसाइट तैयार।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. *7 din* mein ready",
+    "emoji": "🚀",
+    "title": "Website|taiyaar",
+    "sub": "Aapke naam ke saath",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "proud",
+     "act": "hips",
+     "shades": "drop"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "happy",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "वाह सर! पर दो हज़ार पंद्रह वाला दाम ही दे दो!",
+    "cap": "Waah sir! Par daam|*2015 wala* hi de do! 😂"
+   },
+   "label": "Nayi website",
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA TRAVELS"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

@@ -16,3 +16,13 @@
 - A a008 Golu bets 10 samose that uncle's website takes 10 seconds, whole bazaar watches, uncle loses, then types names till 2 AM
 - A a009 Sir lies to a mother about the coaching website, she wants the link now, Bobby saves him, he admits it is a sample, fees half
 - A a010 Harjeet sends one link to the family group, everyone makes their own, Mama ji ka Aaram Ghar, Bua ji still at it at 1 AM
+- A a011 Rahul part 4: aunty brings mithai for the Google wala Rahul, everyone claims to be Rahul, then she asks which Rahul broke her window, the ball says VICKY
+- A a012 Bobby fires his own dada ji and becomes maalik, interview with "link batao", then the maalik has to wash the dishes
+- A a013 Harjeet's cafe directions depend on a sleeping dog, it moves, 25 customers land in sir's maths class
+- A a014 Rohan writes "sab kuch theek karta hoon" on his page, whole mohalla brings broken things, he really teaches dance
+- A a015 Customer asks aunty "aap asli ho na?", she calls the mohalla as witnesses, website helps, then aunty asks the customer the same
+- A a016 2 AM message from Priya Shoes, papa was choosing a surprise, but the anniversary was last week
+- C c005 Travel shop website still shows the 2015 offer, made by the nephew
+- C c006 Children beg sir not to end class, it is a maths game
+- B b012 Papa bought a red car... in the phone (story with the supercar template)
+- B b013 "Ye light kisne jala ke chhodi?!" (story with the lighting template)

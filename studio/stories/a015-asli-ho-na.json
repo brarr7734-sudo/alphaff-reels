@@ -1,0 +1,386 @@
+{
+ "title": "Aap asli ho na",
+ "tune": 7,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "फ़्रॉड? मैं?! मैं फ़्रॉड लगती हूँ?",
+    "cap": "*Fraud?* Main?!|Main fraud lagti hoon? 😤"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.7
+    ]
+   ],
+   "shake": 0.7,
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "think",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "आंटी, पैसे भेज दूँ, पर आप असली हो ना?",
+    "cap": "Aunty, paise bhej dun,|par aap *asli ho na?* 🤨"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रुको! अभी गवाह बुलाती हूँ!",
+    "cap": "Ruko! Abhi|*gawah* bulati hoon! ☝️"
+   },
+   "fx": [
+    "whoosh"
+   ],
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointup",
+     "z": 0.4,
+     "enter": "drop"
+    },
+    {
+     "who": "harjeet",
+     "at": "BL",
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "golu",
+     "at": "BR",
+     "mood": "happy",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "हाँ जी! ये बिल्कुल असली हैं!",
+    "cap": "Haan ji! Ye|*bilkul asli* hain! 🙋"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "thud",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "इतने सारे लोग? अब तो पक्का फ़्रॉड है!",
+    "cap": "Itne saare log? Ab to|*pakka fraud* hai! 😱"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     1.3
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अब क्या दिखाऊँ? बेलन?!",
+    "cap": "Ab kya dikhaun?|*Belan?!* 😭"
+   },
+   "music": "sad",
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "मम्मी, वेबसाइट! बस नाम लिखो!",
+    "cap": "Mummy, *website!*|Bas naam likho! 📱"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मम्मी की रसोई...",
+    "cap": "Mummy ki Rasoi..."
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-rasoi-type"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.6
+    ],
+    [
+     "tick",
+     2.2
+    ]
+   ],
+   "min": 3.0,
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हाय! ये तो बड़े होटल जैसी है!",
+    "cap": "Haaye! Ye to *bade*|*hotel* jaisi hai! 😍"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-rasoi-site"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.7
+    ],
+    [
+     "sparkle",
+     1
+    ]
+   ],
+   "pre": 0.6,
+   "min": 3.3,
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "love",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "वाह आंटी! दो टिफ़िन भेज दो!",
+    "cap": "Waah aunty!|*Do tiffin* bhej do! 🍱"
+   },
+   "label": "Website banne ke baad"
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रुको! पहले बताओ, तुम असली हो ना?",
+    "cap": "Ruko! Pehle batao,|*tum asli ho na?* 😎"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.5
+    ]
+   ],
+   "post": 0.2,
+   "setOpts": {
+    "sign": "MUMMY KI RASOI"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug",
+     "z": 0.4
+    },
+    {
+     "who": "bobby",
+     "at": "BL",
+     "mood": "laugh",
+     "act": "wave",
+     "enter": "left"
+    },
+    {
+     "who": "uncle",
+     "at": "BR",
+     "mood": "proud",
+     "act": "pointup",
+     "enter": "right"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "दादा जी! गवाही दो!",
+    "cap": "Dada ji!|*Gawahi do!* 😂"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}
