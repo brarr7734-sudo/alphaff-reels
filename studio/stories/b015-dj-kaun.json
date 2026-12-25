@@ -1,0 +1,198 @@
+{
+ "title": "Aadhi raat ka DJ",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "आधी रात को डीजे कौन बजा रहा है?!",
+    "cap": "Aadhi raat ko *DJ*|kaun baja raha hai?!"
+   },
+   "music": "beat",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "happy",
+     "act": "showphone"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "अंकल, डीजे नहीं! वेबसाइट है!",
+    "cap": "Uncle, DJ nahi!|*Website* hai! 😎"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "स्पीकर को घुमाओ, और प्ले दबाओ!",
+    "cap": "Speaker *ghumao,*|aur *play* dabao! 🔊"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "speaker-showroom-play",
+    "head": "Template sirf *₹99* + GST"
+   },
+   "fx": [
+    [
+     "tick",
+     1.6
+    ]
+   ],
+   "min": 3.4
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बंद करो इसे! अभी के अभी!",
+    "cap": "*Band karo* ise!|Abhi ke abhi! 😤"
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "thud",
+     0.6
+    ]
+   ],
+   "post": 0.7
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "think",
+     "act": "chin",
+     "then": {
+      "at": 0.4,
+      "mood": "happy",
+      "act": "celebrate"
+     }
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "अच्छा... थोड़ा सा और बजा दो!",
+    "cap": "Achha... *thoda sa*|*aur* baja do! 🕺"
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "sparkle",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "left"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अब ये नाच कौन रहा है?!",
+    "cap": "Ab ye *naach*|kaun raha hai?! 😡"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "laugh",
+     0.9
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "स्पीकर की दुकान है? टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Speaker shop|*template*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

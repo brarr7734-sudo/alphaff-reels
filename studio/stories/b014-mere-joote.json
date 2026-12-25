@@ -1,0 +1,183 @@
+{
+ "title": "Mere joote kisne pehne",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मेरे नए जूते किसने पहने?!",
+    "cap": "Mere *naye joote*|kisne pehne?! 😡"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "scared",
+     "act": "wave"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मैंने नहीं! मेरे तो पैर ही छोटे हैं!",
+    "cap": "Maine nahi! Mere to|*pair hi chhote* hain!"
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "happy",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "पापा, पहचानो! ऐसे वाले थे?",
+    "cap": "Papa, *pehchaano!*|Aise wale the? 🔍"
+   },
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अरे! ये तो चारों तरफ़ से दिखता है!",
+    "cap": "Arre! Ye to *chaaron*|*taraf* se dikhta hai!"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "streetwear-brand-play",
+    "head": "Template sirf *₹99* + GST"
+   },
+   "music": "beat",
+   "fx": [
+    "whoosh"
+   ],
+   "min": 3.4
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा, नीचे देखो। आपने ही पहने हैं!",
+    "cap": "Papa, neeche dekho.|*AAPNE HI* pehne hain!"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.3
+    ]
+   ],
+   "post": 0.2
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead",
+     "then": {
+      "at": 0.4,
+      "mood": "smug",
+      "act": "shrug"
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तभी मैं सोचूँ, इतने आरामदायक क्यों हैं!",
+    "cap": "Tabhi sochun, itne|*aaramdayak* kyun hain!"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "जूतों की दुकान है? टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Shoe shop|*template*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

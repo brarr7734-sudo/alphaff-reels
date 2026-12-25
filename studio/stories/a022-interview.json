@@ -1,0 +1,344 @@
+{
+ "title": "Interview wale uncle",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "अंकल, सामने से हटो! मेरा इंटरव्यू है!",
+    "cap": "Uncle, *saamne se hato!*|Mera interview hai! 😤"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "narrator",
+    "text": "और इंटरव्यू में... वही अंकल बैठे थे!",
+    "cap": "Aur interview mein...|*wahi uncle* the! 💀"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     1.3
+    ]
+   ],
+   "post": 0.2
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "हे भगवान! मैं तो गई!",
+    "cap": "Main to|*gayi kaam se!* 😱"
+   },
+   "music": "panic",
+   "shake": 0.1
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "बैठिए। रास्ता तो मिल गया ना?",
+    "cap": "Baithiye. *Raasta* to|mil gaya na? 😏"
+   },
+   "music": "tense"
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "neutral",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "अपना सीवी दिखाइए।",
+    "cap": "Apna *CV* dikhaiye."
+   },
+   "fx": [
+    [
+     "thud",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "cry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सर, सीवी पर... चाय गिर गई!",
+    "cap": "Sir, CV par...|*chai gir gayi!* ☕😭"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "wrong",
+     1.0
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": -1
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "तो बाहर का रास्ता उधर है!",
+    "cap": "To *bahar ka raasta*|udhar hai! 👉"
+   },
+   "music": "sad",
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "रुकिए! मेरी वेबसाइट तो देखिए!",
+    "cap": "Rukiye! Meri *website*|to dekhiye! ✋"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "अरे! ये कार्ड तो पलटता भी है!",
+    "cap": "Arre! Ye *card* to|palat-ta bhi hai! 🤯"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "personal-portfolio-play",
+    "head": "Template sirf *₹99* + GST"
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ],
+   "min": 3.1
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "नौकरी पक्की! कल सुबह नौ बजे!",
+    "cap": "*Naukri pakki!*|Kal subah 9 baje! 🎉"
+   },
+   "music": "win",
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सर, सामने से हटो! ऑफ़िस को लेट हूँ!",
+    "cap": "Sir, *saamne se hato!*|Office ko late hoon!"
+   },
+   "label": "Agli subah",
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "cry",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "मैं भी तो लेट हूँ!",
+    "cap": "*Main bhi* to|late hoon! 😭"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.5,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना काम सबको दिखाओ। टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni|*website*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

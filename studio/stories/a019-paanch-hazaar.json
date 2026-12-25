@@ -1,0 +1,332 @@
+{
+ "title": "5000 ka card",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "shock",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पाँच हज़ार का कार्ड?! पैसे कहाँ से आए?",
+    "cap": "*₹5,000* ka card?!|Paise kahan se aaye?"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "वो... वो मेरा ही है!",
+    "cap": "Wo... wo *mera hi* hai!"
+   },
+   "fx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "चुपके चुपके पार्लर जाती हो?!",
+    "cap": "Chupke chupke|*parlour jaati* ho?! 😤"
+   },
+   "music": "panic",
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "proud",
+     "act": "crossed",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "जाती नहीं... चलाती हूँ!",
+    "cap": "Jaati nahi...|*CHALAATI* hoon! 😎"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "boom",
+     1.0
+    ]
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "happy",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "मम्मी, पार्लर की वेबसाइट बनाओ! टेम्पलेट निन्यानवे रुपये का है!",
+    "cap": "Mummy, parlour ki *website!*|Template *₹99* + GST!"
+   },
+   "rewind": true,
+   "label": "1 mahina pehle",
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55,
+   "setOpts": {
+    "sign": "SUNDAR PARLOUR"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "और ये गिफ़्ट कार्ड तो पलटता भी है!",
+    "cap": "Aur ye *gift card* to|palat-ta bhi hai! 😍"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "beauty-salon-website-play",
+    "head": "Template sirf *₹99* + GST"
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "whoosh",
+     0.8
+    ]
+   ],
+   "min": 3.1,
+   "setOpts": {
+    "sign": "SUNDAR PARLOUR"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "think",
+     "act": "idle",
+     "then": {
+      "at": 0.45,
+      "mood": "shock",
+      "act": "celebrate"
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मतलब... घर की असली बॉस तुम हो?!",
+    "cap": "Matlab... ghar ki|*asli boss* tum ho?! 😳"
+   },
+   "label": "Wapas aaj",
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "वो तो मैं हमेशा से थी!",
+    "cap": "Wo to main|*hamesha se* thi! 💅"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "happy",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तो मेरे बाल फ़्री में काट दो!",
+    "cap": "To mere *baal*|free mein kaat do! 🥺"
+   },
+   "setOpts": {
+    "sign": "SUNDAR PARLOUR"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "घरवालों का डबल रेट है!",
+    "cap": "Gharwalon ka|*DOUBLE rate* hai! 😏"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.8
+    ]
+   ],
+   "shake": 0.8,
+   "setOpts": {
+    "sign": "SUNDAR PARLOUR"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "laugh",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "गिफ़्ट कार्ड चलेगा क्या?",
+    "cap": "*Gift card*|chalega kya? 😭"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.5,
+   "setOpts": {
+    "sign": "SUNDAR PARLOUR"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आपका भी पार्लर है? टेम्पलेट का लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Parlour ki|*website*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

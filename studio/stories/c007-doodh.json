@@ -1,0 +1,200 @@
+{
+ "title": "Bees litre doodh",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "दो लीटर माँगा था, बीस लीटर दे गए!",
+    "cap": "*2 litre* maanga tha,|*20 litre* de gaye! 🥛😱"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "street",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "सौ घरों का हिसाब दिमाग में रखता हूँ जी!",
+    "cap": "*100 gharon* ka hisaab|dimaag mein hai ji! 🤯"
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "पहला, अल्फ़ा एफ़ एफ़ डॉट इन पर अपनी ऐप का आइडिया लिखो।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. App ka *idea* likho",
+    "emoji": "🥛",
+    "title": "Kiske ghar|kitna doodh?",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.7
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दूसरा, व्हाट्सएप पर कीमत तय करो।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "तीसरा, हम आपकी ऐप पर काम शुरू करते हैं।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Hum *app* banate hain",
+    "emoji": "📲",
+    "title": "Aapka kaam,|aapki app",
+    "sub": "Aapke idea ke hisaab se",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अब ऐप में लिखा है, दो लीटर!",
+    "cap": "Ab *app mein* likha hai,|2 litre! 😎"
+   },
+   "music": "win",
+   "label": "App ke baad",
+   "fx": [
+    [
+     "ding",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "cry",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "और इस अठारह लीटर की खीर कौन खाएगा?",
+    "cap": "Aur is 18 litre ki|*kheer* kaun khayega? 😭"
+   },
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.3
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपने काम की ऐप बनवाओ। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni app|*banwao*",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

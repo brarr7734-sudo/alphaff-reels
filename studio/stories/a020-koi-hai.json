@@ -1,0 +1,358 @@
+{
+ "title": "Is ghar mein koi hai",
+ "tune": 7,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "scared",
+     "act": "idle"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "इस घर में... कोई है!",
+    "cap": "Is ghar mein...|*koi hai!* 😨"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared",
+     "act": "wave"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "नहीं मैडम! घर बिल्कुल खाली है!",
+    "cap": "Nahi madam! Ghar|*bilkul khaali* hai! 😅"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "तो ये खर्राटे किसके हैं?!",
+    "cap": "To ye *kharrate*|kiske hain?! 😱"
+   },
+   "fx": [
+    [
+     "buzz",
+     0
+    ],
+    [
+     "buzz",
+     0.8
+    ]
+   ],
+   "music": "panic"
+  },
+  {
+   "set": "street",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "smug",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "दिन में टाइम नहीं? रात को घर दिखा दूँगा!",
+    "cap": "Din mein time nahi?|*Raat ko* dikha dunga!"
+   },
+   "rewind": true,
+   "label": "Usi shaam",
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "pre": 0.55,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist",
+     "enter": "pop",
+     "z": -0.2
+    },
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "कौन है?! इतनी रात को?!",
+    "cap": "*KAUN HAI?!*|Itni raat ko?!"
+   },
+   "label": "Wapas raat",
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "भूत! भूत! भागो!",
+    "cap": "*BHOOT! BHOOT!*|Bhaago! 👻"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "sleepy",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "भूत नहीं! मैं इस घर का मालिक हूँ!",
+    "cap": "Bhoot nahi! Main is ghar|ka *maalik* hoon! 😩"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.2
+    ]
+   ],
+   "post": 0.2
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "घर कल खाली होगा। आज नहीं!",
+    "cap": "Ghar *kal* khaali hoga.|Aaj nahi! 😤"
+   },
+   "music": "comic"
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "फ़ोटो लिंक पर भेज देते, तो मैं दिन में देख लेती!",
+    "cap": "Ghar ki photo|*link par* bhej dete na!"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "घर की फ़ोटो, दाम, पता, सब एक लिंक पर। सात दिन में तैयार।",
+    "cap": "Photo, daam, pata: *ek link.*|*7 din* mein ready."
+   },
+   "overlay": {
+    "type": "site",
+    "page": "website",
+    "head": "Property ki *website*"
+   },
+   "music": "beat",
+   "flash": 0.6,
+   "setOpts": {
+    "sign": "MEHTA PROPERTY"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "happy",
+     "act": "phone"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "वाह! घर पसंद आ गया। बस एक सवाल...",
+    "cap": "Ghar *pasand* aa gaya.|Bas ek sawaal... 😊"
+   },
+   "label": "Kuch din baad",
+   "music": "win",
+   "fx": [
+    "sparkle"
+   ],
+   "setOpts": {
+    "sign": "MEHTA PROPERTY"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "cry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "अंकल खर्राटे साथ ले जाएँगे ना?",
+    "cap": "Uncle *kharrate* saath|le jayenge na? 🤣"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.4,
+   "setOpts": {
+    "sign": "MEHTA PROPERTY"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपने काम का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

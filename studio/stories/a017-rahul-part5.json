@@ -1,0 +1,379 @@
+{
+ "title": "Rahul part 5",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "happy",
+     "act": "showphone"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "गूगल पर लिखा है, मेरा बेटा फ़र्स्ट आता है!",
+    "cap": "Google par likha hai,|mera beta *FIRST* aata hai!"
+   },
+   "label": "PART 5",
+   "music": "win",
+   "fx": [
+    "ding"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "मर गया! वो तो मैंने खुद लिखा था!",
+    "cap": "Mar gaya! Wo to|*maine khud* likha tha!"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate",
+     "z": 0.4
+    },
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "happy"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मिठाई खाओ! मेरा राहुल फ़र्स्ट आया है!",
+    "cap": "*Mithai khao!* Mera|Rahul first aaya hai!"
+   },
+   "music": "comic",
+   "fx": [
+    "sparkle"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "laugh",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "sad",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "भाई, तू फ़र्स्ट? कौन से स्कूल में?",
+    "cap": "Bhai, tu first?|*Kaun se* school mein?"
+   },
+   "fx": [
+    "laugh"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "अच्छा? किसका बेटा फ़र्स्ट आया है?",
+    "cap": "Achha? *Kiska beta*|first aaya hai? 🤨"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "proud",
+     "act": "hips"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "think"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सर, मेरा राहुल! गूगल पर लिखा है!",
+    "cap": "Sir, *mera Rahul!*|Google par likha hai!"
+   },
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointup",
+     "then": {
+      "at": 0.5,
+      "mood": "laugh",
+      "act": "belly"
+     }
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "फ़र्स्ट तो आता है... पीछे से!",
+    "cap": "First to aata hai...|*PEECHHE SE!* 💀"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.5
+    ],
+    [
+     "laugh",
+     1.7
+    ]
+   ],
+   "post": 0.35,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "राहुल! खानदान की नाक कटवा दी!",
+    "cap": "*RAHUL!* Khandaan ki|naak katwa di! 😡"
+   },
+   "music": "panic",
+   "shake": 0.1,
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "तुम भी तो मेरे ही स्टूडेंट थे। याद है?",
+    "cap": "Tum bhi to *mere hi*|student the. Yaad hai?"
+   },
+   "music": "tense",
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "तुम भी पीछे से फ़र्स्ट थे!",
+    "cap": "Tum bhi *peechhe se*|*first* the! 🤣"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.2,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": "drop"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "sad",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "पापा, ये तो खानदानी रिकॉर्ड है!",
+    "cap": "Papa, ye to|*khandaani record* hai!"
+   },
+   "fx": [
+    [
+     "thud",
+     0.5
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "नाम, गाँव, काम लिखो। पर सच लिखना! सिर्फ़ नौ सौ निन्यानवे रुपये।",
+    "cap": "Naam, gaon, kaam likho.|Par *sach* likhna! *₹999*"
+   },
+   "overlay": {
+    "type": "reel"
+   },
+   "music": "beat",
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आपका नाम आता है गूगल पर? लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

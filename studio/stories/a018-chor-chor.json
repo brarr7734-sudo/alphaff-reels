@@ -1,0 +1,340 @@
+{
+ "title": "Chor chor",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चोर! चोर! पकड़ो इसे!",
+    "cap": "*CHOR! CHOR!*|Pakdo ise! 😱"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "scared",
+     "act": "wave"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "आंटी जी, मैं प्लंबर हूँ! आपने ही बुलाया था!",
+    "cap": "Aunty ji, main *plumber* hoon!|Aapne hi bulaya tha!"
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हर चोर यही कहता है! सबूत दो!",
+    "cap": "Har chor yahi kehta hai!|*Saboot do!* 😤"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "सबूत? ये देखो, मेरा पाना!",
+    "cap": "Saboot? Ye dekho,|*mera paana!* 🔧"
+   },
+   "fx": [
+    [
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पाना तो चोर के पास भी होता है!",
+    "cap": "Paana to *chor ke*|paas bhi hota hai! 🤨"
+   },
+   "fx": [
+    [
+     "wrong",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अच्छा? तो गूगल पर मेरा नाम देखो!",
+    "cap": "Achha? To *Google par*|mera naam dekho! 😎"
+   },
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "think",
+     "act": "phone",
+     "then": {
+      "at": 0.55,
+      "mood": "shock",
+      "act": "idle"
+     }
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हरजीत सिंह, प्लंबर... अरे, ये तो सच्चा है!",
+    "cap": "Ye to *sachcha* nikla!"
+   },
+   "overlay": {
+    "type": "result",
+    "query": "Harjeet Singh plumber Rampura",
+    "title": "Harjeet Singh, Plumber",
+    "desc": "Rampura. Nal, tanki, motor, sab ka kaam."
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.6
+    ]
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "कुछ हफ़्ते पहले पेज बनवाया था। नौ सौ निन्यानवे में!",
+    "cap": "Kuch hafte pehle page|banwaya tha. *₹999* mein!"
+   },
+   "overlay": {
+    "type": "reel"
+   },
+   "music": "beat"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "love",
+     "act": "namaste"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "happy",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "माफ़ करना बेटा! चाय पियोगे?",
+    "cap": "Maaf karna beta!|*Chai* piyoge? ☕"
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "idle",
+     "enter": "left"
+    }
+   ],
+   "line": {
+    "who": "narrator",
+    "text": "तभी, खिड़की से कोई अंदर आया।",
+    "cap": "Tabhi, *khidki se*|koi andar aaya... 👀"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चोर! चोर!",
+    "cap": "*CHOR! CHOR!* 😡"
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अरे, मैं तुम्हारा पति हूँ! चाबी भूल गया था!",
+    "cap": "Arre, main tumhara *pati*|hoon! Chaabi bhool gaya!"
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पति? गूगल पर नाम दिखाओ!",
+    "cap": "Pati? *Google par*|naam dikhao! 😏"
+   },
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "boom",
+     0.4
+    ],
+    [
+     "laugh",
+     0.7
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "लोग आपको गूगल पर ढूँढें तो? लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}

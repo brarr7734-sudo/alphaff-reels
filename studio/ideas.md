@@ -26,3 +26,13 @@
 - C c006 Children beg sir not to end class, it is a maths game
 - B b012 Papa bought a red car... in the phone (story with the supercar template)
 - B b013 "Ye light kisne jala ke chhodi?!" (story with the lighting template)
+- A a017 Rahul part 5: papa reads "first aata hai" on Rahul's page and gives out mithai, sir says first from the back, and papa was the same in school
+- A a018 Aunty takes Harjeet the plumber for a chor, his name on Google proves him right, then papa climbs in through the window and must prove himself too
+- A a019 Papa finds a ₹5,000 parlour card, "chupke jaati ho?", mummy runs the parlour, double rate for family
+- A a020 Property dealer shows an "empty" house at night, kharrate from inside, the ghost is the owner, buyer asks if he takes the snoring along
+- A a021 Golu tastes 40 free samples at Mitha Cafe, asks the website for a sample button, gets the bill
+- A a022 Priya scolds an uncle on the road, he is her interviewer, chai on the CV, her website saves her, same scolding next morning
+- C c007 Milkman gives 20 litres instead of 2, app
+- C c008 Sweet shop board says SWEATS, everyone asks for sweaters
+- B b014 Papa's new shoes are missing, he is wearing them (story with the streetwear template)
+- B b015 Midnight DJ is the speaker website, angry uncle ends up dancing (story with the speaker template)

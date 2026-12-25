@@ -1,0 +1,385 @@
+{
+ "title": "Sirf sample",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "happy",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "ये लड़का दो घंटे से सिर्फ़ चख रहा है!",
+    "cap": "Ye ladka *2 ghante se*|sirf chakh raha hai!"
+   },
+   "music": "comic",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "एक और सैंपल दो। अभी पक्का नहीं हूँ!",
+    "cap": "*Ek aur sample* do.|Abhi pakka nahi hoon!"
+   },
+   "fx": [
+    [
+     "pop",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "left"
+    },
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy",
+     "act": "wave",
+     "enter": "pop"
+    },
+    {
+     "who": "anu",
+     "at": "R",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "right"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "भैया! हमें भी सैंपल!",
+    "cap": "Bhaiya!|*Hamein bhi sample!* 🙋"
+   },
+   "music": "panic",
+   "fx": [
+    "whoosh"
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "बिका एक भी नहीं, चख गए चालीस!",
+    "cap": "Bika *ek bhi nahi,*|chakh gaye *chaalis!* 😭"
+   },
+   "music": "sad",
+   "fx": [
+    [
+     "boom",
+     0.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "sad"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मेन्यू का लिंक भेजते, तो भीड़ नहीं लगती!",
+    "cap": "*Menu ka link* bhejte,|to bheed nahi lagti!"
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "लिंक? वो कौन सी मिठाई है?",
+    "cap": "Link? Wo *kaun si*|mithai hai? 🤔"
+   },
+   "fx": [
+    [
+     "wrong",
+     0.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "नाम लिखो, मीठा कैफ़े!",
+    "cap": "Naam likho... *Mitha Cafe!*"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-cafe-type"
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.6
+    ],
+    [
+     "tick",
+     2.2
+    ]
+   ],
+   "min": 2.6,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "ओ बल्ले बल्ले! ये मेरा कैफ़े है?!",
+    "cap": "O balle balle! Ye|*mera cafe* hai?! 🤩"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-cafe-site"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.7
+    ],
+    [
+     "sparkle",
+     1
+    ]
+   ],
+   "pre": 0.6,
+   "min": 3.3,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "happy",
+     "act": "phone"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "भैया, मेन्यू देख लिया। दो केक पैक कर दो!",
+    "cap": "Menu dekh liya.|*Do cake* pack kar do!"
+   },
+   "label": "Kuch din baad",
+   "fx": [
+    "sparkle"
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "sad",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "वीर जी, इसमें सैंपल का बटन कहाँ है?",
+    "cap": "Veer ji, isme *sample ka*|*button* kahan hai? 🥺"
+   },
+   "music": "sad",
+   "fx": [
+    [
+     "tick",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "बटन नहीं है। पर चालीस सैंपल का बिल है!",
+    "cap": "Button nahi hai. Par *40*|*sample ka bill* hai! 🧾"
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "boom",
+     1.0
+    ],
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "post": 0.5,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है!",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.9,
+   "flash": 0.7
+  }
+ ]
+}
