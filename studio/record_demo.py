@@ -41,7 +41,8 @@ def rec(b,n,FF):
     pg.goto(f'https://alphaff.in/demo/{n}/',wait_until='load',timeout=60000)
     adv=lambda ms,k:[(pg.clock.run_for(ms),pg.evaluate(STEP,ms)) for _ in range(k)]
     adv(100,25)
-    y=pg.evaluate("()=>{const e=document.querySelector('#play');const r=e.getBoundingClientRect();return Math.round(r.top+scrollY+Math.max(0,(r.height-innerHeight)/2))}")
+    pg.evaluate("()=>{for(const e of document.querySelectorAll('body *'))if(getComputedStyle(e).position==='fixed'&&/Buy this template/.test(e.textContent||''))e.style.display='none'}")
+    y=pg.evaluate("""(q)=>{const r=document.querySelector('#play').getBoundingClientRect();let y=r.top+scrollY+Math.max(0,(r.height-innerHeight)/2);const b=[...document.querySelectorAll(q)].map(e=>e.getBoundingClientRect().bottom+scrollY);return Math.round(Math.max(y,Math.max(...b)+26-innerHeight))}""",','.join('#play '+a[2] for a in acts))
     pg.evaluate(f"window.scrollTo({{top:{y},behavior:'instant'}})"); pg.wait_for_timeout(1300); adv(100,25); pg.wait_for_timeout(500)
     ev=[(round(a[0]*FPS),1,a[2],a[3]) for a in acts]+[(round((a[0]+(a[4] if a[1]=='hold' else .08))*FPS)+(a[1]!='hold'),0,a[2],a[3]) for a in acts]
     d=f'fr/{n}'; os.makedirs(d,exist_ok=True); N=round(secs*FPS)
