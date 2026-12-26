@@ -11,9 +11,9 @@ import sys,time,subprocess,os,glob
 FPS=12
 STEP="""(ms)=>{for(const a of document.getAnimations()){try{if(a.playState==='finished'||a.playState==='idle')continue;if(!a.__p){a.__p=1;a.pause();a.currentTime=0;continue}a.currentTime=(a.currentTime||0)+ms;const e=a.effect&&a.effect.getComputedTiming().endTime;if(e!==undefined&&isFinite(e)&&a.currentTime>=e)a.finish()}catch(e){}}const r=window.__r;if(r){r.t+=ms;const k=Math.min(1,r.t/420);r.e.style.opacity=k>=1?0:(1-k)*.95;r.e.style.transform=`translate(-50%,-50%) scale(${.35+k*1.1})`}}"""
 RIP="""([x,y])=>{let e=document.getElementById('__rp');if(!e){e=document.createElement('div');e.id='__rp';for(const[k,v]of Object.entries({position:'fixed',width:'92px',height:'92px',borderRadius:'50%',border:'6px solid #fff',boxShadow:'0 0 18px rgba(0,0,0,.55)',zIndex:99999,pointerEvents:'none'}))e.style[k]=v;document.documentElement.append(e)}e.style.left=x+'px';e.style.top=y+'px';window.__r={e,t:0}}"""
-# name: (seconds, [(time, tap or hold, selector inside #play, which one, seconds held)])
+# name: (seconds, [(time, tap or hold, selector inside #play, which one, seconds held)], optional page height: 700 when picture and buttons do not fit in 640)
 T={
-'gold-jewellery-boutique':(3.6,[(.4,'tap','.turn',0),(1.5,'tap','.lamp-btn',0),(2.5,'tap','.turn',0)]),
+'gold-jewellery-boutique':(3.6,[(.4,'tap','.turn',0),(1.5,'tap','.lamp-btn',0),(2.5,'tap','.turn',0)],700),
 'football-store':(3.2,[(.5,'tap','.go',0),(1.9,'tap','.go',0)]),
 'nail-art-studio':(3.4,[(.5,'tap','.sw',3),(1.3,'tap','.sw',1),(2.1,'tap','.sw',4)]),
 'makeup-studio':(3.4,[(.5,'tap','.sw',2),(1.3,'tap','.sw',4),(2.1,'tap','.sw',1)]),
@@ -26,7 +26,7 @@ T={
 'ethnic-fashion-store':(3.4,[(.9,'tap','.lights',0)]),
 'sneaker-universe':(3.4,[(.5,'tap','.go',0),(1.3,'tap','.go',0),(2.1,'tap','.go',0)]),
 'travel-adventure':(3.6,[(.4,'tap','.go',0),(2.0,'tap','.go',0)]),
-'luxury-watch-showroom':(3.2,[(.9,'tap','.go',0)]),
+'luxury-watch-showroom':(3.2,[(.9,'tap','.go',0)],700),
 'perfume-boutique':(3.2,[(.5,'tap','.go',0),(1.7,'tap','.go',0)]),
 'chocolate-boutique':(3.0,[(.6,'tap','.go',0)]),
 'pizza-experience':(3.2,[(.5,'tap','.go',0)]),
@@ -37,7 +37,7 @@ T={
 'space-explorer':(3.6,[(.4,'tap','.go',0)]),
 }
 def rec(b,n,FF):
-    secs,acts=T[n]; t0=time.time(); c=b.new_context(viewport={'width':360,'height':640},device_scale_factor=2,has_touch=True,is_mobile=True); pg=c.new_page(); pg.clock.install()
+    secs,acts=T[n][:2]; vh=(T[n]+(640,))[2]; t0=time.time(); c=b.new_context(viewport={'width':round(vh*.5625),'height':vh},device_scale_factor=1280/vh,has_touch=True,is_mobile=True); pg=c.new_page(); pg.clock.install()
     pg.goto(f'https://alphaff.in/demo/{n}/',wait_until='load',timeout=60000)
     adv=lambda ms,k:[(pg.clock.run_for(ms),pg.evaluate(STEP,ms)) for _ in range(k)]
     adv(100,25)
@@ -54,7 +54,7 @@ def rec(b,n,FF):
             else: pg.mouse.up()
         pg.clock.run_for(83); pg.evaluate(STEP,1000/FPS); pg.screenshot(type='jpeg',quality=93,path=f'{d}/{f:03d}.jpg')
     c.close(); o=f'clips/{n}-play.mp4'
-    subprocess.run([FF,'-y','-loglevel','error','-framerate','12','-i',d+'/%03d.jpg','-c:v','libx265','-preset','medium','-crf','30','-tag:v','hvc1','-x265-params','log-level=error:keyint=240:pools=1:frame-threads=1','-pix_fmt','yuv420p',o],check=True)
+    subprocess.run([FF,'-y','-loglevel','error','-framerate','12','-i',d+'/%03d.jpg','-vf','scale=720:1280','-c:v','libx265','-preset','fast','-crf','33','-tag:v','hvc1','-x265-params','log-level=error:keyint=240:pools=1:frame-threads=1','-pix_fmt','yuv420p',o],check=True)
     print(n,N,'frames',round(time.time()-t0,1),'s',os.path.getsize(o),flush=True)
 def main():
     import imageio_ffmpeg; from playwright.sync_api import sync_playwright; from PIL import Image,ImageDraw

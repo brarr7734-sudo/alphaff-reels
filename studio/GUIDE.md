@@ -1,10 +1,28 @@
 # alphaff reel studio
 
-Makes the 10 daily reels for Instagram **@alphaforfacult**, which sells the services of **alphaff.in**. Owner: Karan (Punjab, India).
+Makes the 10 daily reels for Instagram **@alphaforfacult** and the 2 daily YouTube Shorts, which sell the services of **alphaff.in**. Owner: Karan (Punjab, India). For Shorts read this whole guide, then the section "YouTube Shorts" at the end.
 
 Every day has 10 reels: **6 Plan A** (animated Hindi stories), **2 Plan C** (website, app or game orders), **2 Plan B** (template showcases with an original beat). Karan chose this mix on 23 December 2026 because the stories bring the traffic.
 
-What the first two days showed: stories got 122 to 538 views and 31 to 44% left in the first 3 seconds. The game reel (Plan C with characters) got 113. Plain template showcases got 8 to 35 views and 74 to 100% left in the first 3 seconds. Best so far: Rahul part 2 (school, friends, a jealous rival, the teacher's twist).
+## What the numbers say (38 reels, checked 26 December 2026)
+Average watch time was compared with the scene times of every story. Follow these lessons in every new video.
+
+1. **People stay for family and friends, they leave for business talk.** Share of viewers gone in the first 3 seconds ("skip"):
+   - 24 to 30%: a secret, an accusation or a mix-up between two people. "Main hi Rahul hoon!" 24%, "Mera beta FIRST aata hai" 25%, "₹5,000 ka card?!" 25%, Rahul famous in school 29%, "Raat ke 2 baje kiska message hai?" 29%, sweater at the mithai shop 30%.
+   - 40 to 52%: the first line is about a shop, a job, a website or an order. "Website? Wo to bade logon ki hoti hai" 44%, "Dukaan khuli hai" 40%, naukri 46%, courier 48%.
+   - 67 to 100%: a plain template on a phone with text. 10 of these got 12 to 46 views each. **Do not make them any more.**
+2. **Most viewers leave after 5 to 12 seconds, in scene 3 to 5.** In most stories alphaff.in was first named or shown at 28 to 35 seconds. So almost nobody ever heard about alphaff.in: 3,847 people reached, 3 profile visits, 0 link taps.
+3. **Shorter stories are watched further.** 17 second stories: 42 to 50% watched. 33 to 40 second stories: 16 to 39%.
+4. Best so far: Rahul part 2 (587 views, 15 seconds watched, the only one people shared), raat ke 2 baje (456), papa ki laal gaadi (397, a template inside a family joke).
+
+**So every video now follows these rules:**
+- **First line: a person accuses, hides, confesses or misunderstands.** Something a viewer would lean in to hear from the next room. Never open with the words website, dukaan, order, customer, app, template or naukri. Two people face to face in the first shot is safest. The first line is over in 2.5 seconds.
+- **A new turn every 4 seconds.** By scene 3 the question of the hook must get bigger, not answered. Give the answer after the product, never before.
+- **The product is inside the joke and comes in by second 8 to 10** (scene 3 or 4). It must be the cause, the proof or the solution of the trouble, not an advert after it.
+- **`"tag":"alphaff.in"`** at the top level of every story file. It keeps the address on screen from the first second, so also those who leave early have seen it.
+- **22 to 30 seconds, 8 to 10 scenes.** Only the running Rahul series may go to 38.
+- The last joke leads back to the first line, so that people watch it twice.
+- Say the pitch in one breath: what it is, the price, the address.
 
 ## Set up (new computer)
 `cd studio && bash setup.sh` installs the tools and downloads the Hindi voice (Kokoro, Apache 2.0, free for business use). About 2 minutes. If the voice model is missing nothing can be spoken.
@@ -17,7 +35,7 @@ What the first two days showed: stories got 122 to 538 views and 31 to 44% left 
 
 ## The goal is customers, not only views
 Karan needs orders. On 23 December, 979 people saw the reels, 2 opened the profile and nobody tapped the link. So:
-- **Talk to buyers.** Of the 6 stories, 4 have a business owner as the hero with a problem they know from daily life: shop, parlour, coaching centre, dhaba, garage, boutique, gym, property, freelancer. Cities as well as villages. The other 2 are for reach (Rahul and friends, family comedy).
+- **Talk to buyers through people.** The hero may own a shop, parlour, gym or coaching centre, but the trouble is always between people: wife and husband, mother and son, friends, neighbours, teacher and class. The business is where it happens, not what the first line is about. Cities as well as villages.
 - **One thing to do.** Every reel ends with the same single step, in the voice, on the end card and in the caption. Never two.
 - **The step is the free page**, `alphaff.in/free`: type your shop's name and see a website with that name in a few seconds, no login. Then one tap sends the order on WhatsApp. First check that it is live, with the Composio remote bash tool: `curl -s -o /dev/null -w "%{http_code}" https://alphaff.in/free`. If the answer is not 200, use "link in bio (alphaff.in)" as before and never mention the free page.
   - Voice: "अपनी दुकान का नाम लिखो, और अपनी वेबसाइट फ्री में देखो। लिंक बायो में है।" Card title `Apni website|*free mein dekho*`, price `Link in bio 👇`. Caption: "Apni dukaan ka naam likho, website free mein dekho 👉 link in bio (alphaff.in)".
@@ -41,7 +59,7 @@ Karan needs orders. On 23 December, 979 people saw the reels, 2 opened the profi
 - Do not repeat an idea. Read the names in `stories/` and `shows/` and `ideas.md` first, and add yours to `ideas.md`.
 
 ## Plan A: how to write a story that people finish
-35 to 45 seconds, 10 to 13 scenes, one line per scene, 4 to 10 words per line. Hook in the first scene: the angriest, funniest or strangest moment, then "rewind" to how it began. One clear problem, one twist near the end, a joke after the solution. Sell in at most 2 scenes plus the last card. Mix the products: name on Google, templates, website. Bring back characters people comment on. End with a question or a "Part 2" when the story deserves one.
+22 to 30 seconds, 8 to 10 scenes, one line per scene, 4 to 10 words per line. Hook in the first scene: the angriest, funniest or strangest moment. A "rewind" only if the story needs it, because it costs 3 seconds. One clear problem, one twist near the end, a joke after the solution. Sell in at most 2 scenes plus the last card. Mix the products: name on Google, templates, website. Bring back characters people comment on. End with a question or a "Part 2" when the story deserves one.
 
 Six stories a day must feel like six different videos. In one day use at least 4 different settings or casts (school, home, shop, street, office), at most 2 parts of a running series such as Rahul, and spread the products: about 2 name on Google, 2 templates, 2 website, app or game. Vary the first shot too: a shout, a question, a strange object, a phone message, silence. Render each story on its own, one after the other; six take about an hour.
 
@@ -70,15 +88,16 @@ Six stories a day must feel like six different videos. In one day use at least 4
 Same tool, 18 to 25 seconds, 6 or 7 scenes: a character with a real business problem, three simple steps, a happy ending, the end card "Order: Link in bio 👇". Over a week use website about 7 times, app 4, game 3.
 
 ## Plan B
-Only 2 a day, so make them count. A showcase that opens on a phone with text loses almost everyone in 3 seconds. At least one of the two should be made with `build.py` instead: a character reacts first (surprise, a bet, an argument), then the template on the phone with overlay `clip`, then the end card with ₹99 + GST. 15 to 22 seconds.
+2 a day, both made with `build.py`. No plain showcases (`show.py`), they lose 9 of 10 viewers in 3 seconds. The recipe that worked (b012, 397 views): somebody makes a big claim at home ("Maine laal gaadi le li!"), everybody runs, and then it is a website on the phone (overlay `clip`). The template must be the surprise of the joke. 16 to 24 seconds, end card ₹99 + GST.
 
-For the plain showcase: 12 to 17 seconds. `clips/` holds the footage: NAME-hero (opening), NAME-play (the interactive part), NAME-shop (products). Look at a clip before you write about it, and only claim what it shows. Good ones without photos: streetwear-brand, custom-shoe-studio, sofa-showroom, modern-furniture-store, speaker-showroom, luxury-fashion-runway (3D objects that turn), digital-banking-website, personal-portfolio, beauty-salon-website (cards that flip). Do not use burger-experience.
-```json
-{"title":"..","bpm":132,"style":"phonk","seed":7,"key":0,"theme":["#14060a","#8c1020","#ff4a4a"],
- "hook":"Is website ka|*engine* start|hota hai 🔊",
- "shots":[{"clip":"supercar-showroom-hero","beats":5,"head":"Car showroom|*website*","tag":"Real photos"}]}
-```
-style: phonk, house, trap, lofi, bhangra. Change bpm, seed and key every time so no two reels sound the same. theme: dark background, glow, bright accent. A shot may have `from` (seconds into the clip) and `speed`. Vary the idea too: one template, "3 websites for X", "which one would you pick, 1 2 or 3?", before and after, one feature close up. End is always ₹99 + GST.
+## Templates: a different one every time
+Karan has 100+ templates and people kept seeing the same car, shoes and coaching centre. So:
+- **Never use a template that is in `templates-used.md` with a date in the last 14 days.** After making a video, add a line there: date, template, video id. This counts for Instagram and YouTube together.
+- `supercar`, `custom-shoe`, `restaurant`, `education` (coaching), `sofa` and `furniture` rest until 20 January 2027.
+- Clips to use, `NAME-play`, about 3.4 seconds each. Look at the clip before you write about it, and only claim what it shows:
+  - CLIPTABLE
+- More templates can be filmed with `record_demo.py` (read its first lines). The full list is on alphaff.in/templates.
+- What a ₹99 template is: a ready one page website that the buyer opens and edits. It shows products and has the special moving part. **It does not take payments or orders by itself**, so no "order aa gaya" from a template. For orders the customer asks for a full website.
 
 ## Captions
 Hinglish, warm and funny, first line works as a hook. Ask one easy question that gets comments. Product and "link in bio (alphaff.in)". For ₹999 add "Google ko page dikhane mein kuch din se kuch hafte lagte hain." 5 to 8 hashtags that fit, not the same set every time. Every caption's first line must be different from all earlier ones: the poster uses it to avoid posting twice.
@@ -88,3 +107,14 @@ Hinglish, warm and funny, first line works as a hook. Ask one easy question that
 [{"date":"2026-12-24","hour":6,"plan":"B","id":"b006-x","thumb_ms":1500,"caption":"..."}]
 ```
 Hours 6 to 15 (India time), one reel each. Order: 6 A, 7 A, 8 C, 9 A, 10 B, 11 A, 12 A, 13 C, 14 A, 15 B. Put the running series (Rahul) at 7, and the strongest new story at 11.
+
+## YouTube Shorts (channel @alphaapkstore, 2 a day: 6 PM and 6 AM India time)
+The channel is there to sell two things: **name on Google (₹999)** and **templates (₹99 + GST)**. Of the two daily Shorts one is for each. Made with `build.py` like the stories, same rules, and even pickier: only the two best ideas of the day.
+- **Name on Google**: start from something everybody has felt. Somebody searches a name and finds a stranger, nobody, or too much. Examples: y001 (friends search themselves), y002 (wife finds another Chaman Lal with two wives).
+- **Templates**: the big claim that turns out to be a website, or a family secret on a phone. Example: y003 (papa brings home gold). Always a template that was not used in the last 14 days.
+- An Instagram story that did really well (over 300 views and skip under 30%) may be made again for YouTube instead of a new one, once, with the ending changed as below. Used so far: a002.
+- **Links in a Short's description and comments cannot be tapped**, and there is no "link in bio". So never say or write "link in bio". Say "अल्फ़ा एफ़ एफ़ डॉट इन" in the pitch, keep `"tag":"alphaff.in"`, and end with a `cta` card that has `"pill":"alphaff.in"` and a `price` text of its own (without `price` it writes "Link in bio").
+- 18 to 32 seconds. No PART numbers: every Short must work for somebody who has never seen the channel.
+- Ids start with `y`: y004, y005 and so on. Add the ideas to `ideas.md`.
+- **Title**: up to 70 letters, Hinglish, the hook as a question or shock, one emoji, `#shorts` at the end. **Description**: one funny line, one question, then the product with its full address, the honest line for ₹999 ("Google ko page dikhane mein kuch din se kuch hafte lagte hain"), 5 or 6 hashtags. Category 23 (comedy). Not made for kids: the videos are for adults who own a name or a shop.
+- Uploading: `yt_upload.md`.

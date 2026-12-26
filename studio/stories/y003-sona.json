@@ -1,0 +1,295 @@
+{
+ "title": "Sona laaya hoon",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "proud",
+     "act": "hips"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "love"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "आँखें बंद करो! तुम्हारे लिए सोना लाया हूँ!",
+    "cap": "Aankhein band karo!|*SONA* laaya hoon! 😍"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सोना? पूरा सेट?!",
+    "cap": "*Sona?!* Poora set?!"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate",
+     "z": 0.6
+    },
+    {
+     "who": "bobby",
+     "at": "BL",
+     "mood": "shock",
+     "act": "celebrate"
+    },
+    {
+     "who": "golu",
+     "at": "BR",
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "सब आ जाओ! मम्मी को सोना मिल गया!",
+    "cap": "Sab aa jao! Mummy ko|*sona mil gaya!* 🎉"
+   },
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "gold-jewellery-boutique-play",
+    "head": "Sona... *phone mein* 😂"
+   },
+   "line": {
+    "who": "papa",
+    "text": "ये लो! किताब खोलो, लैंप जलाओ!",
+    "cap": "Ye lo! Kitaab kholo,|*lamp* jalao! ✨"
+   },
+   "min": 3.3,
+   "music": "filmy",
+   "fx": [
+    [
+     "ding",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये तो वेबसाइट है!",
+    "cap": "Ye to *WEBSITE* hai!! 😡"
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अपनी दुकान की है! टेम्पलेट सिर्फ़ निन्यानवे का!",
+    "cap": "Apni dukaan ki hai!|Template sirf *₹99* + GST!"
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "love"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सच में? हमारी अपनी सोने की दुकान?!",
+    "cap": "Sach mein? *Hamari apni*|sone ki dukaan?! 🥹"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "CHAMAN JEWELLERS"
+   },
+   "cam": "low",
+   "label": "Agle din, dukaan par",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये हार, वो कंगन, और पूरा सेट! पैक करो!",
+    "cap": "Ye haar, wo kangan,|aur *poora set!* Pack karo! 😎"
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "CHAMAN JEWELLERS"
+   },
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "और... पैसे?",
+     "cap": "Aur... *paise?* 😰"
+    },
+    {
+     "gap": 0.15,
+     "who": "aunty",
+     "text": "घर की दुकान है ना!",
+     "cap": "*Ghar ki dukaan* hai na! 💅"
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.4
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "pill": "alphaff.in",
+    "price": "₹99 + GST har ek"
+   },
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? अपनी वेबसाइट चुनो!",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

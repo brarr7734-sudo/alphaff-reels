@@ -1,0 +1,280 @@
+{
+ "title": "Google par do biwiyan",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "गूगल पर लिखा है, तुम्हारी दो बीवियाँ हैं?!",
+    "cap": "Google par likha hai,|tumhari *DO biwiyan* hain?!"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "दो? मुझे तो एक का बर्थडे याद नहीं रहता!",
+    "cap": "*Do?!* Mujhe to ek ka|birthday yaad nahi rehta! 😭"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "chaman lal",
+    "title": "Chaman Lal",
+    "desc": "2 shaadi, 5 bachche, 1 bhains.",
+    "note": "Kahani ka example",
+    "at": 0.05
+   },
+   "line": {
+    "who": "aunty",
+    "text": "चमन लाल! दो शादी, पाँच बच्चे, एक भैंस!",
+    "cap": "Chaman Lal! 2 shaadi,|5 bachche, *1 bhains!*"
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "pointup",
+     "enter": "pop"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "ये तो दूसरे चमन लाल हैं! पापा का तो पेज ही नहीं है!",
+    "cap": "Ye to *doosre* Chaman Lal hain!|Papa ka to *page hi nahi!*"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मतलब, गूगल पर मैं हूँ ही नहीं?",
+    "cap": "Matlab Google par|*main hoon hi nahi?!*"
+   },
+   "music": "sad"
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर नाम, गाँव और काम लिखो। नौ सौ निन्यानवे में अपना पेज!",
+    "cap": "*alphaff.in* par naam,|gaon aur kaam likho.|Apna page *₹999* mein!"
+   },
+   "music": "beat"
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "label": "Kuch hafte baad",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips",
+     "shades": "drop"
+    }
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "chaman lal rampura",
+    "title": "Chaman Lal, Rampura",
+    "desc": "Ek hi biwi. Bahut achhi hai.",
+    "at": 0.3
+   },
+   "line": {
+    "who": "papa",
+    "text": "अब देखो! एक ही बीवी, बहुत अच्छी!",
+    "cap": "Ab dekho! *Ek hi biwi,*|bahut achhi! 😎"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "love",
+     "then": {
+      "at": 0.38,
+      "mood": "angry",
+      "act": "crossed"
+     }
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? और मेरा बर्थडे कब है?",
+    "cap": "Achha? Aur mera|*birthday kab hai?* 🤨"
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.0
+    ]
+   ],
+   "shake": 1.0
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "phone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "एक मिनट, गूगल पर देखता हूँ!",
+    "cap": "Ek minute...|*Google par dekhta hoon!* 😰"
+   },
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.35
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam *Google*|karke dekho",
+    "pill": "alphaff.in",
+    "price": "Apna page · ₹999"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम गूगल पर डालो। कौन निकला?",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
