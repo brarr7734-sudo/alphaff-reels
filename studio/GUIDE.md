@@ -95,7 +95,9 @@ Karan has 100+ templates and people kept seeing the same car, shoes and coaching
 - **Never use a template that is in `templates-used.md` with a date in the last 14 days.** After making a video, add a line there: date, template, video id. This counts for Instagram and YouTube together.
 - `supercar`, `custom-shoe`, `restaurant`, `education` (coaching), `sofa` and `furniture` rest until 20 January 2027.
 - Clips to use, `NAME-play`, about 3.4 seconds each. Look at the clip before you write about it, and only claim what it shows:
-  - CLIPTABLE
+  - `gold-jewellery-boutique` (a bridal book opens, pages turn, lamp goes on), `ethnic-fashion-store` (dark, then the light shows a red lehenga), `nail-art-studio` (nails change colour), `makeup-studio` (a lipstick shade is swiped on), `luxury-watch-showroom` (real time watch that glows in the dark)
+  - `football-store` (tap to shoot, GOAL!), `fitness-brand` (every tap counts one rep), `smartphone-store` (phone changes colour), `kitchen-studio` (kitchen changes colour), `bakery-showroom` (press and hold to peek into the oven, "Strawberry Tart ₹180")
+  - from before and rested: `luxury-fashion-runway` (3D clothes turn), `digital-banking-website` (3D card flips)
 - More templates can be filmed with `record_demo.py` (read its first lines). The full list is on alphaff.in/templates.
 - What a ₹99 template is: a ready one page website that the buyer opens and edits. It shows products and has the special moving part. **It does not take payments or orders by itself**, so no "order aa gaya" from a template. For orders the customer asks for a full website.
 

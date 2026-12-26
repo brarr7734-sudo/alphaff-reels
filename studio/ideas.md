@@ -36,3 +36,6 @@
 - C c008 Sweet shop board says SWEATS, everyone asks for sweaters
 - B b014 Papa's new shoes are missing, he is wearing them (story with the streetwear template)
 - B b015 Midnight DJ is the speaker website, angry uncle ends up dancing (story with the speaker template)
+- Y y001 Rahul part 2 again for YouTube, new ending (from a002)
+- Y y002 "Tumhari do biwiyan hain?!" Aunty finds another Chaman Lal on Google, papa has no page of his own, then "mera birthday kab hai?" "Google par dekhta hoon"
+- Y y003 Papa brings sona, it is a jewellery website for their own shop (gold template), next day aunty takes the poora set, "ghar ki dukaan hai na"

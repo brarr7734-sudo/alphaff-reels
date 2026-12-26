@@ -17,6 +17,11 @@ print(json.dumps(r)[:600],str(e)[:300])
 ```python
 r,e=proxy_execute('PUT','https://www.googleapis.com/youtube/v3/videos',toolkit='youtube',query_params={'part':'status'},body={'id':VIDEO_ID,'status':{'privacyStatus':'private','publishAt':'2026-12-27T12:30:00Z','selfDeclaredMadeForKids':False}})
 ```
-4. Check with YOUTUBE_GET_VIDEO_DETAILS_BATCH (parts snippet, status, processingDetails) that the time is right. Write the video id and time in `yt_log.json`.
+   For a Short with `"publish":"now"` use `'privacyStatus':'public'` and leave `publishAt` out.
+   If this call is refused, keep the video private and use the `send_later` tool to come back to the same chat at the right time, then make it public with YOUTUBE_UPDATE_VIDEO (`privacy_status` public).
+4. Check with YOUTUBE_GET_VIDEO_DETAILS_BATCH (parts snippet, status, processingDetails) that the time is right. In `yt_log.json` fill in `video_id` and set `state` to `scheduled` or `public`, then commit and push it at once, so that nothing is uploaded twice.
 
-Before uploading look at `yt_log.json` and at the latest videos of the channel. Never upload the same story twice.
+Before uploading look at `yt_log.json` and at the latest videos of the channel (YOUTUBE_LIST_CHANNEL_VIDEOS, mine true). If Karan already uploaded that story by hand (same story in the title or the same length), set its `state` to `public` with that video id and do not upload it.
+
+`yt_log.json`, one entry per Short: id, seconds, product, template, publish (time with +05:30, or "now"), state (waiting, scheduled, public), video_id, title, description, tags.
+
