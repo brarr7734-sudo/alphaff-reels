@@ -1,0 +1,308 @@
+{
+ "title": "Bees saal se dhoondh raha hoon",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "चमन! बीस साल से ढूँढ रहा हूँ तुझे!",
+    "cap": "CHAMAN! *20 saal* se|dhoondh raha hoon tujhe!",
+    "speed": 1.11
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कौन चमन? मैं तो... पड़ोसी हूँ!",
+    "cap": "Kaun Chaman? Main to...|*padosi* hoon! 😰",
+    "speed": 1.11
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "झूठ! गूगल पर तेरा पूरा पेज है!",
+    "cap": "Jhooth! Google par tera|*poora page* hai!",
+    "speed": 1.11
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "chaman lal rampura",
+    "title": "Chaman Lal, Rampura",
+    "desc": "Chai ke shaukeen. Udhaar ke bhi.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "ये किसने बनवाया?!",
+     "cap": "Ye *kisne* banwaya?!",
+     "speed": 1.11
+    },
+    {
+     "who": "aunty",
+     "text": "मैंने! नौ सौ निन्यानवे में!",
+     "cap": "Maine! *₹999* mein! 😎",
+     "gap": 0.05,
+     "speed": 1.11
+    }
+   ],
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर नाम और गाँव लिखो!",
+    "cap": "*alphaff.in* par|naam aur *gaon likho!*",
+    "speed": 1.11
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "reel"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पर इन्होंने किया क्या था?",
+    "cap": "Par inhone *kiya kya tha?* 🤨",
+    "speed": 1.11
+   },
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "cry",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "मेरे पचास रुपये लेकर भागा था!",
+    "cap": "Mere *₹50* lekar|bhaaga tha! 😭",
+    "speed": 1.11
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "shake": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "shock",
+     "act": "shrug"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "sad"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "पचास के लिए इतनी दूर?",
+     "cap": "₹50 ke liye *itni door?*",
+     "speed": 1.11
+    },
+    {
+     "who": "uncle",
+     "text": "हाँ! किराया पाँच सौ लगा!",
+     "cap": "Haan! *Kiraya ₹500* laga! 🤣",
+     "gap": 0.05,
+     "speed": 1.11
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "love",
+     "act": "namaste"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "चल यार, अब चाय पिला दे!",
+     "cap": "Chal yaar, ab *chai* pila de! ☕",
+     "speed": 1.11
+    },
+    {
+     "who": "papa",
+     "text": "चाय के पचास रुपये!",
+     "cap": "Chai ke... *₹50!* 😏",
+     "gap": 0.1,
+     "speed": 1.11
+    }
+   ],
+   "music": "win",
+   "fx": [
+    "sparkle",
+    [
+     "laugh",
+     2.6
+    ]
+   ],
+   "post": 0.35
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.11
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

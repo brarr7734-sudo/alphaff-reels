@@ -14,6 +14,7 @@ Average watch time was compared with the scene times of every story. Follow thes
 2. **Most viewers leave after 5 to 12 seconds, in scene 3 to 5.** In most stories alphaff.in was first named or shown at 28 to 35 seconds. So almost nobody ever heard about alphaff.in: 3,847 people reached, 3 profile visits, 0 link taps.
 3. **Shorter stories are watched further.** 17 second stories: 42 to 50% watched. 33 to 40 second stories: 16 to 39%.
 4. Best so far: Rahul part 2 (587 views, 15 seconds watched, the only one people shared), raat ke 2 baje (456), papa ki laal gaadi (397, a template inside a family joke).
+5. **Skip numbers of the first hours are not safe** (26 December, 44 reels): "₹5,000 ka card" went from 25% to 50% once it had 139 views, so judge a hook only after about 100 views. The strongest new first lines over 100 views: "2 litre maanga tha, 20 litre de gaye!" 23% (a mistake so big that it is absurd) and Rahul part 5 26%.
 
 **So every video now follows these rules:**
 - **First line: a person accuses, hides, confesses or misunderstands.** Something a viewer would lean in to hear from the next room. Never open with the words website, dukaan, order, customer, app, template or naukri. Two people face to face in the first shot is safest. The first line is over in 2.5 seconds.

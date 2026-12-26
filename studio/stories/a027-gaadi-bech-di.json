@@ -1,0 +1,326 @@
+{
+ "title": "Aapki gaadi bech di",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "happy",
+     "then": {
+      "at": 0.75,
+      "mood": "shock"
+     }
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "मुबारक हो पाजी! आपकी गाड़ी बेच दी!",
+    "cap": "Mubarak ho paaji! Aapki|*GAADI BECH DI!* 🎉",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बेच दी? मैं तो धुलवाने लाया था!",
+    "cap": "Bech di?! Main to|*DHULWANE* laaya tha! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "scratch",
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "तीस गाड़ियाँ खड़ी हैं! कैसे पता चलता?",
+    "cap": "*30 gaadiyan* khadi hain!|Kaise pata chalta? 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "वेबसाइट पर लिख दो, कौन सी बिकाऊ है!",
+    "cap": "*Website* par likh do,|kaun si *bikaau* hai!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो!",
+    "cap": "Dukaan ka naam likho,|website *free mein dekho!*",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-car-type"
+   },
+   "min": 2.6,
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वो सब छोड़ो! मेरी गाड़ी कहाँ है?!",
+    "cap": "Wo sab chhodo! *Meri gaadi*|*kahan hai?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "thud"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "think",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "sleepy",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "भैया, गाड़ी में ये बच्चा सो रहा था!",
+    "cap": "Bhaiya, gaadi mein *ye*|*bachcha* so raha tha!",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.4
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "बॉबी?!",
+     "cap": "*BOBBY?!* 😱",
+     "speed": 1.07
+    },
+    {
+     "who": "bobby",
+     "text": "पापा, इसमें नींद बहुत अच्छी आती है!",
+     "cap": "Papa, isme *neend*|bahut achhi aati hai! 😴",
+     "gap": 0.05,
+     "speed": 1.07
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.4
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "गाड़ी वापस! पर धुलाई के दो सौ!",
+    "cap": "Gaadi wapas! Par|*dhulaai ke ₹200!* 😁",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "pop",
+    [
+     "laugh",
+     1.8
+    ]
+   ],
+   "post": 0.4,
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

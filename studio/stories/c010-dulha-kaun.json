@@ -1,0 +1,233 @@
+{
+ "title": "Ye dulha kaun hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "shock",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हमारी शादी की फ़ोटो में ये दूल्हा कौन है?!",
+    "cap": "Hamari shaadi ki photo mein|*ye DULHA kaun hai?!*",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये... ये तो मैं नहीं हूँ!",
+    "cap": "Ye... ye to *main nahi hoon!*",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सॉरी! दो सौ एल्बम हैं, बदल गई!",
+    "cap": "Sorry! *200 album* hain,|badal gayi! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "PRIYA PHOTO STUDIO"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी वेबसाइट बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर काम बताओ।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "1. Apna *kaam* batao",
+    "emoji": "📸",
+    "title": "Har shaadi ki|alag gallery",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "सात दिन में वेबसाइट तैयार!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. *7 din* mein ready",
+    "emoji": "🚀",
+    "title": "Sahi dulha,|sahi photo",
+    "sub": "Ek link, sab saaf",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "love",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "वैसे... ये दूल्हा बुरा नहीं है!",
+     "cap": "Waise... ye dulha *bura nahi* hai! 😍",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "एल्बम वापस करो!",
+     "cap": "*ALBUM WAPAS KARO!* 😡",
+     "gap": 0.05,
+     "speed": 1.07
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.6
+    ]
+   ],
+   "post": 0.35
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -39,3 +39,13 @@
 - Y y001 Rahul part 2 again for YouTube, new ending (from a002)
 - Y y002 "Tumhari do biwiyan hain?!" Aunty finds another Chaman Lal on Google, papa has no page of his own, then "mera birthday kab hai?" "Google par dekhta hoon"
 - Y y003 Papa brings sona, it is a jewellery website for their own shop (gold template), next day aunty takes the poora set, "ghar ki dukaan hai na"
+- A a023 Old friend searches papa for 20 years, finds him through his Google page, only wants ₹50 back, papa then charges ₹50 for chai
+- A a024 Rahul part 6: brings Harjeet to PTM as a fake papa, his own Google page names the real one, real papa walks in, both papas on the bench
+- A a025 Priya and Aunty fight over the last lehenga, uncle offers to cut it in half, Harjeet has already bought it (ethnic fashion template)
+- A a026 Aunty says she baked the cake, the bakery website shows it in the oven for ₹180, papa knew because it tasted good (bakery template)
+- A a027 Harjeet sells papa's car that only came for a wash, Bobby was asleep in it, washing still costs ₹200
+- A a028 Shop owner sends "Jaanu, khana kha liya?" to a customer and "purana model, ₹4,000" to his wife
+- C c009 Two weddings in one hall on the same day, chai fell on the diary, app
+- C c010 A stranger is the groom in their wedding album, photographer mixed up 200 albums, website
+- B b016 Papa calls in sick, somebody shouts GOAL, boss takes sick leave too (football template)
+- B b017 "Maine tumhari rasoi tudwa di!" it is a kitchen website, papa washes the dishes (kitchen template)

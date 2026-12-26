@@ -1,0 +1,222 @@
+{
+ "title": "Sir main bahut beemar hoon",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "sleepy",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सर... मैं बहुत बीमार हूँ!",
+    "cap": "Sir... main bahut|*BEEMAR* hoon! 🤒",
+    "speed": 1.07
+   },
+   "music": "sad",
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "golu",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "laugh",
+     "act": "celebrate"
+    },
+    {
+     "who": "bobby",
+     "at": "BL",
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "papa",
+     "at": "BR",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "गोल! गोल! गोल!",
+    "cap": "*GOOOAL!!* ⚽",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.05,
+   "words": [
+    "GOAL!"
+   ],
+   "min": 1.6
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "angry",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "बीमार हो? तो गोल कौन चिल्ला रहा है?!",
+    "cap": "Beemar ho? To *GOAL kaun*|chilla raha hai?! 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "poster": "MEHTA",
+    "poster2": "OFFICE"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सर, वो... वेबसाइट है! दबाओ और गोल मारो!",
+    "cap": "Sir, wo... *website* hai!|Dabao aur *goal maaro!*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "ding",
+     1.2
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "football-store-play"
+   },
+   "min": 3.1
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "think",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "अच्छा? ज़रा लिंक भेजो!",
+    "cap": "Achha? Zara *link* bhejo! 🤔",
+    "speed": 1.07
+   },
+   "music": "none",
+   "setOpts": {
+    "poster": "MEHTA",
+    "poster2": "OFFICE"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "laugh",
+     "act": "celebrate"
+    }
+   ],
+   "lines": [
+    {
+     "who": "priya",
+     "text": "सर, मीटिंग है!",
+     "cap": "Sir, *meeting* hai! 😤",
+     "speed": 1.07
+    },
+    {
+     "who": "boss",
+     "text": "आज मैं भी बीमार हूँ!",
+     "cap": "Aaj *main bhi beemar* hoon! 🤣",
+     "gap": 0.05,
+     "speed": 1.07
+    }
+   ],
+   "music": "win",
+   "fx": [
+    [
+     "laugh",
+     2.2
+    ]
+   ],
+   "post": 0.4,
+   "setOpts": {
+    "poster": "MEHTA",
+    "poster2": "OFFICE"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

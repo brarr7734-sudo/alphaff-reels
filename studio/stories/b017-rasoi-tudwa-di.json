@@ -1,0 +1,232 @@
+{
+ "title": "Rasoi tudwa di",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "proud",
+     "act": "hips"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "happy",
+     "then": {
+      "at": 0.7,
+      "mood": "shock"
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सुनो! मैंने तुम्हारी रसोई तुड़वा दी!",
+    "cap": "Suno! Maine tumhari|*RASOI TUDWA DI!* 😎",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     1.6
+    ]
+   ],
+   "shake": 1.6,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "क्या?! और मेरा अचार कहाँ है?!",
+    "cap": "KYA?! Aur mera|*ACHAAR kahan hai?!*",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "scratch"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": [
+      -1.1,
+      0.5
+     ],
+     "mood": "laugh",
+     "act": "celebrate"
+    },
+    {
+     "who": "simran",
+     "at": [
+      1.1,
+      0.5
+     ],
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मतलब आज पिज़्ज़ा आएगा!",
+    "cap": "Matlab aaj *PIZZA* aayega! 🍕",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पहले नया रंग चुनो! हरा, लाल या नीला?",
+    "cap": "Pehle *naya rang* chuno!|Hara, laal ya neela?",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "ding",
+     0.5
+    ],
+    [
+     "ding",
+     1.4
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "kitchen-studio-play"
+   },
+   "min": 3.4
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "मतलब... रसोई टूटी नहीं?",
+     "cap": "Matlab... *tooti nahi?* 🤨",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "नहीं! ये दुकान की वेबसाइट है! निन्यानवे का टेम्पलेट!",
+     "cap": "Nahi! Dukaan ki *website!*|Template *₹99* + GST!",
+     "gap": 0.05,
+     "speed": 1.07
+    }
+   ],
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "cry"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "टूटी नहीं? तो जाओ, बर्तन धो लो!",
+    "cap": "Tooti nahi? To jao,|*bartan dho lo!* 😏",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.3
+    ],
+    [
+     "laugh",
+     1.8
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "title": "Mere papa ko jaanu likha",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "showphone"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सर! मेरे पापा को जानू क्यूँ लिखा?!",
+    "cap": "Sir! Mere papa ko|*JAANU* kyun likha?!",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "हे भगवान! वो तो बीवी को भेजना था!",
+    "cap": "Hey bhagwan! Wo to|*biwi ko* bhejna tha! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0.3
+    ]
+   ],
+   "overlay": {
+    "type": "msg",
+    "time": "1:15",
+    "msgs": [
+     [
+      "Mehta Sir",
+      "Jaanu, khana kha liya? ❤️"
+     ]
+    ]
+   },
+   "min": 2.4,
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "love",
+     "act": "belly",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "हाँ जानू, खा लिया! दो रोटी!",
+    "cap": "Haan jaanu, *kha liya!*|Do roti! 🥰",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ],
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "दिन में दो सौ फ़ोटो भेजता हूँ! गड़बड़ हो गई!",
+    "cap": "Din mein *200 photo* bhejta|hoon! Gadbad ho gayi! 😭",
+    "speed": 1.07
+   },
+   "music": "sad",
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "सबको एक ही लिंक भेजो! वेबसाइट, सात दिन में तैयार!",
+    "cap": "Sabko *ek hi link* bhejo!|Website *7 din* mein ready!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "website"
+   },
+   "flash": 0.5,
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "बच गया! अब कोई गलती नहीं होगी!",
+    "cap": "Bach gaya! Ab koi|*galti nahi* hogi! 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? तो मुझे ये क्या भेजा है?!",
+    "cap": "Achha? To *mujhe* ye|kya bheja hai?! 😡",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पुराना मॉडल है, चार हज़ार में ले जाओ?!",
+    "cap": "\"*Purana model* hai,|₹4,000 mein le jao\"?!",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0.3
+    ]
+   ],
+   "overlay": {
+    "type": "msg",
+    "time": "1:16",
+    "msgs": [
+     [
+      "Pati ji",
+      "Purana model hai. ₹4,000 mein le jao!"
+     ]
+    ]
+   },
+   "min": 2.6,
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "जानू... वो तो सोफ़ा था!",
+    "cap": "Jaanu... wo to *sofa* tha! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     0.9
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "MEHTA FURNITURE"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

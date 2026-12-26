@@ -1,0 +1,236 @@
+{
+ "title": "Ek hall do shaadi",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "आज इस हॉल में मेरी बेटी की शादी है!",
+    "cap": "Aaj is hall mein *meri beti*|ki shaadi hai! 😤",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "MEHTA SHAADI HALL"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "क्या? मेरे बेटे की बारात बाहर खड़ी है!",
+    "cap": "Kya?! Mere bete ki *baraat*|bahar khadi hai! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA SHAADI HALL"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "माफ़ करना! डायरी पर चाय गिर गई थी!",
+    "cap": "Maaf karna! *Diary par*|*chai* gir gayi thi! ☕😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "MEHTA SHAADI HALL"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया लिखो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "1. App ka *idea* likho",
+    "emoji": "📅",
+    "title": "Kaun si date|kiski hai?",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर हम काम शुरू करते हैं!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Hum *app* banate hain",
+    "emoji": "📲",
+    "title": "Aapka kaam,|aapki app",
+    "sub": "Aapke idea ke hisaab se",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "smug",
+     "act": "belly"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "चलो, दोनों शादी साथ में!",
+     "cap": "Chalo, dono shaadi *saath mein!*",
+     "speed": 1.07
+    },
+    {
+     "who": "uncle",
+     "text": "खाना आपका, नाचना मेरा!",
+     "cap": "Khana aapka, *naachna mera!* 🕺",
+     "gap": 0.05,
+     "speed": 1.07
+    }
+   ],
+   "music": "win",
+   "fx": [
+    [
+     "laugh",
+     2.8
+    ]
+   ],
+   "post": 0.35,
+   "setOpts": {
+    "sign": "MEHTA SHAADI HALL"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ। लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

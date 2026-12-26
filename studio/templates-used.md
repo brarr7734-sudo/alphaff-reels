@@ -7,3 +7,4 @@ The free page clips (`free-...`) are not templates and do not count, but change 
 - 2026-12-25: custom-shoe-studio (a016); supercar-showroom (b012); lighting-showroom (b013)
 - 2026-12-26: beauty-salon-website (a019); streetwear-brand (b014); personal-portfolio (a022); speaker-showroom (b015)
 - 2026-12-27: gold-jewellery-boutique (y003, YouTube)
+- 2026-12-27: ethnic-fashion-store (a025); bakery-showroom (a026); football-store (b016); kitchen-studio (b017)

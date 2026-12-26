@@ -1,0 +1,416 @@
+{
+ "title": "Rahul part 6: nakli papa",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "smug",
+     "act": "hips",
+     "shades": true
+    },
+    {
+     "who": "rahul",
+     "at": [
+      0,
+      0.9
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "राहुल! ये तुम्हारे पापा नहीं हैं!",
+    "cap": "RAHUL! Ye tumhare|*papa NAHI hain!* 😡"
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "label": "PART 6",
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "proud",
+     "act": "pointcam",
+     "shades": true
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "कैसे नहीं? एक जैसी नाक है जी!",
+    "cap": "Kaise nahi? *Ek jaisi*|*naak* hai ji! 👃"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "smug",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "अच्छा? बेटे का रोल नंबर बताइए!",
+    "cap": "Achha? Bete ka|*roll number* bataiye!"
+   },
+   "music": "tense",
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "scared",
+     "act": "shrug"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "shock",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "रोल नंबर? चार... चार सौ बीस!",
+    "cap": "Roll number? Chaar...|*chaar sau bees!* 😅"
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "wrong",
+     1.4
+    ]
+   ],
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "गूगल पर तो लिखा है, पापा चमन लाल!",
+    "cap": "Google par likha hai,|papa *Chaman Lal!*"
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "rahul rampura",
+    "title": "Rahul, Rampura",
+    "desc": "Papa: Chaman Lal, chashme wale.",
+    "at": 0.05
+   },
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "ये पेज तो पापा ने ही बनवाया था!",
+    "cap": "Ye page to *papa ne hi*|banwaya tha! 😭"
+   },
+   "music": "sad",
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "sad"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अल्फ़ा एफ़ एफ़ डॉट इन। अपना पेज, नौ सौ निन्यानवे में!",
+    "cap": "*alphaff.in* · Apna page|sirf *₹999* mein!"
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      0.7
+     ],
+     "mood": "proud",
+     "act": "hips",
+     "enter": "pop"
+    },
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "नमस्ते सर! मैं राहुल का पापा!",
+    "cap": "Namaste sir! *Main* Rahul|ka papa! 😃"
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "think",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "तो फिर... मैं कौन हूँ?",
+    "cap": "To phir... *main kaun hoon?* 🤔"
+   },
+   "music": "none",
+   "fx": [
+    "scratch"
+   ],
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "नकली पापा कितने में लाया?!",
+     "cap": "*Nakli papa* kitne mein laaya?!"
+    },
+    {
+     "who": "rahul",
+     "text": "दो समोसे में!",
+     "cap": "*Do samose* mein! 🥟",
+     "gap": 0.05
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.6
+    ]
+   ],
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointup"
+    },
+    {
+     "who": "papa",
+     "at": "BL",
+     "mood": "shock"
+    },
+    {
+     "who": "harjeet",
+     "at": "BR",
+     "mood": "cry",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "दोनों पापा, बेंच पर खड़े हो जाओ!",
+    "cap": "*DONO PAPA*, bench par|khade ho jao! 😡"
+   },
+   "music": "comic",
+   "fx": [
+    "thud",
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "shake": 0.1,
+   "post": 0.4,
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "setOpts": {
+    "board": "PTM aaj hai!",
+    "board2": "Papa ko laana",
+    "board3": "Asli wale!"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है। पार्ट सात चाहिए?",
+    "cap": ""
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

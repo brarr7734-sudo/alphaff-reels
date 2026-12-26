@@ -1,0 +1,365 @@
+{
+ "title": "Ye lehenga mera hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "छोड़ो! ये लहंगा मेरा है!",
+    "cap": "CHHODO! Ye lehenga|*MERA hai!* 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मैंने पहले देखा था! रात के दो बजे!",
+    "cap": "Maine *pehle* dekha tha!|Raat ke *2 baje!*",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "smug"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "मैंने एक बजे देखा! लाइट जलाकर!",
+    "cap": "Maine *1 baje* dekha!|*Light jala kar!* ✨",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "ding",
+     1.0
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "ethnic-fashion-store-play"
+   },
+   "min": 3.2,
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "मेरी वेबसाइट है! टेम्पलेट निन्यानवे का!",
+    "cap": "*Meri website* hai!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "uncle",
+     "at": "BC",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "वो छोड़ो! लहंगा किसका है?!",
+    "cap": "Wo chhodo! *Lehenga*|*kiska hai?!* 😤",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "एक ही बचा है... आधा आधा कर दूँ?",
+    "cap": "Ek hi bacha hai...|*aadha aadha* kar dun? ✂️",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "कैंची नीचे रखो!",
+    "cap": "*KAINCHI* neeche rakho!! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "scratch"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "namaste",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "माफ़ करना जी, ये तो मैंने ले लिया!",
+    "cap": "Maaf karna ji, ye to|*maine le liya!* 😁",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "wrong",
+     1.5
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "किसके लिए?!",
+     "cap": "*Kiske liye?!*",
+     "speed": 1.07
+    },
+    {
+     "who": "harjeet",
+     "text": "बीवी के लिए! उसका वाला मैंने जला दिया!",
+     "cap": "Biwi ke liye! Uska wala|maine *jala diya!* 😭",
+     "gap": 0.05,
+     "speed": 1.07
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "point",
+     "dir": -1
+    },
+    {
+     "who": "harjeet",
+     "at": [
+      0,
+      -0.6
+     ],
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "छोड़ो! ये लहंगा हमारा है!",
+    "cap": "CHHODO! Ye lehenga|*HAMARA hai!* 🤣",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "post": 0.35,
+   "setOpts": {
+    "sign": "SHARMA LEHENGA HOUSE"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
