@@ -1,0 +1,456 @@
+{
+ "title": "Papa ka naam Suno ji",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "crowd",
+   "lift": 0.35,
+   "music": "comic",
+   "label": "Mele mein kho gaya",
+   "pre": 0.05,
+   "chars": [
+    {
+     "who": "sir",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "bobby",
+     "at": [
+      1.1,
+      0.2
+     ],
+     "mood": "cry"
+    }
+   ],
+   "lines": [
+    {
+     "who": "sir",
+     "text": "बेटा, पापा का नाम?",
+     "cap": "Beta, *papa ka naam?*",
+     "speed": 0.88
+    },
+    {
+     "who": "bobby",
+     "text": "सुनो जी!",
+     "cap": "*SUNO JI!* 😭",
+     "gap": 0.02
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     1.95
+    ]
+   ],
+   "shake": 1.95
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "sad",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी तो यही बुलाती हैं!",
+    "cap": "Mummy to *yahi*|bulaati hain! 🥺",
+    "speed": 0.88
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "low",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "proud",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "सुनो जी! आपका बच्चा मिल गया है!",
+    "cap": "*SUNO JI!* Aapka|bachcha mil gaya! 📢"
+   },
+   "fx": [
+    [
+     "ding",
+     0.05
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "wide",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "wave",
+     "z": 0.5,
+     "enter": "pop"
+    },
+    {
+     "who": "harjeet",
+     "at": [
+      -1.6,
+      -0.7
+     ],
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "left"
+    },
+    {
+     "who": "boss",
+     "at": [
+      1.6,
+      -0.7
+     ],
+     "mood": "happy",
+     "act": "wave",
+     "enter": "right"
+    }
+   ],
+   "words": [
+    "HAAN?!"
+   ],
+   "wordsAt": 0.25,
+   "line": {
+    "who": "uncle",
+    "text": "हाँ जी! मैं हूँ!",
+    "cap": "Haan ji! *Main hoon!* 🙋",
+    "speed": 0.88
+   },
+   "fx": [
+    "whoosh",
+    [
+     "pop",
+     0.3
+    ]
+   ],
+   "min": 1.5
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "एक बच्चा, बीस पापा?!",
+    "cap": "Ek bachcha,|*BEES PAPA?!* 🤯",
+    "speed": 0.9
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.05
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      -1.15,
+      0.1
+     ],
+     "mood": "angry",
+     "act": "pointup",
+     "enter": "left"
+    },
+    {
+     "who": "sir",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "असली सुनो जी मैं हूँ! गूगल पर देखो!",
+    "cap": "*Asli Suno ji* main hoon!|*Google par* dekho! 😤"
+   }
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "mid",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "shock",
+     "act": "phone"
+    }
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "chaman lal rampura",
+    "title": "Chaman Lal, Rampura",
+    "desc": "Bobby ke papa. Ghar mein: Suno ji.",
+    "at": 0.05
+   },
+   "line": {
+    "who": "sir",
+    "text": "चमन लाल! घर का नाम, सुनो जी!",
+    "cap": "Chaman Lal! Ghar ka|naam: *SUNO JI!* 😂"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "lines": [
+    {
+     "who": "promo",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपना पेज!",
+     "cap": "*alphaff.in* par|apna page!"
+    },
+    {
+     "who": "promo",
+     "text": "सिर्फ़ नौ सौ निन्यानवे रुपये में!",
+     "cap": "Sirf *₹999* mein! 🔍"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": [
+      -1.1,
+      0.2
+     ],
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा! आप चमन लाल हो?!",
+    "cap": "Papa! Aap|*CHAMAN LAL* ho?! 😳",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "pop",
+     0.05
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "close",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सुनो जी! कहाँ रह गए?!",
+    "cap": "*SUNO JI!!*|Kahaan reh gaye?! 😡"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.05
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "MELA"
+   },
+   "cam": "wide",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste",
+     "z": 0.8
+    },
+    {
+     "who": "papa",
+     "at": [
+      -1.4,
+      -0.2
+     ],
+     "mood": "scared",
+     "act": "wave"
+    },
+    {
+     "who": "uncle",
+     "at": [
+      1.4,
+      -0.2
+     ],
+     "mood": "scared",
+     "act": "wave"
+    },
+    {
+     "who": "harjeet",
+     "at": [
+      -2.6,
+      -1.9
+     ],
+     "mood": "scared",
+     "act": "wave"
+    },
+    {
+     "who": "boss",
+     "at": [
+      2.6,
+      -1.9
+     ],
+     "mood": "scared",
+     "act": "wave"
+    }
+   ],
+   "words": [
+    "HAAN?!"
+   ],
+   "wordsAt": 0.05,
+   "line": {
+    "who": "sir",
+    "text": "हाँ जी? मैं भी तो सुनो जी हूँ!",
+    "cap": "Haan ji? *Main bhi to*|*Suno ji* hoon! 😰",
+    "speed": 0.9
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "laugh",
+     1.7
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Papa ka *asli naam*|Google par",
+    "pill": "alphaff.in",
+    "price": "Apna page · ₹999"
+   },
+   "line": {
+    "who": "promo",
+    "text": "असली नाम का पेज बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

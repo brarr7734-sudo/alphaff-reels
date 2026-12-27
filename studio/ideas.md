@@ -49,3 +49,5 @@
 - C c010 A stranger is the groom in their wedding album, photographer mixed up 200 albums, website
 - B b016 Papa calls in sick, somebody shouts GOAL, boss takes sick leave too (football template)
 - B b017 "Maine tumhari rasoi tudwa di!" it is a kitchen website, papa washes the dishes (kitchen template)
+- Y y004 Child lost at the mela says papa's name is "Suno ji", the announcement brings 20 papas, Google page proves the real one, then mummy shouts "Suno ji" and all turn, the announcer too
+- Y y005 "Uncle ji, aapki beti ka haath chahiye", papa books the hall, he only wants the hand for a photo on his nail art website (nail art template), next day papa asks "photo wala ya shaadi wala?"

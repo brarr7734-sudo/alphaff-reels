@@ -1,0 +1,331 @@
+{
+ "title": "Beti ka haath chahiye",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "filmy",
+   "pre": 0.05,
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "proud",
+     "act": "namaste"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "अंकल जी, मुझे आपकी बेटी का हाथ चाहिए!",
+    "cap": "Uncle ji, mujhe aapki|*beti ka HAATH*|chahiye! 😍"
+   },
+   "fx": [
+    [
+     "boom",
+     1.5
+    ]
+   ],
+   "shake": 1.5
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate",
+     "z": 0.6
+    },
+    {
+     "who": "aunty",
+     "at": "BL",
+     "mood": "love",
+     "act": "celebrate"
+    },
+    {
+     "who": "simran",
+     "at": "BR",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सुनती हो? रिश्ता आया है! हॉल बुक करो!",
+    "cap": "Sunti ho? *RISHTA* aaya hai!|*Hall* book karo! 🎉"
+   },
+   "fx": [
+    [
+     "pop",
+     0
+    ],
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock",
+     "act": "shrug"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "हॉल क्यों? मुझे तो सिर्फ़ हाथ चाहिए!",
+    "cap": "Hall kyun? Mujhe to|*SIRF HAATH* chahiye!"
+   },
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सिर्फ़ हाथ?! और बाकी बेटी?!",
+    "cap": "*SIRF HAATH?!*|Aur baaki beti?! 😡"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "nail-art-studio-play"
+   },
+   "min": 3.4,
+   "line": {
+    "who": "boss",
+    "text": "फ़ोटो के लिए! मेरी नेल आर्ट की वेबसाइट है!",
+    "cap": "*Photo* ke liye!|Meri *nail art*|*website* hai! 💅"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "proud",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "टेम्पलेट, सिर्फ़ निन्यानवे, प्लस जीएसटी!",
+     "cap": "Template sirf|*₹99 + GST!*",
+     "speed": 1.05
+    },
+    {
+     "who": "boss",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन से!",
+     "cap": "*alphaff.in* se! 😎"
+    }
+   ],
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "sad",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पर मैंने तो पूरा मोहल्ला बुला लिया!",
+    "cap": "Par maine to *poora*|*mohalla* bula liya! 😭",
+    "speed": 0.88
+   }
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "हाथ मिलेगा! एक उंगली के सौ रुपये!",
+    "cap": "Haath milega!|*Ek ungli ke ₹100!* 😎"
+   },
+   "fx": [
+    [
+     "thud",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "comic",
+   "label": "Agle din",
+   "lift": 0.3,
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "namaste",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "sleepy",
+     "act": "crossed"
+    }
+   ],
+   "lines": [
+    {
+     "who": "harjeet",
+     "text": "अंकल जी, आपकी बेटी का हाथ चाहिए!",
+     "cap": "Uncle ji, aapki|*beti ka haath* chahiye!"
+    },
+    {
+     "who": "papa",
+     "text": "फ़ोटो वाला, या शादी वाला?!",
+     "cap": "*Photo wala,*|ya *shaadi wala?!* 😤",
+     "gap": 0.15,
+     "speed": 0.9
+    }
+   ],
+   "fx": [
+    [
+     "ding",
+     0.05
+    ],
+    [
+     "laugh",
+     4.1
+    ]
+   ],
+   "post": 0.55
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Nail art website|*template*",
+    "pill": "alphaff.in",
+    "price": "₹99 + GST"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अपनी वेबसाइट चुनो! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
