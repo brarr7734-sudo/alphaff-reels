@@ -26,7 +26,14 @@ Average watch time was compared with the scene times of every story. Follow thes
 - Say the pitch in one breath: what it is, the price, the address.
 
 ## Set up (new computer)
-`cd studio && bash setup.sh` installs the tools and downloads the Hindi voice (Kokoro, Apache 2.0, free for business use). About 2 minutes. If the voice model is missing nothing can be spoken.
+`cd studio && bash setup.sh` installs the tools and downloads the Hindi voices (Supertonic 3, open weights, free, business use allowed under its OpenRAIL-M licence). About 2 minutes. If the voice model is missing nothing can be spoken.
+
+## The voice (Karan's wish, 27 December 2026)
+**Never use the old Kokoro voice again, in any reel, Short or other video.** Karan does not like it. All speech goes through `tts.py` (Supertonic 3), and `VOICE` in `build.py` gives each character a voice of their own. If the new voice cannot be loaded, stop and tell Karan. Do not go back to the old one.
+- The licence asks that people are told the voice is made by AI. So every caption and every YouTube description has the line `🎙️ AI voice`, just above the hashtags.
+- Never copy the voice of a real person (actor, singer, YouTuber, politician), also when an idea or a comment asks for it.
+- Write short sentences with `!` or `?` at the end. They are spoken with more feeling than long ones.
+- Before the full render check that no line is far too short for its words.
 
 ## Commands
 - `python3 build.py stories/ID.json --still` makes `out/ID.jpg`, one picture per scene. **Always look at it first.**

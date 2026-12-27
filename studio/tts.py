@@ -1,28 +1,25 @@
-import numpy as np, onnxruntime as ort, soundfile as sf, os, time, re
-import espeakng_loader
-from phonemizer.backend.espeak.wrapper import EspeakWrapper
-from phonemizer.backend import EspeakBackend
-EspeakWrapper.set_library(espeakng_loader.get_library_path())
-try: EspeakWrapper.set_data_path(espeakng_loader.get_data_path())
-except Exception: EspeakWrapper.data_path=espeakng_loader.get_data_path()
-K=os.environ.get('KOKORO',os.path.join(os.path.dirname(os.path.abspath(__file__)),'kokoro-multi-lang-v1_0'))
-TOK={}
-for l in open(K+'/tokens.txt',encoding='utf8'):
-    l=l.rstrip('\n'); i=l.rfind(' '); TOK[l[:i]]=int(l[i+1:])
-V=np.fromfile(K+'/voices.bin',np.float32).reshape(54,510,1,256)
-S=ort.InferenceSession(K+'/model.onnx',providers=['CPUExecutionProvider'])
-B=EspeakBackend('hi',preserve_punctuation=True,with_stress=True,tie='^',language_switch='remove-flags')
-MAP=[('t^ʃ','ʧ'),('d^ʒ','ʤ'),('t^s','ʦ'),('d^z','ʣ'),('a^ɪ','I'),('a^ʊ','W'),('e^ɪ','A'),('o^ʊ','O'),('ə^ʊ','Q'),('ɔ^ɪ','Y'),('^',''),('-',''),('।','.')]
-def ph(t):
-    p=B.phonemize([t.replace('।','.')])[0].strip()
-    for a,b in MAP: p=p.replace(a,b)
-    return p
-def voice(spec):  # {id:weight}
-    return sum(V[i]*w for i,w in spec.items())/sum(spec.values())
-def say(text,spec,speed=1.0,phon=None):
-    p=phon or ph(text); miss=set(c for c in p if c not in TOK)
-    if miss: print('  dropped',miss)
-    ids=[TOK[c] for c in p if c in TOK]; st=voice(spec)[min(len(ids),V.shape[1]-1)]
-    n=[i.name for i in S.get_inputs()]
-    a=S.run(None,{n[0]:np.array([[0,*ids,0]],np.int64),n[1]:st.astype(np.float32),n[2]:np.array([speed],np.float32)})[0].reshape(-1)
-    return a,p
+"""The Hindi voices: Supertonic 3 (44.1 kHz, free, open weights under OpenRAIL-M). Karan asked on 27 December 2026 not to use the old Kokoro voice any more.
+Voice ids: 0-4 women, 5-9 men. A voice can be a mix, {id: weight}, so every character has a voice of its own."""
+import numpy as np, sherpa_onnx, struct, tempfile, os
+HERE=os.path.dirname(os.path.abspath(__file__)); D=os.environ.get('SUPERTONIC',os.path.join(HERE,'supertonic3'))+'/'; SR=44100; ENGINE='supertonic3'
+_T=None; _IDS=[]
+key=lambda spec:tuple(sorted((int(i),float(w)) for i,w in spec.items()))
+def load(specs):
+    """Write one voice file with every mixed voice in it, then start the engine."""
+    global _T,_IDS
+    raw=open(D+'voice.bin','rb').read(); n,a,b,m,c,d=struct.unpack('<6q',raw[:48]); x=np.frombuffer(raw[48:],np.float32); assert n==m==10 and x.size==n*(a*b+c*d),'voice.bin looks different'
+    ttl=x[:n*a*b].reshape(n,-1); dp=x[n*a*b:].reshape(n,-1); _IDS=sorted(set(map(key,specs)))
+    mix=lambda M:np.stack([sum(M[i]*w for i,w in s)/sum(w for _,w in s) for s in _IDS]).astype(np.float32)
+    f=tempfile.NamedTemporaryFile(suffix='.bin',delete=False); f.write(struct.pack('<6q',len(_IDS),a,b,len(_IDS),c,d)+mix(ttl).tobytes()+mix(dp).tobytes()); f.close()
+    s=sherpa_onnx.OfflineTtsSupertonicModelConfig(duration_predictor=D+'duration_predictor.int8.onnx',text_encoder=D+'text_encoder.int8.onnx',vector_estimator=D+'vector_estimator.int8.onnx',vocoder=D+'vocoder.int8.onnx',tts_json=D+'tts.json',unicode_indexer=D+'unicode_indexer.bin',voice_style=f.name)
+    _T=sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(supertonic=s,num_threads=2))); os.remove(f.name); assert _T.num_speakers==len(_IDS)
+def say(text,spec,speed=1.0):
+    if _T is None or key(spec) not in _IDS:
+        from build import VOICE
+        load([v[0] for v in VOICE.values()]+[spec])
+    g=sherpa_onnx.GenerationConfig(); g.sid=_IDS.index(key(spec)); g.speed=speed; g.extra={'lang':'hi'}; best=None
+    for steps in (16,20,12):   # a line that is far too short or too long lost or repeated words: say it again
+        g.num_steps=steps; a=np.array(_T.generate(text.strip(),g).samples,np.float32); r=len(a)/SR*speed/(len(text)+6)
+        if best is None or abs(r-.085)<abs(best[1]-.085): best=(a,r)
+        if .045<r<.15: break
+    return best[0],SR

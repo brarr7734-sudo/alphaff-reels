@@ -4,14 +4,15 @@
 import sys,json,os,hashlib,subprocess,numpy as np,soundfile as sf,shutil
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 FPS=24; SR=44100
-# voice: {kokoro voice id: weight}, speed, pitch in semitones
-VOICE={'narrator':({33:1},1.10,0),'promo':({31:1},1.10,0),'rahul':({34:.7,18:.3},1.08,2.2),'vicky':({33:.65,14:.35},1.08,.8),'golu':({34:.6,15:.4},1.03,-1.2),'simran':({32:1},1.08,1.0),'bobby':({33:.6,18:.4},1.08,2.6),'anu':({31:.7,2:.3},1.08,1.8),
- 'uncle':({33:.8,17:.2},1.0,-2.2),'papa':({34:.8,16:.2},1.0,-1.8),'aunty':({32:.8,5:.2},1.04,-1.2),'harjeet':({34:.55,11:.45},1.02,-1.4),'sir':({33:.75,26:.25},.98,-2.8),'boss':({34:.6,17:.4},1.0,-2.4),'priya':({31:.8,3:.2},1.06,.4)}
+# voice: {voice id: weight} (see tts.py: 0-4 women, 5-9 men), speed, pitch in semitones
+VOICE={'narrator':({9:1},1.01,0),'promo':({2:1},1.01,0),'rahul':({5:.5,1:.5},1.01,1.5),'vicky':({8:.6,3:.4},1.01,1.2),'golu':({5:.7,4:.3},0.97,-.5),'bobby':({1:.6,8:.4},1.01,2.5),
+ 'simran':({4:1},1.01,1.5),'anu':({0:1},1.01,1.8),'aunty':({3:.6,0:.4},0.98,-1),'priya':({1:1},0.99,0),
+ 'uncle':({7:.6,5:.4},0.95,-.8),'papa':({8:1},0.95,-1),'harjeet':({5:1},0.97,-.5),'sir':({7:1},0.93,-.5),'boss':({6:1},0.95,0)}
 def tts(who,text,speed=1.0):
-    from tts import say
-    sp,s,semi=VOICE[who]; key=hashlib.md5(json.dumps([sorted(sp.items()),s,semi,text,speed]).encode()).hexdigest()[:16]; f=f'cache/{key}.wav'; os.makedirs('cache',exist_ok=True)
+    from tts import say,ENGINE,SR as VR
+    sp,s,semi=VOICE[who]; key=hashlib.md5(json.dumps([ENGINE,sorted(sp.items()),s,semi,text,speed]).encode()).hexdigest()[:16]; f=f'cache/{key}.wav'; os.makedirs('cache',exist_ok=True)
     if not os.path.exists(f):
-        a,_=say(text,sp,s*speed); nz=np.where(np.abs(a)>.012)[0]; a=a[max(0,nz[0]-600):nz[-1]+1700]; a=a/np.abs(a).max()*.9; sf.write(f+'.tmp.wav',a,24000)
+        a,_=say(text,sp,s*speed); nz=np.where(np.abs(a)>.012)[0]; a=a[max(0,nz[0]-1100):nz[-1]+3100]; a=a/np.abs(a).max()*.9; sf.write(f+'.tmp.wav',a,VR)
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f+'.tmp.wav','-af',f'rubberband=pitch={2**(semi/12):.4f}:formant=shifted,aresample={SR}',f],check=True); os.remove(f+'.tmp.wav')
     return f
 def plan(st):
