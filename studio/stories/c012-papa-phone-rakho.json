@@ -1,0 +1,264 @@
+{
+ "title": "Papa phone rakho",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा! फ़ोन रखो और ऑफ़िस जाओ!",
+    "cap": "PAPA! *Phone rakho*|aur OFFICE jao! 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बस पाँच मिनट बेटा! आखिरी लेवल!",
+    "cap": "Bas *5 minute* beta!|Aakhri level! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "phone",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चुप! मम्मी भी खेल रही है!",
+    "cap": "CHUP! *Mummy bhi*|khel rahi hai! 🤫",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "laugh",
+     1.3
+    ]
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना गेम बनवाओ! आइडिया अल्फ़ा एफ़ एफ़ डॉट इन पर भेजो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "1. Apna *idea* bhejo",
+    "emoji": "🎮",
+    "title": "Apna khud|ka game",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#7c2fd0,#0a1033 70%)"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर आपके गेम पर काम शुरू!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. *Kaam shuru!*",
+    "emoji": "🚀",
+    "title": "Aapka idea,|aapka naam",
+    "sub": "Doston ko khilao",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मर गया! बॉस का मैसेज!",
+    "cap": "Mar gaya!|*BOSS ka message!* 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0.3
+    ]
+   ],
+   "overlay": {
+    "type": "msg",
+    "time": "10:45",
+    "msgs": [
+     [
+      "Boss",
+      "Chaman! Kahan ho?"
+     ],
+     [
+      "Boss",
+      "Level 9 kaise paar hoga?? 😭"
+     ]
+    ]
+   },
+   "min": 3.2
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "sad",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "इस घर में मैं अकेला बड़ा हूँ!",
+    "cap": "Is ghar mein *main akela*|*BADA hoon!* 🤦",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.3
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आपके गेम का आइडिया क्या है? लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna *game*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

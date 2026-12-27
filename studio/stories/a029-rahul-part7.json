@@ -1,0 +1,336 @@
+{
+ "title": "Rahul part 7: judwa bhai",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "राहुल! टूटे पैर से क्रिकेट?!",
+    "cap": "RAHUL! Toote pair se|*CRICKET?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "label": "PART 7",
+   "setOpts": {
+    "sign": "CRICKET"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "मैं राहुल नहीं! उसका जुड़वाँ भाई हूँ!",
+    "cap": "Main Rahul nahi! Uska|*JUDWA BHAI* hoon! 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "smug",
+     "act": "pointup",
+     "enter": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "sir",
+     "text": "अच्छा? और नाम?",
+     "cap": "Achha? Aur *naam?* 🤨",
+     "speed": 1.07
+    },
+    {
+     "who": "golu",
+     "text": "राहुल टू!",
+     "cap": "*Rahul 2!* 😎",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "fx": [
+    [
+     "ding",
+     1.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "tease",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "सर, गूगल पर तो लिखा है, इकलौता बेटा!",
+    "cap": "Sir, Google par likha hai,|*IKLAUTA beta!* 😏",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "rahul rampura",
+    "title": "Rahul, Rampura",
+    "desc": "Cricket captain. Iklauta beta.",
+    "at": 0.05
+   },
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "cry"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page sirf *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5,
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "होमवर्क भी दो का! तेरा भी, जुड़वाँ का भी!",
+    "cap": "Homework bhi *DO KA!*|Tera bhi, judwa ka bhi!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "thud",
+    [
+     "laugh",
+     2
+    ]
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "happy",
+     "act": "wave",
+     "enter": "pop"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अरे सर जी! आपकी तो आज कमर टूटी थी?",
+    "cap": "Are sir ji! Aapki to aaj|*KAMAR tooti* thi? 🤔",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "scratch",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "L",
+     "mood": "tease",
+     "act": "crossed"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "laugh"
+    },
+    {
+     "who": "sir",
+     "at": [
+      0,
+      0.8
+     ],
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "सर?! कमर दर्द में क्रिकेट?!",
+    "cap": "SIR?! Kamar dard mein|*CRICKET?!* 😏",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "मैं सर नहीं! उनका जुड़वाँ भाई हूँ!",
+    "cap": "Main sir nahi! Unka|*JUDWA BHAI* hoon! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.4,
+   "setOpts": {
+    "sign": "CRICKET"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है। पार्ट आठ चाहिए?",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

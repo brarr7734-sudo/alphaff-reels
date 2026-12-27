@@ -51,3 +51,13 @@
 - B b017 "Maine tumhari rasoi tudwa di!" it is a kitchen website, papa washes the dishes (kitchen template)
 - Y y004 Child lost at the mela says papa's name is "Suno ji", the announcement brings 20 papas, Google page proves the real one, then mummy shouts "Suno ji" and all turn, the announcer too
 - Y y005 "Uncle ji, aapki beti ka haath chahiye", papa books the hall, he only wants the hand for a photo on his nail art website (nail art template), next day papa asks "photo wala ya shaadi wala?"
+- A a029 Rahul part 7: "toote pair" excuse, caught at cricket, claims to be his own judwa bhai, his Google page says iklauta beta, then sir is caught with "kamar dard" and is also his own judwa bhai
+- A a030 "Ye mere bhai nahi hain!" Papa brings the wrong man home from the station, he is a halwai found on Google, the real brother is making 500 puri at the wedding, aunty keeps the halwai
+- A a031 Lipstick on papa's shirt, "ye to chatni hai", customers test shades on him in his shop (makeup template), next day it really is chatni
+- A a032 "Aap meri mummy se baat kar rahe ho?!" Everybody at work has the same black phone (smartphone template), then all buy pink
+- A a033 "Tune mera naam chura liya!" Asli and sabse asli Sharma Dhaba, Harjeet is a Singh, the customer only wanted directions (free page)
+- A a034 "₹20,000 ke samose?!" the whole mohalla wrote on papa's khata, udhaar app, then aunty's ₹15,000 golgappe
+- C c011 Wedding card says "khaana lekar aana", the phone line was bad, guests come with tiffin, website
+- C c012 Bobby scolds papa: phone rakho, office jao, mummy plays too, the boss is stuck at level 9, game
+- B b018 Something glows in papa's razai at night, it is the watch website, "baahar jaakar chamko" (watch template)
+- B b019 "Maine 100 dand lagaye hain!" with one finger on the gym website, then he must eat on the phone too (fitness template)

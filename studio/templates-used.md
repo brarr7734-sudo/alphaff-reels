@@ -9,3 +9,4 @@ The free page clips (`free-...`) are not templates and do not count, but change 
 - 2026-12-27: gold-jewellery-boutique (y003, YouTube)
 - 2026-12-27: ethnic-fashion-store (a025); bakery-showroom (a026); football-store (b016); kitchen-studio (b017)
 - 2026-12-28: nail-art-studio (y005, YouTube)
+- 2026-12-28: makeup-studio (a031); smartphone-store (a032); luxury-watch-showroom (b018); fitness-brand (b019)

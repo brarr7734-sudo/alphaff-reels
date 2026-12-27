@@ -1,0 +1,329 @@
+{
+ "title": "Mera naam chura liya",
+ "tag": "alphaff.in",
+ "tune": 7,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "चोर! तूने मेरा नाम चुरा लिया!",
+    "cap": "CHOR! Tune mera|*NAAM chura liya!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "DHABA"
+   },
+   "pre": 0.05
+  },
+  {
+   "set": "shop",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "smug",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "मैं असली शर्मा हूँ जी! ये नकली है!",
+    "cap": "Main *ASLI Sharma* hoon ji!|Ye nakli hai! 😎",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "ASLI SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "तो मैं सबसे असली शर्मा!",
+    "cap": "To main *SABSE ASLI*|*Sharma!* 😤",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SABSE ASLI SHARMA DHABA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "think",
+     "act": "chin",
+     "enter": "pop"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "priya",
+     "text": "भैया, आपका पूरा नाम?",
+     "cap": "Bhaiya, aapka *poora naam?* 🤨",
+     "speed": 1.07
+    },
+    {
+     "who": "harjeet",
+     "text": "हरजीत... सिंह!",
+     "cap": "Harjeet... *SINGH!* 😰",
+     "speed": 1.07,
+     "gap": 0.1
+    }
+   ],
+   "music": "none",
+   "fx": [
+    [
+     "wrong",
+     2.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "DHABA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "दादा जी, अपना नाम यहाँ लिखो!",
+    "cap": "Dada ji, apna naam|*yahan likho!* 📱",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "free-dhaba-type"
+   },
+   "min": 2.5,
+   "flash": 0.5,
+   "setOpts": {
+    "sign": "DHABA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "ये देखो! आपके नाम की वेबसाइट! फ्री में देखो!",
+    "cap": "Aapke *naam ki website!*|Free mein dekho!",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ],
+    [
+     "sparkle",
+     0.5
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "free-dhaba-site"
+   },
+   "min": 3,
+   "setOpts": {
+    "sign": "DHABA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "proud",
+     "act": "hips"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "देखा? अब बताओ बेटी, किसके यहाँ खाओगी?",
+    "cap": "Dekha? Ab batao beti,|*kiske yahan* khaogi?",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "DHABA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "खाना? मुझे तो बस रास्ता पूछना था!",
+    "cap": "Khana? Mujhe to bas|*RAASTA* poochna tha!",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "scratch",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "DHABA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "चोर! इसने हमारा टाइम चुरा लिया!",
+    "cap": "CHOR! Isne hamara|*TIME chura liya!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "boom",
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.4,
+   "setOpts": {
+    "sign": "DHABA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

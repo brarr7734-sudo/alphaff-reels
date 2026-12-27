@@ -1,0 +1,304 @@
+{
+ "title": "Ye mere bhai nahi hain",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "happy",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये किसको ले आए? ये मेरे भाई नहीं हैं!",
+    "cap": "Ye kisko le aaye? Ye mere|*BHAI NAHI hain!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "स्टेशन पर इन्होंने ही हाथ हिलाया था!",
+    "cap": "Station par inhone hi|*haath hilaya* tha! 😰",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "love",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बहन जी, चौथा पराठा मिलेगा?",
+    "cap": "Behen ji, *chautha*|*paratha* milega? 🥰",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ],
+    [
+     "laugh",
+     1.5
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "shock",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "गूगल पर देखो! ये तो शादी वाले हलवाई हैं!",
+    "cap": "Google par dekho! Ye to|*shaadi wale HALWAI* hain!",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "mohan halwai rampura",
+    "title": "Mohan Halwai, Rampura",
+    "desc": "500 logon ka khana. Puri mashhoor.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "proud"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page sirf *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो मेरा असली भाई कहाँ है?!",
+    "cap": "To mera *ASLI bhai*|*kahan hai?!* 😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "दीदी बचाओ! ये मुझसे पाँच सौ पूरी बनवा रहे हैं!",
+    "cap": "Didi bachao! Ye mujhse|*500 PURI* banwa rahe hain!",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0.3
+    ]
+   ],
+   "overlay": {
+    "type": "msg",
+    "time": "12:40",
+    "msgs": [
+     [
+      "Chhota Bhai",
+      "Didi bachao! Shaadi mein 500 puri banwa rahe hain! 😭"
+     ]
+    ]
+   },
+   "min": 2.8
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "चलो! उसे लेकर आते हैं!",
+    "cap": "Chalo! *Use lekar*|aate hain! 🏃",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "love",
+     "act": "namaste"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "happy",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रहने दो! अब यही मेरे भाई हैं!",
+    "cap": "Rehne do! Ab *YEHI*|*mere bhai* hain! 😍",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ],
+    [
+     "laugh",
+     1.8
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम गूगल पर डालो। लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

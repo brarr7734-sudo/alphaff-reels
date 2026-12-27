@@ -15,6 +15,7 @@ Average watch time was compared with the scene times of every story. Follow thes
 3. **Shorter stories are watched further.** 17 second stories: 42 to 50% watched. 33 to 40 second stories: 16 to 39%.
 4. Best so far: Rahul part 2 (587 views, 15 seconds watched, the only one people shared), raat ke 2 baje (456), papa ki laal gaadi (397, a template inside a family joke).
 5. **Skip numbers of the first hours are not safe** (26 December, 44 reels): "₹5,000 ka card" went from 25% to 50% once it had 139 views, so judge a hook only after about 100 views. The strongest new first lines over 100 views: "2 litre maanga tha, 20 litre de gaye!" 23% (a mistake so big that it is absurd) and Rahul part 5 26%.
+6. **Watch time decides, not only the first line** (27 December, 54 reels): all six reels over 450 views were watched 9.5 seconds or longer on average, and no reel under 9 seconds passed 400. Two went over 1,000: Rahul part 6 (11.5 s) and papa ke naye joote (9.7 s). Both ask "who is it?" and hold the answer back.
 
 **So every video now follows these rules:**
 - **First line: a person accuses, hides, confesses or misunderstands.** Something a viewer would lean in to hear from the next room. Never open with the words website, dukaan, order, customer, app, template or naukri. Two people face to face in the first shot is safest. The first line is over in 2.5 seconds.
