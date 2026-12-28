@@ -61,3 +61,5 @@
 - C c012 Bobby scolds papa: phone rakho, office jao, mummy plays too, the boss is stuck at level 9, game
 - B b018 Something glows in papa's razai at night, it is the watch website, "baahar jaakar chamko" (watch template)
 - B b019 "Maine 100 dand lagaye hain!" with one finger on the gym website, then he must eat on the phone too (fitness template)
+- Y y006 "Pehchana mujhe?!" at a wedding, papa cannot remember the name, "naam to dil mein hai", makes Harjeet show his name on Google, then both find out they are strangers, next uncle comes: "Pehchana mujhe?!"
+- Y y007 "Biwi ko mat batana! Goa ka plan pakka!" 20 years cancelled, friends make excuses, it is only a website for Goa chashme (sunglasses template), next day the wives are in Goa: "Pati ko mat batana!"

@@ -107,6 +107,8 @@ Karan has 100+ templates and people kept seeing the same car, shoes and coaching
   - `gold-jewellery-boutique` (a bridal book opens, pages turn, lamp goes on), `ethnic-fashion-store` (dark, then the light shows a red lehenga), `nail-art-studio` (nails change colour), `makeup-studio` (a lipstick shade is swiped on), `luxury-watch-showroom` (real time watch that glows in the dark)
   - `football-store` (tap to shoot, GOAL!), `fitness-brand` (every tap counts one rep), `smartphone-store` (phone changes colour), `kitchen-studio` (kitchen changes colour), `bakery-showroom` (press and hold to peek into the oven, "Strawberry Tart ₹180")
   - from before and rested: `luxury-fashion-runway` (3D clothes turn), `digital-banking-website` (3D card flips)
+  - new on 28 December: `sunglasses-studio` (a lens moves over a wall of sunglasses and turns them golden)
+  - **Broken pictures on the site** (28 December: the demo page asks for `photos/undefined`), do not use until Karan has repaired them: `architecture-portfolio`, `bike-gear-store`, `camera-store`, `dream-house-experience`, `drone-showroom`, `luxury-handbag-store`, `luxury-suv-experience`, `real-estate-website`, `travel-adventure`
 - More templates can be filmed with `record_demo.py` (read its first lines). The full list is on alphaff.in/templates.
 - What a ₹99 template is: a ready one page website that the buyer opens and edits. It shows products and has the special moving part. **It does not take payments or orders by itself**, so no "order aa gaya" from a template. For orders the customer asks for a full website.
 

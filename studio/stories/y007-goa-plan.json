@@ -1,0 +1,397 @@
+{
+ "title": "Goa ka plan pakka",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "crowd",
+   "lift": 0.3,
+   "music": "tense",
+   "pre": 0.05,
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "बीवी को मत बताना! गोवा का प्लान पक्का!",
+    "cap": "*BIWI ko mat batana!*|*GOA* ka plan PAKKA!"
+   },
+   "fx": [
+    [
+     "boom",
+     1.5
+    ]
+   ],
+   "shake": 1.5
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पक्का?! बीस साल से कैंसल हो रहा है!",
+    "cap": "*PAKKA?!* 20 saal se|*cancel* ho raha hai! 😱"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "crowd",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "scared",
+     "act": "phone"
+    },
+    {
+     "who": "uncle",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "मेरी तो मीटिंग है!",
+     "cap": "Meri to *meeting* hai! 😰"
+    },
+    {
+     "who": "uncle",
+     "text": "मेरी तो सास आ रही है!",
+     "cap": "Meri to *SAAS*|aa rahi hai! 😭"
+    }
+   ],
+   "fx": [
+    "whoosh",
+    [
+     "pop",
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "sunglasses-studio-play"
+   },
+   "min": 3.5,
+   "line": {
+    "who": "harjeet",
+    "text": "अरे, गोवा वाले चश्मे की वेबसाइट!",
+    "cap": "Arre, *Goa wale*|*chashme* ki website!"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "low",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "harjeet",
+     "text": "टेम्पलेट, सिर्फ़ निन्यानवे, प्लस जीएसटी!",
+     "cap": "Template sirf|*₹99 + GST!*",
+     "speed": 1.05
+    },
+    {
+     "who": "harjeet",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन से!",
+     "cap": "*alphaff.in* se! 😎"
+    }
+   ],
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "wide",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "laugh",
+     "act": "celebrate",
+     "z": 0.5
+    },
+    {
+     "who": "uncle",
+     "at": [
+      -1.55,
+      -1.0
+     ],
+     "mood": "laugh",
+     "act": "celebrate"
+    },
+    {
+     "who": "boss",
+     "at": [
+      1.55,
+      -1.0
+     ],
+     "mood": "laugh",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बच गए! मतलब जाना नहीं है!",
+    "cap": "*BACH GAYE!* Matlab|jaana nahi hai! 🥳"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "crowd",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "fist",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "कौन जा रहा है गोवा?!",
+    "cap": "*KAUN* ja raha hai|*GOA?!* 😡",
+    "speed": 0.95
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.05
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "SHARMA CHAI STALL"
+   },
+   "cam": "close",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कोई नहीं! कभी नहीं!",
+    "cap": "*Koi nahi!*|Kabhi nahi! 🙏",
+    "speed": 0.95
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "music": "comic",
+   "label": "Agle din",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "think",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सुनती हो? खाना कहाँ है?!",
+    "cap": "Sunti ho?|*Khaana kahaan hai?!*",
+    "speed": 0.95
+   },
+   "fx": [
+    [
+     "ding",
+     0.05
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "GOA"
+   },
+   "label": "Usi waqt, GOA mein",
+   "cam": "crowd",
+   "lift": 0.3,
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "smug",
+     "act": "hips",
+     "shades": "drop"
+    },
+    {
+     "who": "priya",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy",
+     "act": "celebrate",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पति को मत बताना! गोवा का प्लान पक्का!",
+    "cap": "*PATI ko mat batana!*|*GOA* ka plan PAKKA!"
+   },
+   "fx": [
+    [
+     "boom",
+     0.2
+    ],
+    [
+     "laugh",
+     2.3
+    ]
+   ],
+   "post": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Chashma website|*template*",
+    "pill": "alphaff.in",
+    "price": "₹99 + GST"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अपनी वेबसाइट चुनो! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "title": "Pehchana mujhe",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "crowd",
+   "lift": 0.3,
+   "music": "comic",
+   "label": "Kisi ki shaadi mein",
+   "pre": 0.05,
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "celebrate"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अरे! पहचाना मुझे?!",
+    "cap": "*PEHCHANA*|mujhe?! 🤩",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "boom",
+     0.75
+    ]
+   ],
+   "shake": 0.75
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "namaste",
+     "then": {
+      "at": 0.62,
+      "mood": "scared"
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "हाँ हाँ! क्यों नहीं!",
+    "cap": "Haan haan!|*Kyun nahi!* 😅",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "low",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "tease",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "तो बता! मेरा नाम क्या है?!",
+    "cap": "To bata! *Mera NAAM*|kya hai?! 🤨"
+   },
+   "fx": [
+    [
+     "boom",
+     0.6
+    ]
+   ],
+   "shake": 0.6
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "close",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "नाम? नाम तो, दिल में है!",
+    "cap": "Naam? Naam to|*DIL MEIN* hai! 😰",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "scratch",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "smug",
+     "act": "pointup"
+    },
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "proud",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "चल, गूगल पर अपना नाम दिखा!",
+    "cap": "Chal, *Google par*|apna naam dikha! 😏"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "then": {
+      "at": 0.35,
+      "mood": "happy",
+      "act": "celebrate"
+     }
+    }
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "harjeet singh rampura",
+    "title": "Harjeet Singh, Rampura",
+    "desc": "Kisi ka chehra kabhi nahi bhoolta.",
+    "at": 0.05
+   },
+   "line": {
+    "who": "papa",
+    "text": "हरजीत! मेरा जिगरी यार!",
+    "cap": "*HARJEET!*|Mera jigri yaar! 🤗"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "lines": [
+    {
+     "who": "promo",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपना पेज!",
+     "cap": "*alphaff.in* par|apna page!"
+    },
+    {
+     "who": "promo",
+     "text": "सिर्फ़ नौ सौ निन्यानवे रुपये में!",
+     "cap": "Sirf *₹999* mein! 🔍"
+    }
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy",
+     "then": {
+      "at": 0.6,
+      "mood": "shock"
+     }
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "और तू, गुड्डू है ना?",
+    "cap": "Aur tu...|*GUDDU* hai na? 🤔",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "wrong",
+     1.3
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "crowd",
+   "music": "none",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "गुड्डू?! मैं चमन लाल हूँ!",
+     "cap": "Guddu?! Main|*CHAMAN LAL* hoon! 😤"
+    },
+    {
+     "who": "harjeet",
+     "text": "कौन चमन लाल?!",
+     "cap": "*KAUN* Chaman Lal?!",
+     "gap": 0.05
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     1.9
+    ]
+   ],
+   "shake": 1.9
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "close",
+   "music": "sad",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तो हम गले क्यों मिले?!",
+    "cap": "To hum *GALE*|kyun mile?! 😭",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "setOpts": {
+    "sign": "SHAADI"
+   },
+   "cam": "crowd",
+   "lift": 0.3,
+   "music": "panic",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "celebrate",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "अरे! पहचाना मुझे?!",
+    "cap": "*PEHCHANA*|mujhe?! 🤩",
+    "speed": 0.92
+   },
+   "words": [
+    "NAHI!!"
+   ],
+   "wordsAt": 1.35,
+   "fx": [
+    "whoosh",
+    [
+     "laugh",
+     1.5
+    ]
+   ],
+   "post": 0.7
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Naam koi|*na bhoole!*",
+    "pill": "alphaff.in",
+    "price": "Apna page · ₹999"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अपने नाम का पेज बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
