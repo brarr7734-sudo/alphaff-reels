@@ -7,11 +7,11 @@ The studio computer cannot open alphaff.in, so run this in the Composio remote b
 Every tool call may take 3 minutes at most, so look at rec.log again until it says ALLDONE. sheet.jpg shows 5 frames of each clip.
 Bring the clips here with:  base64 -w0 clips/NAME-play.mp4   (at most 38,000 letters per call, with _save_result_to_file true).
 A new template: open https://alphaff.in/demo/NAME/, find the buttons inside #play, add a line to T."""
-import sys,time,subprocess,os,glob
+import sys,time,subprocess,os,glob,math
 FPS=12
 STEP="""(ms)=>{for(const a of document.getAnimations()){try{if(a.playState==='finished'||a.playState==='idle')continue;if(!a.__p){a.__p=1;a.pause();a.currentTime=0;continue}a.currentTime=(a.currentTime||0)+ms;const e=a.effect&&a.effect.getComputedTiming().endTime;if(e!==undefined&&isFinite(e)&&a.currentTime>=e)a.finish()}catch(e){}}const r=window.__r;if(r){r.t+=ms;const k=Math.min(1,r.t/420);r.e.style.opacity=k>=1?0:(1-k)*.95;r.e.style.transform=`translate(-50%,-50%) scale(${.35+k*1.1})`}}"""
 RIP="""([x,y])=>{let e=document.getElementById('__rp');if(!e){e=document.createElement('div');e.id='__rp';for(const[k,v]of Object.entries({position:'fixed',width:'92px',height:'92px',borderRadius:'50%',border:'6px solid #fff',boxShadow:'0 0 18px rgba(0,0,0,.55)',zIndex:99999,pointerEvents:'none'}))e.style[k]=v;document.documentElement.append(e)}e.style.left=x+'px';e.style.top=y+'px';window.__r={e,t:0}}"""
-# name: (seconds, [(time, tap or hold, selector inside #play, which one, seconds held)], optional page height: 700 when picture and buttons do not fit in 640)
+# name: (seconds, [(time, tap, hold or drag (the finger swings across the box), selector inside #play, which one, seconds held)], optional page height: 700 when picture and buttons do not fit in 640)
 T={
 'gold-jewellery-boutique':(3.6,[(.4,'tap','.turn',0),(1.5,'tap','.lamp-btn',0),(2.5,'tap','.turn',0)],700),
 'football-store':(3.2,[(.5,'tap','.go',0),(1.9,'tap','.go',0)]),
@@ -35,6 +35,7 @@ T={
 'womens-fashion-boutique':(3.0,[(.8,'tap','.switch',0)]),
 'gaming-universe':(3.4,[(.5,'tap','.mode',1),(1.6,'tap','.mode',0)]),
 'space-explorer':(3.6,[(.4,'tap','.go',0)]),
+'sunglasses-studio':(3.5,[(.2,'drag','.play-box',0,3.2)]),
 }
 def rec(b,n,FF):
     secs,acts=T[n][:2]; vh=(T[n]+(640,))[2]; t0=time.time(); c=b.new_context(viewport={'width':round(vh*.5625),'height':vh},device_scale_factor=1280/vh,has_touch=True,is_mobile=True); pg=c.new_page(); pg.clock.install()
@@ -44,7 +45,7 @@ def rec(b,n,FF):
     pg.evaluate("()=>{for(const e of document.querySelectorAll('body *'))if(getComputedStyle(e).position==='fixed'&&/Buy this template/.test(e.textContent||''))e.style.display='none'}")
     y=pg.evaluate("""(q)=>{const r=document.querySelector('#play').getBoundingClientRect();let y=r.top+scrollY+Math.max(0,(r.height-innerHeight)/2);const b=[...document.querySelectorAll(q)].map(e=>e.getBoundingClientRect().bottom+scrollY);return Math.round(Math.max(y,Math.max(...b)+26-innerHeight))}""",','.join('#play '+a[2] for a in acts))
     pg.evaluate(f"window.scrollTo({{top:{y},behavior:'instant'}})"); pg.wait_for_timeout(1300); adv(100,25); pg.wait_for_timeout(500)
-    ev=[(round(a[0]*FPS),1,a[2],a[3]) for a in acts]+[(round((a[0]+(a[4] if a[1]=='hold' else .08))*FPS)+(a[1]!='hold'),0,a[2],a[3]) for a in acts]
+    ev=[(round(a[0]*FPS),1,a[2],a[3]) for a in acts]+[(round((a[0]+(.08 if a[1]=='tap' else a[4]))*FPS)+(a[1]=='tap'),0,a[2],a[3]) for a in acts]
     d=f'fr/{n}'; os.makedirs(d,exist_ok=True); N=round(secs*FPS)
     for f in range(N):
         for q in ev:
@@ -52,6 +53,9 @@ def rec(b,n,FF):
             if q[1]:
                 bx=pg.locator('#play '+q[2]).nth(q[3]).bounding_box(); x,yy=bx['x']+bx['width']/2,bx['y']+bx['height']/2; pg.mouse.move(x,yy); pg.evaluate(RIP,[x,yy]); pg.mouse.down()
             else: pg.mouse.up()
+        for a in acts:
+            u=(f/FPS-a[0])/a[4] if a[1]=='drag' else -1
+            if 0<=u<=1: bx=pg.locator('#play '+a[2]).nth(a[3]).bounding_box(); pg.mouse.move(bx['x']+bx['width']*(.5-.3*math.cos(u*7)),bx['y']+bx['height']*(.5+.12*math.sin(u*9)))
         pg.clock.run_for(83); pg.evaluate(STEP,1000/FPS); pg.screenshot(type='jpeg',quality=93,path=f'{d}/{f:03d}.jpg')
     c.close(); o=f'clips/{n}-play.mp4'
     subprocess.run([FF,'-y','-loglevel','error','-framerate','12','-i',d+'/%03d.jpg','-vf','scale=720:1280','-c:v','libx265','-preset','fast','-crf','33','-tag:v','hvc1','-x265-params','log-level=error:keyint=240:pools=1:frame-threads=1','-pix_fmt','yuv420p',o],check=True)
