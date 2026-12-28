@@ -1,0 +1,260 @@
+{
+ "title": "Mere pati chaand par ja rahe hain",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "भाई साहब! मेरे पति चाँद पर जा रहे हैं!",
+    "cap": "Bhai sahab! Mere pati|*CHAAND PAR ja rahe hain!* 😭",
+    "speed": 1.07
+   },
+   "music": "sad",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   },
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "चाँद पर? मेरे दो सौ रुपये तो दे जाते!",
+    "cap": "Chaand par?! Mere|*₹200 to de jaate!* 😱",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "cry",
+     "act": "wave",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "पराठे रख लो जी! वहाँ ढाबा नहीं है!",
+    "cap": "*PARATHE* rakh lo ji!|Wahan dhaba nahi hai! 🫓",
+    "speed": 1.07
+   },
+   "music": "sad",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सब पीछे हटो! तीन, दो, एक, उड़ा!",
+    "cap": "Sab peeche hato!|3... 2... 1... *UDAA!* 🚀",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "tick",
+     0.6
+    ],
+    [
+     "tick",
+     1.1
+    ],
+    [
+     "whoosh",
+     1.7
+    ],
+    [
+     "boom",
+     1.8
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "space-explorer-play",
+    "head": "Papa ka *rocket*"
+   },
+   "min": 3.5,
+   "flash": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "ये तो वेबसाइट है!",
+     "cap": "Ye to *WEBSITE* hai! 😡",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "टेम्पलेट सिर्फ़ निन्यानवे का!",
+     "cap": "Template sirf *₹99* + GST! 😅",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "none",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चाँद छोड़ो! पहले बाज़ार से धनिया लाओ!",
+    "cap": "Chaand chhodo! Pehle|bazaar se *DHANIYA laao!* 🌿",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बाज़ार? वो तो बहुत दूर है!",
+    "cap": "Bazaar? Wo to|*BAHUT DOOR hai!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.4
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

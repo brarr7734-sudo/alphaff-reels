@@ -63,3 +63,13 @@
 - B b019 "Maine 100 dand lagaye hain!" with one finger on the gym website, then he must eat on the phone too (fitness template)
 - Y y006 "Pehchana mujhe?!" at a wedding, papa cannot remember the name, "naam to dil mein hai", makes Harjeet show his name on Google, then both find out they are strangers, next uncle comes: "Pehchana mujhe?!"
 - Y y007 "Biwi ko mat batana! Goa ka plan pakka!" 20 years cancelled, friends make excuses, it is only a website for Goa chashme (sunglasses template), next day the wives are in Goa: "Pati ko mat batana!"
+- A a035 Rahul part 8: dada ji's wedding for the third time, his Google page says "50 saal se ek hi biwi", dada ji really comes for his 50th anniversary baraat, next day sir has the same excuse for the boss
+- A a036 "Doctor sahab, meri bhains ko bukhaar hai!" D.R. is Devi Ram, a darzi, name and work on Google, then he is ill himself and everybody only has his number
+- A a037 "2 minute mere naukar ban jao, saas aa rahi hai!" Harjeet plays the owner of Sharma Boutique (free page), saas wants the "naukar" out, then she needs him for her own sister
+- A a038 Mummy's chocolate vanishes every night, papa sets a trap with the snapping chocolate website (chocolate template), the chor is mummy asleep, next morning she asks again
+- A a039 "Sab bhaago! Aaj khaana papa bana rahe hain!" pizza in 90 seconds is a website (pizza template), and he has burnt the water
+- A a040 "Main KAL SE line mein khada hoon!" a sagaai happened in the salon queue, app, then they miss the line and stand together at the chai stall
+- C c013 Cake says "₹20 baaki hain", website, next cake says "jaldi bhejna, bachcha ro raha hai"
+- C c014 "Dada ji ne mera ghar chheen liya!" it is the family's own game, bahu wants rent for the rasoi
+- B b020 "Mummy! Maine papa ki bike chala di!" but the key is in papa's pocket (motorcycle template), then mummy really rides away to eat golgappe
+- B b021 "Mere pati chaand par ja rahe hain!" uncle wants his ₹200 back first, it is a website (space template), but the bazaar is too far for him

@@ -1,0 +1,294 @@
+{
+ "title": "Rahul part 8: dada ji ki shaadi",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "राहुल! दादाजी की शादी? तीसरी बार?!",
+    "cap": "RAHUL! Dada ji ki shaadi?|*TEESRI BAAR?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "label": "PART 8",
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "सर, इस बार पक्की है!",
+    "cap": "Sir, *is baar PAKKI* hai! 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "tease",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "सर! गूगल पर लिखा है, पचास साल से एक ही बीवी!",
+    "cap": "Sir! Google par likha hai,|50 saal se *EK HI biwi!* 😏",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "sharma ji rampura",
+    "title": "Sharma ji, Rampura",
+    "desc": "50 saal se ek hi biwi. Dono khush.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page sirf *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "झूठ पकड़ा गया! सौ बार माफ़ी लिखो!",
+    "cap": "Jhooth pakda gaya!|*100 baar* maafi likho! 😤",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "thud"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "happy",
+     "act": "wave",
+     "enter": "left",
+     "shades": true
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "राहुल! जल्दी चल! मेरी बारात निकल रही है!",
+    "cap": "Rahul! Jaldi chal! Meri|*BARAAT nikal rahi hai!* 🎺",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "मतलब... सच में शादी है?!",
+    "cap": "Matlab... *SACH MEIN*|shaadi hai?! 😳",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "love",
+     "act": "hips",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "पचासवीं सालगिरह! फिर से शादी, उसी के साथ!",
+    "cap": "50vi saalgirah! Phir se|shaadi, *USI ke saath!* 🥹",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "angry",
+     "act": "showphone"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "सर जी! आपके भी दादाजी की शादी?!",
+     "cap": "Sir ji! *AAPKE BHI*|dada ji ki shaadi?! 🤨",
+     "speed": 1.07
+    },
+    {
+     "who": "sir",
+     "text": "इस बार पक्की है!",
+     "cap": "*Is baar PAKKI hai!* 😭",
+     "speed": 1.07,
+     "gap": 0.1
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ],
+    [
+     "laugh",
+     3.2
+    ]
+   ],
+   "label": "Agle din",
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है। पार्ट नौ चाहिए?",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

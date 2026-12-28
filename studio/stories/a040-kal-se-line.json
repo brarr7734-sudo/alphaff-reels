@@ -1,0 +1,306 @@
+{
+ "title": "Main kal se line mein hoon",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "ओए! पीछे जाओ! मैं कल से खड़ा हूँ!",
+    "cap": "OYE! Peeche jao! Main|*KAL SE* khada hoon! 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "MEHTA SALON"
+   },
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "sleepy",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "कल से? मैं तो परसों से खड़ा हूँ!",
+    "cap": "Kal se? Main to|*PARSON SE* khada hoon! 😩",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA SALON"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.5
+     ],
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी बेटी की तो सगाई इसी लाइन में हो गई!",
+    "cap": "Meri beti ki to *SAGAAI*|isi line mein ho gayi! 💍",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA SALON"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ! ग्राहक घर से नंबर ले!",
+    "cap": "Apni *APP* banwao!|Grahak ghar se number le!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "*alphaff.in*",
+    "emoji": "📲",
+    "title": "Ghar baithe|*number lo*",
+    "sub": "Price WhatsApp par tay",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "flash": 0.5
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "वाह! आज कोई लाइन नहीं!",
+    "cap": "Waah! Aaj *koi LINE nahi!* 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA SALON"
+   },
+   "label": "App ke baad"
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "पर... सब लोग गए कहाँ?",
+    "cap": "Par... *sab log gaye kahan?* 🤔",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "MEHTA SALON"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      -0.6
+     ],
+     "mood": "happy"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "happy",
+     "act": "wave"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "लाइन की याद आ रही थी जी! अब यहाँ मिलते हैं!",
+    "cap": "Line ki *YAAD* aa rahi thi ji!|Ab yahan milte hain! ☕",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA CHAI"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "happy",
+     "act": "namaste",
+     "enter": "left"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "angry",
+     "act": "point",
+     "dir": -1
+    }
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "मुझे भी एक चाय!",
+     "cap": "Mujhe bhi *ek chai!* 😊",
+     "speed": 1.07
+    },
+    {
+     "who": "harjeet",
+     "text": "ओए! लाइन में पीछे जाओ!",
+     "cap": "*OYE! LINE mein*|peeche jao! 😤",
+     "speed": 1.07,
+     "gap": 0.1
+    }
+   ],
+   "fx": [
+    [
+     "laugh",
+     2.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA CHAI"
+   },
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना आइडिया भेजो, कीमत व्हाट्सएप पर तय करो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

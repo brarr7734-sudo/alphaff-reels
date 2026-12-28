@@ -1,0 +1,310 @@
+{
+ "title": "Meri chocolate kisne khayi",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी चॉकलेट फिर से कौन खा गया?!",
+    "cap": "Meri *CHOCOLATE* phir se|kaun kha gaya?! 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैं नहीं! मैंने तो मीठा छोड़ दिया!",
+    "cap": "*MAIN NAHI!* Maine to|meetha chhod diya! 😰",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "scared",
+     "act": "pointup",
+     "enter": "pop"
+    },
+    {
+     "who": "simran",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मैं भी नहीं! रोज़ रात को गायब होती है!",
+    "cap": "Main bhi nahi! *ROZ RAAT KO*|gayab hoti hai! 👻",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "चोर पकड़ेंगे! फ़ोन पर चॉकलेट तोड़ो! कट!",
+    "cap": "Chor pakdenge! Phone par|chocolate todo! *KATT!* 🍫",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "pop",
+     0.62
+    ],
+    [
+     "thud",
+     0.66
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "chocolate-boutique-play",
+    "head": "Chor ke liye *jaal* 🕵️"
+   },
+   "min": 3.1,
+   "flash": 0.4
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "happy",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "smug",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "चॉकलेट शॉप की वेबसाइट! टेम्पलेट सिर्फ़ निन्यानवे का!",
+    "cap": "Chocolate shop ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "pointup"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "शश! कोई आ रहा है!",
+    "cap": "Shhh! *KOI AA RAHA HAI!* 😨",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ],
+    [
+     "thud",
+     0.7
+    ]
+   ],
+   "label": "Raat 2 baje"
+  },
+  {
+   "set": "night",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "sleepy",
+     "act": "idle",
+     "enter": "left"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चॉकलेट... मेरी चॉकलेट...",
+    "cap": "Chocolate...|*meri chocolate...* 😴",
+    "speed": 1.07
+   },
+   "music": "lullaby"
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.3
+     ],
+     "mood": "sleepy"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! नींद में आप ही खाती हो?!",
+    "cap": "MUMMY?! Neend mein|*AAP HI khaati ho?!* 😱",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "cry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी चॉकलेट फिर से कौन खा गया?!",
+    "cap": "Meri chocolate *PHIR SE*|kaun kha gaya?! 😡",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "label": "Agli subah",
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

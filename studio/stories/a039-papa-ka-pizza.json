@@ -1,0 +1,314 @@
+{
+ "title": "Aaj khaana papa bana rahe hain",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "सब भागो! आज खाना पापा बना रहे हैं!",
+    "cap": "SAB BHAAGO! Aaj khaana|*PAPA bana rahe hain!* 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "डरो मत! नब्बे सेकंड में पिज़्ज़ा बनेगा!",
+    "cap": "Daro mat! *90 SECOND* mein|pizza banega! 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पिछली बार तो चाय भी जल गई थी!",
+    "cap": "Pichhli baar to|*CHAI bhi jal gayi* thi! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "देखो! भट्ठी चालू! तीन, दो, एक, तैयार!",
+    "cap": "Dekho! Bhatthi chaalu!|3... 2... 1... *TAIYAAR!* 🍕",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "tick",
+     0.7
+    ],
+    [
+     "tick",
+     1.2
+    ],
+    [
+     "tick",
+     1.7
+    ],
+    [
+     "ding",
+     2.4
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "pizza-experience-play",
+    "head": "Papa ka *pizza oven*"
+   },
+   "min": 3.2,
+   "flash": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "simran",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "golu",
+     "at": "BL",
+     "mood": "love",
+     "act": "celebrate"
+    },
+    {
+     "who": "bobby",
+     "at": "BR",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "वाह! पिज़्ज़ा कहाँ है? जल्दी लाओ!",
+    "cap": "Waah! *PIZZA KAHAN HAI?*|Jaldi laao! 🤤",
+    "speed": 1.07
+   },
+   "music": "win"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "फ़ोन में! ये वेबसाइट टेम्पलेट है, निन्यानवे का!",
+    "cap": "*PHONE mein!* Ye website|template hai, *₹99* + GST! 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो ये जलने की बदबू कहाँ से आ रही है?!",
+    "cap": "To ye *JALNE ki badboo*|kahan se aa rahi hai?! 🔥",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वो... मैंने पानी उबाला था!",
+    "cap": "Wo... maine *PAANI*|ubaala tha! 😭",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "cry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पानी भी जला दिया?! सब भागो!",
+    "cap": "*PAANI bhi jala diya?!*|SAB BHAAGO! 🏃",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom",
+    [
+     "laugh",
+     1.4
+    ]
+   ],
+   "shake": 0.1,
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

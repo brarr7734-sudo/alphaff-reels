@@ -1,0 +1,323 @@
+{
+ "title": "Do minute naukar ban jao",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "दो मिनट मेरे नौकर बन जाओ! सास आ रही है!",
+    "cap": "2 minute *MERE NAUKAR*|ban jao! Saas aa rahi hai! 😰",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   },
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "नौकर? मैं तो यहाँ का मालिक हूँ!",
+    "cap": "*NAUKAR?!* Main to|yahan ka *MAALIK* hoon! 😡",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "happy",
+     "act": "point",
+     "dir": 1,
+     "enter": "left"
+    },
+    {
+     "who": "harjeet",
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "proud",
+     "act": "hips"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "वाह दामाद जी! इतनी बड़ी दुकान! ए, चाय ला!",
+    "cap": "Waah damaad ji! Itni badi|dukaan! *AE, CHAI LA!* ☕",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पर बोर्ड पर शर्मा क्यों लिखा है?",
+    "cap": "Par board par *SHARMA*|kyun likha hai? 🤨",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "पुराना बोर्ड है! मेरी वेबसाइट देखो!",
+    "cap": "Purana board hai!|*Meri website* dekho! 😅",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-boutique-type"
+   },
+   "min": 2.5
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर नाम लिखो, वेबसाइट फ्री में देखो!",
+    "cap": "*alphaff.in* par naam likho,|website *FREE mein dekho!*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-boutique-site"
+   },
+   "min": 3.6
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "वाह! पर ये नौकर बहुत घूरता है, निकालो इसे!",
+    "cap": "Waah! Par ye *naukar*|bahut ghoorta hai, nikaalo! 😒",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बस! ये दुकान मेरी है! नौकर ये है!",
+    "cap": "BAS! Ye dukaan *MERI hai!*|Naukar YE hai! 🤬",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   },
+   "shake": 0.1
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चुप! दो मिनट और! मेरी बहन आ रही है!",
+    "cap": "Shhh! *2 MINUTE AUR!*|Meri behen aa rahi hai! 🤫",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.9
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA BOUTIQUE"
+   },
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

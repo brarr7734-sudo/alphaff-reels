@@ -1,0 +1,307 @@
+{
+ "title": "Doctor sahab, meri bhains",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "डॉक्टर साहब! मेरी भैंस को बुखार है!",
+    "cap": "DOCTOR SAHAB! Meri|*BHAINS ko bukhaar* hai! 😭",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "setOpts": {
+    "sign": "DR. CHAMAN LAL"
+   },
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "भैंस? भाई, मैं तो दर्ज़ी हूँ!",
+    "cap": "*BHAINS?!* Bhai,|main to *DARZI* hoon! 😳",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "DR. CHAMAN LAL"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "angry",
+     "act": "pointup"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "झूठ! बोर्ड पर लिखा है, डॉक्टर चमन लाल!",
+    "cap": "Jhooth! Board par likha hai|*DR. Chaman Lal!* 😤",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "DR. CHAMAN LAL"
+   },
+   "label": "🪧 DR. CHAMAN LAL"
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "डी आर मतलब, देवी राम! मेरा नाम है!",
+    "cap": "D.R. matlab *DEVI RAM!*|Mera naam hai! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ],
+   "setOpts": {
+    "sign": "DR. CHAMAN LAL"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "नाम, गाँव और काम लिखो! अपना पेज, नौ सौ निन्यानवे में!",
+    "cap": "Naam, gaon aur *kaam* likho!|Apna page *₹999* mein!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "setOpts": {
+    "sign": "DR. CHAMAN LAL"
+   },
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अब सबको पता है, मैं दर्ज़ी हूँ!",
+    "cap": "Ab sabko pata hai,|*main DARZI hoon!* 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "DR. CHAMAN LAL"
+   },
+   "label": "Kuch hafte baad",
+   "overlay": {
+    "type": "result",
+    "query": "dr chaman lal rampura",
+    "title": "D.R. Chaman Lal, Rampura",
+    "desc": "Darzi. Bhains ka ilaaj nahi karte.",
+    "at": 0.2
+   }
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "belly"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "आह! मुझे बुखार है! डॉक्टर को फ़ोन करो!",
+    "cap": "Aah! *Mujhe* bukhaar hai!|*DOCTOR ko phone karo!* 🤒",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0
+    ]
+   ],
+   "label": "Ek raat"
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "scared",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पूरे गाँव के पास एक ही नंबर है...",
+    "cap": "Poore gaon ke paas|*EK HI number* hai... 📞",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "buzz",
+     1.3
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये तो मेरा ही फ़ोन बज रहा है!",
+    "cap": "Ye to *MERA HI phone*|baj raha hai! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "buzz",
+     0
+    ],
+    [
+     "laugh",
+     1.8
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम और काम, दोनों बताओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

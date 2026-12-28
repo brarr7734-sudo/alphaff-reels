@@ -1,0 +1,262 @@
+{
+ "title": "Dada ji ne ghar chheen liya",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! दादाजी ने मेरा घर छीन लिया!",
+    "cap": "MUMMY! Dada ji ne|*mera GHAR chheen liya!* 😭",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "smug",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "क्या?! पापा जी, बच्चे का घर?!",
+    "cap": "KYA?! Papa ji,|*BACHCHE ka ghar?!* 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "smug",
+     "act": "hips",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "घर ही नहीं! दुकान भी मेरी, खेत भी मेरा!",
+    "cap": "Ghar hi nahi! *DUKAAN bhi*|*meri*, khet bhi mera! 😎",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "ये हमारा अपना गेम है! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "1. *Idea* bhejo",
+    "emoji": "🎲",
+    "title": "Family ka|apna *game*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर आपके गेम पर काम शुरू!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Kaam *shuru!*",
+    "emoji": "🎮",
+    "title": "Aapka game,|aapke rules",
+    "sub": "Dada ji bhi khelenge",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पापा जी, रसोई मेरी है! पहले किराया दो!",
+    "cap": "Papa ji, *RASOI meri* hai!|Pehle KIRAYA do! 😏",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.2
+    ]
+   ],
+   "label": "Khaane ke time"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "cry",
+     "act": "belly"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "laugh"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बॉबी! बहू ने मेरा खाना छीन लिया!",
+    "cap": "Bobby! Bahu ne mera|*KHAANA chheen liya!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.7
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना गेम बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna *game*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
