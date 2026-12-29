@@ -12,3 +12,4 @@ The free page clips (`free-...`) are not templates and do not count, but change 
 - 2026-12-28: makeup-studio (a031); smartphone-store (a032); luxury-watch-showroom (b018); fitness-brand (b019)
 - 2026-12-29: sunglasses-studio (y007, YouTube)
 - 2026-12-29: chocolate-boutique (a038); pizza-experience (a039); motorcycle-showroom (b020); space-explorer (b021); womens-fashion-boutique (a037, as the free page)
+- 2026-12-30: electric-car-experience (y009, YouTube)

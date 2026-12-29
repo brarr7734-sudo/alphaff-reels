@@ -30,7 +30,7 @@ T={
 'perfume-boutique':(3.2,[(.5,'tap','.go',0),(1.7,'tap','.go',0)]),
 'chocolate-boutique':(3.0,[(.6,'tap','.go',0)]),
 'pizza-experience':(3.2,[(.5,'tap','.go',0)]),
-'electric-car-experience':(3.6,[(.4,'hold','.start',0,2.4)]),
+'electric-car-experience':(3.6,[(.2,'tap','.start',0),(1.1,'hold','.start',0,2.3)],740),
 'music-studio':(3.4,[(.5,'tap','.go',0)]),
 'womens-fashion-boutique':(3.0,[(.8,'tap','.switch',0)]),
 'gaming-universe':(3.4,[(.5,'tap','.mode',1),(1.6,'tap','.mode',0)]),

@@ -1,0 +1,376 @@
+{
+ "title": "Mera charger kisne nikala",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "crowd",
+   "lift": 0.3,
+   "music": "tense",
+   "pre": 0.05,
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "golu",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरा चार्जर किसने निकाला?!",
+    "cap": "Mera *CHARGER*|kisne *NIKALA?!* 😡"
+   },
+   "fx": [
+    [
+     "boom",
+     0.4
+    ]
+   ],
+   "shake": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मैंने नहीं! मेरा भी गायब है!",
+    "cap": "Maine nahi!|*Mera bhi* gayab hai!"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "simran",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "scared",
+     "act": "handshead",
+     "enter": "left"
+    },
+    {
+     "who": "bobby",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "cry"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "मेरा भी! घर में चोर है!",
+    "cap": "*Mera bhi!*|Ghar mein *CHOR* hai!"
+   },
+   "fx": [
+    "whoosh",
+    [
+     "boom",
+     1.0
+    ]
+   ],
+   "shake": 1.0
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "none",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैंने लिए! गाड़ी चार्ज करनी है!",
+    "cap": "*Maine* liye! *GAADI*|charge karni hai! 😎"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "celebrate"
+    },
+    {
+     "who": "golu",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "गाड़ी?! कौन सी गाड़ी?!",
+    "cap": "*GAADI?!*|Kaun si gaadi?! 🤩"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "electric-car-experience-play"
+   },
+   "min": 3.5,
+   "line": {
+    "who": "papa",
+    "text": "इलेक्ट्रिक! बटन दबाओ, गाड़ी चालू!",
+    "cap": "*Electric!* ⚡ Button|dabao, gaadi *CHALU!*"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "वेबसाइट टेम्पलेट! सिर्फ़ निन्यानवे, प्लस जीएसटी!",
+     "cap": "Website *template!*|Sirf *₹99 + GST!*",
+     "speed": 1.05
+    },
+    {
+     "who": "papa",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन से!",
+     "cap": "*alphaff.in* se! 😎"
+    }
+   ],
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "music": "none",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "overlay": {
+    "type": "text",
+    "emoji": "🪫",
+    "title": "Battery|*0%*",
+    "sub": "Charger lagao",
+    "bg": "linear-gradient(160deg,#b3123f,#0a1033 70%)"
+   },
+   "line": {
+    "who": "papa",
+    "text": "अरे! गाड़ी बंद हो गई!",
+    "cap": "Arre! Gaadi|*BAND* ho gayi! 😱"
+   },
+   "fx": [
+    [
+     "scratch",
+     0.05
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "cry"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "चार्जर मेरे पास है! अब धक्का मारो!",
+    "cap": "*Charger* mere paas hai!|Ab *DHAKKA* maaro!"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "laugh",
+     1.8
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "tense",
+   "label": "Agle din",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मेरा चार्जर किसने निकाला?!",
+    "cap": "Mera *CHARGER*|kisne *NIKALA?!* 😡"
+   },
+   "fx": [
+    [
+     "boom",
+     0.4
+    ]
+   ],
+   "shake": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "showphone",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मैंने! अब मेरी गाड़ी चार्ज हो रही है!",
+    "cap": "*Maine!* Ab *MERI* gaadi|charge ho rahi hai! 😎"
+   },
+   "fx": [
+    [
+     "ding",
+     0.45
+    ],
+    [
+     "laugh",
+     1.9
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Gaadi website|*template*",
+    "pill": "alphaff.in",
+    "price": "₹99 + GST"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अपनी वेबसाइट चुनो! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
