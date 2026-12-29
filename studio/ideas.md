@@ -73,3 +73,4 @@
 - C c014 "Dada ji ne mera ghar chheen liya!" it is the family's own game, bahu wants rent for the rasoi
 - B b020 "Mummy! Maine papa ki bike chala di!" but the key is in papa's pocket (motorcycle template), then mummy really rides away to eat golgappe
 - B b021 "Mere pati chaand par ja rahe hain!" uncle wants his ₹200 back first, it is a website (space template), but the bazaar is too far for him
+- Y y008 "Aap to mar chuke ho!" The bank computer says papa is dead, mummy is angry that he did not tell her, his Google page says "zinda hain", then he must pay 5 years of kisht: "Main to mar chuka hoon!", mummy wants the bima money

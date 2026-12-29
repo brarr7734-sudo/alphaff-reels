@@ -1,0 +1,423 @@
+{
+ "title": "Aap to mar chuke ho",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "crowd",
+   "lift": 0.3,
+   "music": "tense",
+   "label": "Papa gaye bank",
+   "pre": 0.05,
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy",
+     "then": {
+      "at": 0.45,
+      "mood": "shock"
+     }
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "आप तो मर चुके हो!",
+    "cap": "Aap to *MAR*|*CHUKE* ho! 😱",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "boom",
+     0.65
+    ]
+   ],
+   "shake": 0.65
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मर चुका हूँ?! मैं तो केवाईसी कराने आया हूँ!",
+    "cap": "*MAR* chuka hoon?!|Main to *KYC*|karane aaya hoon!"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "low",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "कंप्यूटर में लिखा है! आप गुज़र गए!",
+    "cap": "*Computer* mein likha hai!|Aap *guzar gaye!* 💻",
+    "speed": 1.04
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "crowd",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "hips",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "आप मर गए? और मुझे बताया भी नहीं?!",
+    "cap": "Aap *mar gaye?*|Aur *BATAYA* bhi nahi?!"
+   },
+   "fx": [
+    "whoosh",
+    [
+     "boom",
+     1.0
+    ]
+   ],
+   "shake": 1.0
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "low",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैं ज़िंदा हूँ! गूगल पर देखो!",
+    "cap": "Main *ZINDA* hoon!|*Google par* dekho! 😤"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "mid",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "shock",
+     "act": "phone"
+    }
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "chaman lal rampura",
+    "title": "Chaman Lal, Rampura",
+    "desc": "Zinda hain. Roz 3 baar chai peete hain.",
+    "at": 0.05
+   },
+   "line": {
+    "who": "boss",
+    "text": "गूगल पर तो आप, ज़िंदा हो!",
+    "cap": "*Google par* to|aap ZINDA ho! 😳"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "lines": [
+    {
+     "who": "promo",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपना पेज!",
+     "cap": "*alphaff.in* par|apna page!"
+    },
+    {
+     "who": "promo",
+     "text": "सिर्फ़ नौ सौ निन्यानवे रुपये में!",
+     "cap": "Sirf *₹999* mein! 🔍"
+    }
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "tease",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "proud",
+     "then": {
+      "at": 0.6,
+      "mood": "shock"
+     }
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "बधाई हो! अब पाँच साल की किश्त भरो!",
+    "cap": "*Badhai ho!* Ab 5 saal|ki *KISHT* bharo! 😏"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ],
+    [
+     "wrong",
+     1.7
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "close",
+   "music": "none",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कौन, मैं?",
+    "cap": "Kaun, *main?* 😰"
+   },
+   "fx": [
+    [
+     "scratch",
+     0.1
+    ]
+   ],
+   "min": 1.0
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "close",
+   "music": "sad",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "sleepy",
+     "pose": {
+      "open": 0.03,
+      "head": [
+       0.12,
+       0,
+       0.3
+      ],
+      "rz": 0.07,
+      "x": 0.42,
+      "sm": -0.7
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैं तो मर चुका हूँ!",
+    "cap": "Main to *MAR*|*CHUKA* hoon! 💀"
+   },
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "setOpts": {
+    "sign": "BANK · COUNTER 3"
+   },
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "boss",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो बीमे के पैसे दो!",
+    "cap": "To *BIME* ke|paise do! 😏"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "laugh",
+     1.1
+    ]
+   ],
+   "post": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "overlay": {
+    "type": "cta",
+    "title": "Zinda ho?|*Google ko batao!*",
+    "pill": "alphaff.in",
+    "price": "Apna page · ₹999"
+   },
+   "line": {
+    "who": "promo",
+    "text": "अपने नाम का पेज बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
