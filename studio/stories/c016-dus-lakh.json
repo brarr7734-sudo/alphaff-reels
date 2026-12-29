@@ -1,0 +1,267 @@
+{
+ "title": "Papa maine dus lakh uda diye",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "पापा! मैंने दस लाख उड़ा दिए!",
+    "cap": "PAPA! Maine *10 LAKH*|*UDA DIYE!* 😭",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "दस लाख?! इतने तो मेरे पास हैं ही नहीं!",
+    "cap": "10 LAKH?! Itne to|*mere paas HAIN HI NAHI!* 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "cry",
+     "act": "shrug"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "angry"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "समोसा पकड़ रहा था, सब गिर गए!",
+    "cap": "*SAMOSA* pakad raha tha,|sab gir gaye! 🥟",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "ये हमारा अपना गेम है! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. *Idea* bhejo",
+    "emoji": "🥟",
+    "title": "10 lakh...|*game ke sikke!*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर आपके गेम पर काम शुरू!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Kaam *shuru!*",
+    "emoji": "🎮",
+    "title": "Aapka game,|aapke rules",
+    "sub": "Samose bhi chalenge",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बस एक समोसा और! फिर सो जाऊँगा!",
+    "cap": "Bas *EK SAMOSA* aur!|Phir so jaunga! 🤩",
+    "speed": 1.07
+   },
+   "label": "Raat ke 2 baje",
+   "music": "lullaby",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ],
+    [
+     "ding",
+     0.9
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.5
+     ],
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "scared",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "scared",
+     "act": "point",
+     "dir": -1
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरे पचास लाख किसने उड़ाए?!",
+    "cap": "Mere *50 LAKH*|KISNE UDAYE?! 😡",
+    "speed": 1.07
+   },
+   "label": "Subah",
+   "music": "comic",
+   "fx": [
+    "boom",
+    [
+     "laugh",
+     1.7
+    ]
+   ],
+   "shake": 0.1,
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना गेम बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna *game*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "title": "Papa bikau hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! बाहर लिखा है, पापा बिकाऊ हैं!",
+    "cap": "MUMMY! Baahar likha hai,|*PAPA BIKAU hain!* 😱",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense",
+   "setOpts": {
+    "sign": "PAPA BIKAU HAI"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बहन जी, ये वाला कितने का है?",
+    "cap": "Behen ji, *YE WALA*|kitne ka hai? 🤔",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "text",
+    "emoji": "🪧",
+    "title": "PAPA|*BIKAU HAI*",
+    "sub": "Mummy se baat karein",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   },
+   "setOpts": {
+    "sign": "PAPA BIKAU HAI"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पापा का प्लॉट लिखा था! बारिश में प्लॉट धुल गया!",
+    "cap": "\"Papa ka PLOT\" likha tha!|Baarish mein *PLOT dhul gaya!* 😭",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "PAPA BIKAU HAI"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "वेबसाइट बनवाओ, जो धुलती नहीं! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. Apna *kaam* batao",
+    "emoji": "🌧️",
+    "title": "Website kabhi|*dhulti nahi*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "सात दिन में वेबसाइट तैयार!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. *7 din* mein ready",
+    "emoji": "🚀",
+    "title": "Sirf *plot*|bikega",
+    "sub": "Papa ghar par rahenge",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "smug",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "प्लॉट छोड़ो! पापा का क्या लोगे?",
+    "cap": "Plot chhodo!|*PAPA ka kya loge?* 😏",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "label": "7 din baad",
+   "setOpts": {
+    "sign": "PLOT BIKAU HAI"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "दो सौ रुपये! वापस नहीं लूँगी!",
+    "cap": "*₹200!* Waapas|NAHI lungi! 💅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "ding",
+     0.3
+    ],
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "PLOT BIKAU HAI"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "title": "Ye mera beta nahi hai",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "golu",
+     "at": [
+      0.1,
+      0.5
+     ],
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "भैया! ये मेरा बेटा नहीं है!",
+    "cap": "Bhaiya! Ye *MERA BETA*|*nahi hai!!* 😱",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense",
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "जी, वैन में यही बचा था!",
+    "cap": "Ji, van mein *YAHI*|*bacha tha!* 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "love",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "नमस्ते मम्मी! आज पनीर बना है ना?",
+    "cap": "Namaste *MUMMY!* Aaj|PANEER bana hai na? 🤤",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो मेरा बॉबी कहाँ है?!",
+    "cap": "To *MERA BOBBY*|kahan hai?! 😰",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "Apni *APP* banwao!|*alphaff.in* par idea bhejo",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "flash": 0.5,
+   "overlay": {
+    "type": "text",
+    "emoji": "🚐",
+    "title": "School van ki|apni *app*",
+    "sub": "Kaunsa bachcha, kaunsa ghar",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   },
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "गोलू के घर? चार परांठे?!",
+    "cap": "Golu ke ghar?|*CHAAR paranthe?!* 😳",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "min": 2.6,
+   "fx": [
+    [
+     "buzz",
+     0.35
+    ]
+   ],
+   "overlay": {
+    "type": "msg",
+    "time": "2:15",
+    "msgs": [
+     [
+      "Golu ki mummy",
+      "Bobby yahan hai. 4 paranthe kha chuka hai 😂"
+     ]
+    ]
+   },
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अब ऐप है जी! सही बच्चा, सही घर!",
+    "cap": "Ab *APP* hai ji!|Sahi bachcha, sahi ghar! 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "App ke baad",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "golu",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "belly"
+    },
+    {
+     "who": "rahul",
+     "at": "L",
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "simran",
+     "at": "R",
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "bobby",
+     "at": "BL",
+     "mood": "happy"
+    },
+    {
+     "who": "vicky",
+     "at": "BR",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "आंटी! पनीर की खुशबू आई, पूरी वैन उतर गई!",
+    "cap": "Aunty! Paneer ki khushboo aayi,|*POORI VAN utar gayi!* 😋",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "pop"
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "happy",
+     "act": "namaste",
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "पनीर तो चार लोगों का है!",
+     "cap": "Paneer to *4 logon ka* hai! 😭",
+     "speed": 1.07
+    },
+    {
+     "who": "harjeet",
+     "text": "पाँच जी! मैं भी आ गया!",
+     "cap": "*PAANCH ji!* Main bhi! 🙏",
+     "speed": 1.07,
+     "gap": 0.02
+    }
+   ],
+   "music": "none",
+   "fx": [
+    [
+     "scratch",
+     0
+    ],
+    [
+     "laugh",
+     3.0
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

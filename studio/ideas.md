@@ -75,3 +75,13 @@
 - B b021 "Mere pati chaand par ja rahe hain!" uncle wants his ₹200 back first, it is a website (space template), but the bazaar is too far for him
 - Y y008 "Aap to mar chuke ho!" The bank computer says papa is dead, mummy is angry that he did not tell her, his Google page says "zinda hain", then he must pay 5 years of kisht: "Main to mar chuka hoon!", mummy wants the bima money
 - Y y009 "Mera charger kisne nikala?!" All chargers in the house are gone, papa took them to charge his gaadi, it is an electric car website (electric car template), mummy pulls the charger out: battery 0%, "ab dhakka maaro", next day she has taken his: "ab MERI gaadi charge ho rahi hai"
+- A a041 Rahul part 9: papa's signature reads "Rahul ke Papa", his Google page says he does all work himself, papa comes and really signs like that, sir signs as "SIR"
+- A a042 "Badhai ho Suresh ji, aapke beta hua hai!" The hospital finds the wrong Suresh because the other one has no page, the baby is named Suresh too, "diaper badalna hai", "kaunsa Suresh?"
+- A a043 "Papa 10 din se nahaye nahi hain!" He sprays perfume from the phone (perfume template), but the real smell is mummy's empty shaadi perfume, then the bathroom is dry
+- A a044 "Sir, aapki biwi ko sab bata dun?!" Boss secretly eats ice cream in the office, only on a website (ice cream template), his wife comes with chocolate on her own mouth
+- A a045 "Ye log mere ghar mein kya kar rahe hain?!" Mummy has opened Mummy ki Rasoi (free page), papa must queue, pay and is taken for the waiter
+- A a046 "Ye mera beta nahi hai!" The van driver brings Golu, "van mein yahi bacha tha", Bobby eats at Golu's, app, then the whole van gets out because of the paneer
+- C c015 Board says "PAPA BIKAU HAI", the rain washed the word plot away, website, the neighbour still wants papa, ₹200 and no return
+- C c016 "Papa, maine 10 lakh uda diye!" coins of the samosa game, papa plays till 2 AM, mummy has lost 50 lakh, game
+- B b022 "Mujhse shaadi karogi?" Papa talks to a ring website at night (ring template), then gives mummy an onion ring
+- B b023 "Papa ne mummy ko MUTE kar diya!" headphone website (headphone template), he said haan three times, her mother comes for 6 months

@@ -1,0 +1,347 @@
+{
+ "title": "Suresh ji, beta hua hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "papa",
+     "at": [
+      0,
+      0.3
+     ],
+     "mood": "shock"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "बधाई हो सुरेश जी! आपके बेटा हुआ है!",
+    "cap": "Badhai ho Suresh ji!|*Aapke BETA hua hai!* 🎉",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "win",
+   "label": "Hospital se khabar",
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "बेटा?! किसका बेटा?!",
+    "cap": "BETA?! *KISKA beta?!* 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैं तो सुबह से दाल तौल रहा हूँ!",
+    "cap": "Main to subah se|*DAAL taul* raha hoon! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "think",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "गूगल पर ढूँढा जी! दूसरे सुरेश का पेज ही नहीं!",
+    "cap": "Google par dhoondha ji!|Doosre Suresh ka *page hi nahi!*",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "suresh rampura",
+    "title": "Kaunsa Suresh?",
+    "desc": "Doosre Suresh ka koi page nahi.",
+    "at": 0.05
+   },
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page sirf *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5,
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "मैं हूँ असली सुरेश! मेरा बेटा कहाँ है?!",
+    "cap": "Main hoon *ASLI Suresh!*|Mera beta kahan hai?! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "whoosh",
+     0
+    ]
+   ],
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "अब मेरा भी पेज है! कोई गड़बड़ नहीं!",
+    "cap": "Ab mera bhi *page* hai!|Koi gadbad nahi! 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "Kuch hafte baad",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "suresh halwai rampura",
+    "title": "Suresh Halwai, Rampura",
+    "desc": "Naye papa. Raat bhar jaage hue.",
+    "at": 0.25
+   },
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "love"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "और बेटे का नाम रखा है... सुरेश!",
+    "cap": "Aur bete ka naam|rakha hai... *SURESH!* 🥹",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "wave",
+     "enter": "pop"
+    },
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "lines": [
+    {
+     "who": "harjeet",
+     "text": "सुरेश जी! डायपर बदलना है!",
+     "cap": "Suresh ji!|*DIAPER badalna hai!* 👶",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "कौन सा सुरेश?!",
+     "cap": "*KAUNSA Suresh?!* 😭",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.2
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "SURESH KIRANA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आपके नाम के कितने लोग हैं? अपना पेज बनवाओ। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "title": "Papa dus din se nahaye nahi",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! पापा दस दिन से नहाए नहीं हैं!",
+    "cap": "MUMMY! Papa *10 din se*|*NAHAYE nahi hain!* 🤢",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense"
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "झूठ! मुझसे तो खुशबू आ रही है!",
+    "cap": "Jhooth! Mujhse to|*KHUSHBOO* aa rahi hai! 😌",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "think",
+     "act": "chin",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "खुशबू तो है... पर किसकी?!",
+    "cap": "Khushboo to hai...|par *KISKI?!* 🤨",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "boom",
+     1.0
+    ]
+   ],
+   "shake": 1.0
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये देखो! मैंने फ़ोन से परफ़्यूम लगाया!",
+    "cap": "Ye dekho! Maine *PHONE se*|perfume lagaya! 📱",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "min": 3.1,
+   "fx": [
+    [
+     "whoosh",
+     0.5
+    ],
+    [
+     "whoosh",
+     1.7
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "perfume-boutique-play",
+    "head": "Perfume... *phone se* 😂"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये वेबसाइट है! इससे खुशबू नहीं आती!",
+    "cap": "Ye *WEBSITE* hai! Isse|khushboo nahi aati! 😤",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "परफ़्यूम की दुकान खोलूँगा! टेम्पलेट निन्यानवे का!",
+    "cap": "Perfume ki dukaan kholunga!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "तो असली खुशबू कहाँ से आ रही है?",
+    "cap": "To *ASLI khushboo*|kahan se aa rahi hai? 🧐",
+    "speed": 1.07
+   },
+   "music": "tense"
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी शादी वाली परफ़्यूम! पूरी खाली!",
+    "cap": "Meri *SHAADI wali perfume!*|Poori KHAALI! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "पानी बहुत ठंडा था!",
+     "cap": "Paani bahut *THANDA* tha! 🥶",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "अभी नहाओ!",
+     "cap": "*ABHI NAHAO!!* 😡",
+     "speed": 1.07,
+     "gap": 0.02
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "thud",
+     1.5
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "laugh",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! बाथरूम तो सूखा है!",
+    "cap": "MUMMY! Bathroom to|*SOOKHA hai!* 😂",
+    "speed": 1.07
+   },
+   "label": "5 minute baad",
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

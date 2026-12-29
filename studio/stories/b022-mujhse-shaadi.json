@@ -1,0 +1,299 @@
+{
+ "title": "Mujhse shaadi karogi",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "किसको बोल रहे हो, मुझसे शादी करोगी?!",
+    "cap": "Kisko bol rahe ho,|*\"MUJHSE SHAADI karogi\"?!* 😡",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense"
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अरे! तुम... जाग रही हो?",
+    "cap": "Arre! Tum...|*JAAG rahi ho?* 😰",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "कौन है वो? फ़ोन दिखाओ!",
+    "cap": "*KAUN hai wo?!*|Phone dikhao! 😤",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये लो! दबा कर रखो, डिब्बा खुलेगा!",
+    "cap": "Ye lo! Daba kar rakho,|*DIBBA khulega!* 💍",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "min": 3.4,
+   "fx": [
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     0.9
+    ],
+    [
+     "sparkle",
+     1.3
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "luxury-ring-collection-play",
+    "head": "Kiske liye *ANGUTHI?!* 💍"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "love"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "इतनी बड़ी अंगूठी! मेरे लिए?!",
+    "cap": "Itni badi *anguthi!*|MERE LIYE?! 🥹",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये वेबसाइट है! टेम्पलेट, निन्यानवे का!",
+    "cap": "Ye *WEBSITE* hai!|Template *₹99* + GST! 😅",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "smug"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "और असली वाली?!",
+     "cap": "Aur *ASLI wali?!* 😡",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "लाया हूँ! आँखें बंद करो!",
+     "cap": "Laaya hoon!|*Aankhein band karo!* 😏",
+     "speed": 1.07,
+     "gap": 0.02
+    }
+   ],
+   "music": "tense"
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "प्याज़ की अंगूठी! आजकल यही महंगी है!",
+    "cap": "*PYAAZ ki anguthi!*|Aajkal yahi mehngi hai! 🧅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "text",
+    "emoji": "🧅",
+    "title": "Pyaaz ki|*anguthi*",
+    "sub": "Asli. Ekdam taaza.",
+    "bg": "linear-gradient(160deg,#8b1e5b,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अब रोना भी इसी से आएगा!",
+    "cap": "Ab *RONA bhi*|isi se aayega! 😤",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

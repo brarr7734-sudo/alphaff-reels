@@ -1,0 +1,337 @@
+{
+ "title": "Mere ghar mein ye kaun hain",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "uncle",
+     "at": [
+      0.25,
+      0.2
+     ],
+     "mood": "happy",
+     "act": "belly"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये लोग मेरे घर में क्या कर रहे हैं?!",
+    "cap": "Ye log *MERE GHAR mein*|kya kar rahe hain?! 😡",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "angry",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "ओ भाई साहब! लाइन में लगो!",
+    "cap": "O bhai sahab!|*LINE MEIN lago!* ✋",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "crossed",
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "लाइन?! ये मेरा घर है!",
+     "cap": "LINE?! Ye *mera ghar* hai!",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "था! अब मम्मी की रसोई है!",
+     "cap": "*THA!* Ab MUMMY KI|*RASOI* hai! 💅",
+     "speed": 1.07,
+     "gap": 0.02
+    }
+   ],
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.7
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "फ़ोन पर बस नाम लिखा!",
+    "cap": "Phone par bas|*naam likha!* ✍️",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "min": 2.5,
+   "flash": 0.4,
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     0.7
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.3
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "free-rasoi-type",
+    "head": "alphaff.in*/free*"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "और वेबसाइट सामने! आप भी फ्री में देखो!",
+    "cap": "Aur *website* saamne!|Aap bhi *free mein dekho!*",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "min": 3.2,
+   "overlay": {
+    "type": "clip",
+    "clip": "free-rasoi-site",
+    "head": "Uske *naam* ke saath! 🤯"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "happy",
+     "act": "belly"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "वाह! मेरी थाली भी लगाओ!",
+     "cap": "Waah! *MERI THAALI* bhi lagao!",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "एक सौ बीस रुपये!",
+     "cap": "*₹120!* 😏",
+     "speed": 1.07,
+     "gap": 0.02
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अपने ही घर में पैसे दूँ?!",
+    "cap": "Apne hi ghar mein|*PAISE dun?!* 😭",
+    "speed": 1.07
+   },
+   "music": "sad"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "ओ वेटर! दो रोटी और!",
+    "cap": "O *WAITER!*|Do roti aur! 🫓",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "scratch",
+     0
+    ],
+    [
+     "boom",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "smug",
+     "act": "pointcam",
+     "shades": true
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "लाइन में लगो! ये मेरा ही घर है!",
+    "cap": "*LINE MEIN LAGO!*|Ye mera hi ghar hai! 😎",
+    "speed": 1.07
+   },
+   "label": "Agle din",
+   "music": "win",
+   "fx": [
+    [
+     "laugh",
+     1.9
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

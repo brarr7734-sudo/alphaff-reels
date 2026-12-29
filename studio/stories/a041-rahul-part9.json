@@ -1,0 +1,311 @@
+{
+ "title": "Rahul part 9: papa ke sign",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "राहुल! पापा के साइन किसने किए?!",
+    "cap": "RAHUL! Papa ke sign|*KISNE KIYE?!* 😡",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense",
+   "label": "PART 9"
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "पापा ने, सर! कसम से!",
+    "cap": "*Papa ne,* sir!|Kasam se! 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "angry",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "साइन में लिखा है, राहुल के पापा!",
+    "cap": "Sign mein likha hai,|*\"RAHUL KE PAPA\"!* 🤨",
+    "speed": 1.07
+   },
+   "fx": [
+    "thud",
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "music": "none"
+  },
+  {
+   "set": "school",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "tease",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "सर! गूगल पर देखो, सारे काम खुद करता है!",
+    "cap": "Sir! Google par dekho,|*saare kaam KHUD* karta hai! 😏",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "rahul rampura",
+    "title": "Rahul, Rampura",
+    "desc": "Class 8. Saare kaam khud karta hai.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page sirf *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "left"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "रुको सर! ये साइन मैंने ही किए हैं!",
+    "cap": "Ruko sir! Ye sign|*MAINE HI kiye hain!* ✋",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "smug",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "अच्छा? तो करके दिखाओ!",
+    "cap": "Achha? To *karke dikhao!* 😏",
+    "speed": 1.07
+   },
+   "music": "tense"
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये लो! राहुल... के... पापा!",
+    "cap": "Ye lo! *RAHUL... KE...*|*PAPA!* ✍️😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "L",
+     "mood": "laugh",
+     "act": "showphone"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "सर! रजिस्टर में आपका साइन है, सर!",
+    "cap": "Sir! Register mein aapka|sign hai: *\"SIR\"!* 😂",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "scratch",
+     0
+    ],
+    [
+     "boom",
+     0.4
+    ]
+   ],
+   "label": "Aur phir..."
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "ऐसे साइन मुझे भी सिखा दो!",
+    "cap": "Aise sign... *mujhe bhi*|sikha do! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है। पार्ट दस चाहिए?",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

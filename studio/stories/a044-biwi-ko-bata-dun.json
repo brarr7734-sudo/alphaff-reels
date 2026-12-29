@@ -1,0 +1,315 @@
+{
+ "title": "Sir, biwi ko bata dun?",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "angry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सर! आपकी बीवी को सब बता दूँ?!",
+    "cap": "Sir! Aapki *BIWI ko*|*sab bata dun?!* 😡",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense"
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "नहीं! वो मुझे घर से निकाल देगी!",
+    "cap": "NAHI! Wo mujhe *ghar se*|*nikaal degi!* 😰",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed",
+     "enter": "pop"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "डॉक्टर ने भी मना किया था, सर!",
+    "cap": "*DOCTOR ne bhi*|mana kiya tha, sir! 😤",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "बस एक बार और! थोड़े रंगीन दाने डाल लूँ!",
+    "cap": "Bas ek baar aur!|Thode *rangeen daane!* 🤤",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "min": 3.4,
+   "fx": [
+    [
+     "pop",
+     0.4
+    ],
+    [
+     "pop",
+     1.1
+    ],
+    [
+     "pop",
+     1.8
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "ice-cream-world-play",
+    "head": "Office mein *ICE CREAM!*"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "shock",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "सर... ये तो वेबसाइट है!",
+    "cap": "Sir... ye to|*WEBSITE hai!* 🤦‍♀️",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "खा नहीं सकता, देख तो सकता हूँ! टेम्पलेट निन्यानवे का!",
+    "cap": "*Dekh* to sakta hoon!|Template *₹99* + GST! 😌",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "left"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा! तो यहाँ छुप कर खाते हो?!",
+    "cap": "Achha! To yahan|*CHHUP KAR* khaate ho?! 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "cry",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "कसम से! एक चम्मच भी नहीं खाई!",
+    "cap": "Kasam se! *Ek chammach*|bhi nahi khaayi! 😭",
+    "speed": 1.07
+   },
+   "music": "sad"
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "think",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "मैडम, आपके मुँह पर क्या लगा है?",
+    "cap": "Madam, *AAPKE MUNH par*|kya laga hai? 🍫",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.5
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "वो... घर पर मत बताना!",
+    "cap": "Wo... *ghar par*|*MAT BATANA!* 🤫",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

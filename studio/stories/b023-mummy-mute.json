@@ -1,0 +1,289 @@
+{
+ "title": "Papa ne mummy ko mute kar diya",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! पापा ने आपको म्यूट कर दिया!",
+    "cap": "MUMMY! Papa ne aapko|*MUTE kar diya!* 🔇",
+    "speed": 1.07
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "music": "tense"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "क्या?! मैं एक घंटे से बोल रही हूँ!",
+    "cap": "KYA?! Main *EK GHANTE se*|bol rahi hoon! 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "hips",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "हाँ जी! हाँ जी! बिल्कुल जी!",
+    "cap": "Haan ji! Haan ji!|*BILKUL ji!* 😌",
+    "speed": 1.07
+   },
+   "music": "lullaby",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "ये देखो! बटन दबाओ, शोर बंद!",
+    "cap": "Ye dekho! Button dabao,|*SHOR band!* 🎧",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "min": 3.6,
+   "fx": [
+    [
+     "ding",
+     0.4
+    ],
+    [
+     "pop",
+     1.9
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "headphone-showroom-play",
+    "head": "Papa ka *secret button* 🤫"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो मेरी आवाज़ शोर है?!",
+    "cap": "To *MERI AAWAAZ*|shor hai?! 😤",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "हेडफ़ोन की वेबसाइट है! टेम्पलेट निन्यानवे का!",
+    "cap": "Headphone ki *website* hai!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? तुमने अभी तीन बार हाँ बोला!",
+    "cap": "Achha? Tumne abhi *TEEN*|*BAAR haan* bola! 😏",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "हाँ? किस बात पर?!",
+     "cap": "Haan? *KIS BAAT par?!* 😳",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "मेरी माँ आ रही हैं! छह महीने!",
+     "cap": "*Meri MAA* aa rahi hain!|6 MAHINE! 💅",
+     "speed": 1.07,
+     "gap": 0.02
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     2.9
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "laugh"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बेटा! मुझे भी म्यूट कर दो!",
+    "cap": "Beta! *MUJHE BHI*|MUTE kar do! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
