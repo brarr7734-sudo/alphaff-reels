@@ -1,0 +1,293 @@
+{
+ "title": "Ye Rakesh kaun hai",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "showphone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये राकेश कौन है?! सच बताओ!",
+    "cap": "Ye *RAKESH KAUN HAI?!*|Sach batao! 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "राकेश? वो तो मैं हूँ!",
+    "cap": "Rakesh? *Wo to MAIN hoon!* 😳",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "झूठ! तुम तो टिंकू हो!",
+    "cap": "JHOOTH! Tum to|*TINKU ho!* 😤",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "टिंकू जी! राकेश का इनाम वापस भेज दिया!",
+    "cap": "Tinku ji! Rakesh ka *INAAM*|wapas bhej diya! 🎁",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "असली नाम का पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Asli naam ka page *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अरे! तुम तो सच में राकेश हो!",
+    "cap": "Are! Tum to|*SACH MEIN RAKESH ho!* 😲",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "Kuch hafte baad",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "rakesh rampura",
+    "title": "Rakesh, Rampura",
+    "desc": "Ghar ka naam Tinku. Asli naam Rakesh.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "room",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बीस साल बाद बीवी को मेरा नाम पता चला!",
+    "cap": "*20 SAAL baad* biwi ko|mera naam pata chala! 😎",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? तो मेरा असली नाम बताओ!",
+    "cap": "Achha? To *MERA ASLI NAAM*|batao! 😏",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     1.5
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वो... सुनती हो?",
+    "cap": "Wo... *\"SUNTI HO\"?* 😰",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "tick",
+     0
+    ],
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "laugh",
+     1.3
+    ]
+   ],
+   "post": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आपका असली नाम कौन जानता है? अपना पेज बनवाओ। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

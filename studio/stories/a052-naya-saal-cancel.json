@@ -1,0 +1,347 @@
+{
+ "title": "Papa ne naya saal cancel kar diya",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "cry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! पापा ने नया साल कैंसल कर दिया!",
+    "cap": "MUMMY! Papa ne *NAYA SAAL*|*CANCEL kar diya!* 😭",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "कैंसल?! केक तो आ चुका है!",
+    "cap": "CANCEL?! *CAKE to*|*aa chuka hai!* 🎂",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "sleepy",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बारह बजे तक कौन जागेगा? मुझे नींद आ रही है!",
+    "cap": "12 baje tak *kaun jaagega?*|Mujhe neend aa rahi hai! 🥱",
+    "speed": 1.07
+   },
+   "music": "lullaby",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पार्टी अभी कर लो! डीजे बजाओ!",
+    "cap": "Party *ABHI* kar lo!|*DJ BAJAO!* 🎶",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "pop",
+     0.6
+    ],
+    [
+     "sparkle",
+     1.0
+    ],
+    [
+     "thud",
+     1.5
+    ],
+    [
+     "thud",
+     2.0
+    ],
+    [
+     "thud",
+     2.5
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "music-studio-play",
+    "head": "Papa ki *party* 😂"
+   },
+   "min": 3.4,
+   "flash": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "smug",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "bobby",
+     "text": "ये तो म्यूज़िक स्टूडियो की वेबसाइट है!",
+     "cap": "Ye to music studio ki|*WEBSITE* hai! 😤",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "टेम्पलेट सिर्फ़ निन्यानवे का!",
+     "cap": "Template sirf *₹99* + GST! 😏",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "shock",
+     "enter": "left"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "think",
+     "enter": "right"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "हैप्पी न्यू ईयर!",
+     "cap": "*HAPPY NEW YEAR!* 🎉",
+     "speed": 1.07
+    },
+    {
+     "who": "uncle",
+     "text": "अभी तो आठ बजे हैं!",
+     "cap": "Abhi to *8 BAJE hain!* 😳",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "sleepy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "आहा... गुड नाइट!",
+    "cap": "Aaha... *good night!* 😴",
+    "speed": 1.07
+   },
+   "music": "lullaby",
+   "label": "Raat 9 baje"
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "pop"
+    },
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "pop"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "pop"
+    },
+    {
+     "who": "papa",
+     "at": "BC",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "उठो! असली नया साल आ गया!",
+    "cap": "UTHO! *ASLI NAYA SAAL*|aa gaya!! 🎊",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "Raat 12 baje",
+   "fx": [
+    "boom",
+    [
+     "sparkle",
+     0.4
+    ]
+   ],
+   "shake": 0.15
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कोई इसे कैंसल करो!",
+    "cap": "Koi ise *CANCEL KARO!!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "laugh",
+     0.6
+    ]
+   ],
+   "post": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

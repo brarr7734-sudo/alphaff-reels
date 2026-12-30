@@ -1,0 +1,273 @@
+{
+ "title": "Raat ko torch lekar kise dhoondh rahe ho",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रात को टॉर्च लेकर किसे ढूँढ रहे हो?!",
+    "cap": "Raat ko TORCH lekar|*KISE dhoondh rahe ho?!* 🔦",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "धीरे बोलो! खज़ाना मिल गया है!",
+    "cap": "Dheere bolo! *KHAZAANA*|mil gaya hai! 🤫",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "pop"
+    },
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "shock",
+     "enter": "left"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "love",
+     "act": "celebrate",
+     "enter": "right"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "खज़ाना?! सब उठो!",
+    "cap": "*KHAZAANA?!* Sab utho!! 🤩",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "pop"
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये देखो! पुरानी गाड़ी! और अब लाइट!",
+    "cap": "Ye dekho! *PURAANI GAADI!*|Aur ab... LIGHT! 💡",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "whoosh",
+     0.2
+    ],
+    [
+     "ding",
+     2.8
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "classic-car-museum-play",
+    "head": "Papa ka *khazaana* 😂"
+   },
+   "min": 3.9,
+   "flash": 0.4
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "smug",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "ये तो वेबसाइट है!",
+     "cap": "Ye to *WEBSITE* hai! 😤",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "टेम्पलेट सिर्फ़ निन्यानवे का!",
+     "cap": "Template sirf *₹99* + GST! 😏",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "think",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "फ़ोन में गाड़ी, तो असली टॉर्च क्यों?",
+    "cap": "Phone mein gaadi? To|*ASLI TORCH kyun?* 🤨",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "cry",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! सारे गुलाब जामुन गायब हैं!",
+    "cap": "MUMMY! Saare *GULAB JAMUN*|*GAYAB hain!!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "laugh",
+     1.7
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

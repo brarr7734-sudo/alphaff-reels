@@ -87,3 +87,13 @@
 - B b023 "Papa ne mummy ko MUTE kar diya!" headphone website (headphone template), he said haan three times, her mother comes for 6 months
 - Y y010 "Papa! Baahar baraat aayi hai!" Mummy asks if it is papa's own second wedding, a wrong baraat found the only Sharma ji who is on Google, the real Sharma ji has no page and his baraat eats mummy's pakode, "shaadi yahin kar do", next day another one comes: "is baar dulha main hoon!"
 - Y y011 "Mummy! Meri jeans kisne sil di?!" She sewed up the 7 chhed of a ₹3,000 fashion jeans, then she wants to sell chhed too (denim template), next day papa's pant is cut, and the boss wants his cut as well
+- A a047 Rahul part 10: "Rahul ko chhupa do!" A bade sahab comes only for Rahul, sir shows Bobby instead, he wants a cricket captain, then asks 7 x 8 and Rahul begs "mujhe chhupa do!"
+- A a048 "Tumhara dil kiske liye dhadak raha hai?!" The jhooth ghadi is a smartwatch website (smartwatch template), papa fed mummy's lauki to the bhains, then he asks about his mother: "ghadi ki battery khatam"
+- A a049 "Meri phati banyan kisne bech di?!" ₹5,000 were hidden in it, kabadi app finds number 47, mummy has a new saree, "ab pochha hai"
+- A a050 "Ye Rakesh kaun hai?!" Papa's real name, everybody knows only Tinku, his prize was sent back, page, then he does not know mummy's real name: "sunti ho?"
+- A a051 "Papa roz chhup kar kahin jaate hain!" He learns to make chai at Priya's for his own cafe (free page), namak in the chai, Priya wants him gone
+- A a052 "Papa ne naya saal cancel kar diya!" He is sleepy and holds the party at 8 PM with a music studio website (music template), at 12 everybody wakes him
+- C c017 Menu says "Golu parantha" instead of aalu, website, then the board says "Bobby bhujiya"
+- C c018 "Mera chashma kisne pehan rakha hai?!" Parchi mix, papa wears it and thinks he is the boss, app
+- B b024 "Papa ne suraj bujha diya!" The switch of a chappal website (sandal template), then the light really goes: bijli bill
+- B b025 "Raat ko torch lekar kise dhoondh rahe ho?!" Khazaana is an old car website (classic car template), the gulab jamun are gone

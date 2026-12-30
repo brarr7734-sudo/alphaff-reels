@@ -1,0 +1,283 @@
+{
+ "title": "Menu mein mera naam kyun hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "shock",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "अंकल! मेन्यू में मेरा नाम क्यों है?!",
+    "cap": "UNCLE! Menu mein|*MERA NAAM kyun hai?!* 😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "scared",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "आलू परांठा बोला था, गोलू परांठा छप गया!",
+    "cap": "*AALU parantha* bola tha,|*GOLU PARANTHA* chhap gaya! 😭",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "happy",
+     "act": "belly",
+     "enter": "left"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "एक गोलू परांठा देना जी! मक्खन मार के!",
+    "cap": "*EK GOLU PARANTHA* dena ji!|Makkhan maar ke! 🧈",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "वेबसाइट बनवाओ, सही मेन्यू दिखाओ! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. Apna *kaam* batao",
+    "emoji": "🫓",
+    "title": "Aalu alag,|*Golu alag!*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "सात दिन में वेबसाइट तैयार!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. *7 din* mein ready",
+    "emoji": "🚀",
+    "title": "Sahi menu,|sahi order",
+    "sub": "Ek link, sab saaf",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "अब मैं मेन्यू में नहीं हूँ!",
+    "cap": "Ab main *MENU mein*|*nahi hoon!* 🥳",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "Website ke baad",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist",
+     "enter": "left"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "और बाहर बोर्ड पर, बॉबी भुजिया किसने लिखा?!",
+    "cap": "Aur baahar board par|*BOBBY BHUJIYA* kisne likha?! 😡",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "laugh",
+     2.0
+    ]
+   ],
+   "shake": 0.1,
+   "post": 0.5,
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

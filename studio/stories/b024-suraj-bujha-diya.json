@@ -1,0 +1,239 @@
+{
+ "title": "Papa ne suraj bujha diya",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! पापा ने सूरज बुझा दिया!",
+    "cap": "MUMMY! Papa ne|*SURAJ BUJHA DIYA!* 🌞😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सूरज?! अब मेरे कपड़े कैसे सूखेंगे?!",
+    "cap": "SURAJ?! Ab mere *KAPDE*|kaise sookhenge?! 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "डरो मत! वापस भी जला सकता हूँ!",
+    "cap": "Daro mat! Wapas *JALA bhi*|sakta hoon! 😎",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये दबाया बटन... और सूरज हाज़िर!",
+    "cap": "Ye dabaya *button*... aur|*SURAJ haazir!* 🌅",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "fx": [
+    [
+     "tick",
+     0.9
+    ],
+    [
+     "sparkle",
+     1.3
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "sandal-showroom-play",
+    "head": "Papa ka *suraj* 😂"
+   },
+   "min": 3.4,
+   "flash": 0.4
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "ये तो चप्पल की वेबसाइट है!",
+     "cap": "Ye to *CHAPPAL ki website* hai! 😤",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "टेम्पलेट सिर्फ़ निन्यानवे का!",
+     "cap": "Template sirf *₹99* + GST! 😅",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "none",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "scared",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! अब सच में अंधेरा हो गया!",
+    "cap": "Mummy! Ab *SACH MEIN*|andhera ho gaya!! 😨",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वो... बिजली का बिल भरना भूल गया!",
+    "cap": "Wo... *BIJLI KA BILL*|bharna bhool gaya! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "title": "Papa chhup kar milte hain",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "scared",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "मम्मी! पापा रोज़ छुप कर कहीं जाते हैं!",
+    "cap": "MUMMY! Papa roz|*CHHUP KAR kahin jaate hain!* 🤫",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मुझे तो बोला था, ऑफ़िस में काम है!",
+    "cap": "Mujhe to bola tha,|*OFFICE mein kaam hai!* 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "angry",
+     "act": "point",
+     "dir": 1,
+     "enter": "left"
+    },
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "shock"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रंगे हाथ पकड़ लिया!",
+    "cap": "*RANGE HAATH*|pakad liya!! 😤",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैं तो चाय बनाना सीख रहा हूँ! अपना कैफ़े खोलूँगा!",
+    "cap": "Main to *CHAI banana* seekh raha|hoon! Apna cafe kholunga! ☕",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "देखो! बस नाम लिखा!",
+    "cap": "Dekho! Bas *naam likha!* ✍️",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "min": 2.5,
+   "flash": 0.4,
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     0.7
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.3
+    ]
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "free-cafe-type",
+    "head": "alphaff.in*/free*"
+   },
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "और वेबसाइट सामने! आप भी फ्री में देखो!",
+    "cap": "Aur *website* saamne!|Aap bhi *free mein dekho!*",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "min": 3.0,
+   "overlay": {
+    "type": "clip",
+    "clip": "free-cafe-site",
+    "head": "Uske *naam* ke saath! 🤯"
+   },
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "love"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हाय! पहली चाय मुझे पिलाओ!",
+    "cap": "Haaye! *Pehli chai*|mujhe pilao! 🥰",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "इसमें तो नमक है!!",
+    "cap": "Isme to *NAMAK HAI!!* 🤢",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "shake": 0.15,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "दीदी, इन्हें घर ले जाओ! दो महीने से यही पी रही हूँ!",
+    "cap": "Didi, inhe *GHAR LE JAO!*|2 mahine se yahi pee rahi hoon! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     2.4
+    ]
+   ],
+   "post": 0.6,
+   "setOpts": {
+    "sign": "MITHA CAFE"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

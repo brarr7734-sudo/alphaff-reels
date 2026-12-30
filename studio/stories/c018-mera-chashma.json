@@ -1,0 +1,265 @@
+{
+ "title": "Mera chashma kisne pehan rakha hai",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "मेरा चश्मा किसने पहन रखा है?!",
+    "cap": "MERA CHASHMA|*KISNE pehan rakha hai?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05,
+   "setOpts": {
+    "sign": "HARJEET CHASHMA GHAR"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "सारी पर्चियाँ मिक्स हो गई जी!",
+    "cap": "Saari *PARCHIYAN*|mix ho gayi ji! 😭",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "HARJEET CHASHMA GHAR"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "left"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरे पति काला चश्मा पहन कर, खुद को बॉस समझ रहे हैं!",
+    "cap": "Mere pati kaala chashma pehen|*khud ko BOSS samajh rahe hain!* 😤",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "HARJEET CHASHMA GHAR"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "1. *Idea* bhejo",
+    "emoji": "🕶️",
+    "title": "Kiska chashma,|*kiske paas*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "music": "beat",
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर आपकी ऐप पर काम शुरू!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Kaam *shuru!*",
+    "emoji": "📲",
+    "title": "Aapka naam,|aapki app",
+    "sub": "Aapke kaam ke hisaab se",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": true
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तुम लेट हो! जाओ, चाय लाओ!",
+    "cap": "Tum LATE ho!|*Jao, CHAI laao!* 😎",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "label": "Udhar office mein",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "पर बॉस तो मैं हूँ!",
+    "cap": "Par *BOSS to MAIN hoon!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "laugh",
+     1.0
+    ]
+   ],
+   "post": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "title": "Rahul part 10: Rahul ko chhupa do",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "scared",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "राहुल को छुपा दो! जल्दी!",
+    "cap": "*RAHUL ko CHHUPA DO!*|Jaldi!! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "label": "PART 10",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "पर सर, आज तो मैंने कुछ किया ही नहीं!",
+    "cap": "Par sir! Aaj to maine|*kuch kiya hi nahi!* 😳",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "बड़े साहब आ रहे हैं! सिर्फ़ तुमसे मिलने!",
+    "cap": "*BADE SAHAB* aa rahe hain!|Sirf TUMSE milne! 😰",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone",
+     "enter": "left"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "राहुल कहाँ है? गूगल पर उसका पेज देखा!",
+    "cap": "Rahul kahan hai? Google par|*uska PAGE dekha!* 📱",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "rahul rampura",
+    "title": "Rahul, Rampura",
+    "desc": "Class 8. Khel mein sabse aage.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page sirf *₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.5
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "smug",
+     "act": "wave",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "ये रहा हमारा राहुल! बहुत होशियार!",
+    "cap": "Ye raha hamara Rahul!|*Bahut HOSHIYAR!* 😅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "proud",
+     "act": "pointup",
+     "enter": "pop"
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock"
+    },
+    {
+     "who": "sir",
+     "at": "L",
+     "mood": "shock",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "रुको! असली राहुल मैं हूँ!",
+    "cap": "Ruko! *ASLI RAHUL*|main hoon! ✋",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    "boom"
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "C",
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "शाबाश! क्रिकेट टीम का कप्तान मिल गया!",
+    "cap": "Shabash! *Cricket team ka*|*KAPTAAN* mil gaya! 🏏",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "happy",
+     "act": "point",
+     "dir": 1
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "बस एक सवाल! सात आठे कितने?",
+    "cap": "Bas ek sawaal!|*7 x 8 kitne?* 🤓",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     1.0
+    ],
+    [
+     "tick",
+     1.5
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "सर! मुझे छुपा दो! जल्दी!",
+    "cap": "Sir! *MUJHE CHHUPA DO!*|Jaldi!! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    "laugh"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है। पार्ट ग्यारह चाहिए?",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

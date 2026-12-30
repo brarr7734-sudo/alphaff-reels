@@ -1,0 +1,303 @@
+{
+ "title": "Meri phati banyan kisne bech di",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मेरी फटी बनियान किसने बेच दी?!",
+    "cap": "Meri PHATI BANYAN|*KISNE BECH DI?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "बनियान? मुझे लगा पोछा है!",
+    "cap": "Banyan? Mujhe laga|*POCHHA hai!* 🤷‍♀️",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "उसमें मेरे पाँच हज़ार छुपे थे!",
+    "cap": "Usme mere *₹5,000*|CHHUPE the!! 😭",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste",
+     "enter": "left"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "think"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "कौन सी जी? आज सौ बनियान आई हैं!",
+    "cap": "Kaunsi ji? Aaj *100 BANYAN*|aayi hain! 😵",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "HARJEET KABADI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "Apni *APP* banwao!|*alphaff.in* par idea bhejo",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "flash": 0.5,
+   "overlay": {
+    "type": "text",
+    "emoji": "📲",
+    "title": "Har cheez ka|*hisaab*",
+    "sub": "Kiska saamaan, kahan rakha",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "setOpts": {
+    "sign": "HARJEET KABADI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अब ऐप है जी! बनियान नंबर सैंतालीस!",
+    "cap": "Ab *APP* hai ji!|Banyan number *47!* 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "App ke baad",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "HARJEET KABADI"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मिल गई! पर पैसे कहाँ हैं?!",
+    "cap": "Mil gayi! Par|*PAISE KAHAN hain?!* 😱",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "setOpts": {
+    "sign": "HARJEET KABADI"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "wave",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सुनो! मेरी नई साड़ी कैसी लगी?",
+    "cap": "Suno! Meri *NAYI SAREE*|kaisi lagi? 💅",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "label": "Ghar par",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "laugh",
+     "shades": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "और फटी बनियान?",
+     "cap": "Aur phati banyan? 😭",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "अब पोछा है!",
+     "cap": "*AB POCHHA HAI!* 😂",
+     "speed": 1.07,
+     "gap": 0.05
+    }
+   ],
+   "music": "comic",
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "fx": [
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
