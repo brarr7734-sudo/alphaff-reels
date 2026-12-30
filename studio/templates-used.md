@@ -14,3 +14,4 @@ The free page clips (`free-...`) are not templates and do not count, but change 
 - 2026-12-29: chocolate-boutique (a038); pizza-experience (a039); motorcycle-showroom (b020); space-explorer (b021); womens-fashion-boutique (a037, as the free page)
 - 2026-12-30: electric-car-experience (y009, YouTube)
 - 2026-12-30: perfume-boutique (a043); ice-cream-world (a044); luxury-ring-collection (b022); headphone-showroom (b023)
+- 2026-12-31: denim-collection (y011, YouTube)

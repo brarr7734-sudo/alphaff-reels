@@ -1,0 +1,425 @@
+{
+ "title": "Baahar baraat aayi hai",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "simran",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "पापा! बाहर बारात आई है!",
+    "cap": "*PAPA!* Baahar|*BARAAT* aayi hai! 😱"
+   },
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9,
+   "pre": 0.05,
+   "lift": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "किसकी शादी है?! तुम्हारी?!",
+    "cap": "*KISKI* shaadi hai?!|*TUMHARI?!* 😡"
+   },
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "नहीं! मेरी तो हो चुकी है!",
+    "cap": "Nahi! Meri to|*HO CHUKI* hai! 😭"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "music": "win",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "celebrate",
+     "z": 0.5
+    },
+    {
+     "who": "golu",
+     "at": [
+      -1.55,
+      -1.0
+     ],
+     "mood": "laugh",
+     "act": "celebrate"
+    },
+    {
+     "who": "boss",
+     "at": [
+      1.55,
+      -1.0
+     ],
+     "mood": "laugh",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "दुल्हन कहाँ है जी? जल्दी बुलाओ!",
+    "cap": "*DULHAN* kahaan hai ji?|Jaldi bulao! 🥳"
+   },
+   "fx": [
+    "whoosh",
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "SHARMA NIWAS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "mid",
+   "music": "none",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "proud",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "गूगल पर शर्मा जी लिखा! आप ही निकले!",
+    "cap": "Google par *Sharma ji*|likha! *AAP* hi nikle!",
+    "speed": 1.05
+   },
+   "overlay": {
+    "type": "result",
+    "query": "sharma ji rampura",
+    "title": "Chaman Lal Sharma, Rampura",
+    "desc": "Ghar par hamesha garam pakode milte hain.",
+    "at": 0.05
+   },
+   "setOpts": {
+    "sign": "SHARMA NIWAS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "lines": [
+    {
+     "who": "promo",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपना पेज!",
+     "cap": "*alphaff.in* par|apna page!"
+    },
+    {
+     "who": "promo",
+     "text": "सिर्फ़ नौ सौ निन्यानवे रुपये में!",
+     "cap": "Sirf *₹999* mein! 🔍"
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "setOpts": {
+    "sign": "SHARMA NIWAS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "scared",
+     "act": "handshead",
+     "enter": "left"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "असली शर्मा जी मैं हूँ! बारात कहाँ गई?!",
+    "cap": "*ASLI* Sharma ji main hoon!|Baraat *KAHAAN GAYI?!*"
+   },
+   "fx": [
+    "whoosh"
+   ],
+   "setOpts": {
+    "sign": "SHARMA NIWAS"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरे पकौड़े खा रही है!",
+    "cap": "Mere *PAKODE*|kha rahi hai! 😏"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "belly"
+    },
+    {
+     "who": "uncle",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "cry",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "शादी यहीं कर दो जी! पकौड़े मस्त हैं!",
+    "cap": "Shaadi *YAHIN* kar do ji!|Pakode *mast* hain! 😋",
+    "speed": 1.05
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "laugh",
+     2.0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "simran",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "think"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "पापा! एक और बारात आई है!",
+    "cap": "*PAPA!* Ek *AUR*|baraat aayi hai! 😱"
+   },
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9,
+   "label": "Agle din",
+   "lift": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "win",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "smug",
+     "act": "hips",
+     "shades": "drop"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock",
+     "then": {
+      "at": 1.5,
+      "mood": "angry",
+      "act": "fist"
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "आने दो! इस बार दूल्हा मैं हूँ!",
+    "cap": "Aane do! Is baar|*DULHA* main hoon! 😎"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ],
+    [
+     "laugh",
+     2.1
+    ]
+   ],
+   "post": 0.7
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपने नाम का पेज बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "cta",
+    "title": "Sahi ghar,|*sahi naam!*",
+    "pill": "alphaff.in",
+    "price": "Apna page · ₹999"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

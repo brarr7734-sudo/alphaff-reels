@@ -85,3 +85,5 @@
 - C c016 "Papa, maine 10 lakh uda diye!" coins of the samosa game, papa plays till 2 AM, mummy has lost 50 lakh, game
 - B b022 "Mujhse shaadi karogi?" Papa talks to a ring website at night (ring template), then gives mummy an onion ring
 - B b023 "Papa ne mummy ko MUTE kar diya!" headphone website (headphone template), he said haan three times, her mother comes for 6 months
+- Y y010 "Papa! Baahar baraat aayi hai!" Mummy asks if it is papa's own second wedding, a wrong baraat found the only Sharma ji who is on Google, the real Sharma ji has no page and his baraat eats mummy's pakode, "shaadi yahin kar do", next day another one comes: "is baar dulha main hoon!"
+- Y y011 "Mummy! Meri jeans kisne sil di?!" She sewed up the 7 chhed of a ₹3,000 fashion jeans, then she wants to sell chhed too (denim template), next day papa's pant is cut, and the boss wants his cut as well

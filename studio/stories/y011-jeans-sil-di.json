@@ -1,0 +1,385 @@
+{
+ "title": "Meri jeans kisne sil di",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "golu",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मम्मी! मेरी जींस किसने सिल दी?!",
+    "cap": "*MUMMY!* Meri *JEANS*|kisne *SIL DI?!* 😱"
+   },
+   "fx": [
+    [
+     "boom",
+     1.2
+    ]
+   ],
+   "shake": 1.2,
+   "pre": 0.05,
+   "lift": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मैंने! पूरे सात छेद थे!",
+    "cap": "*Maine!* Poore|*7 CHHED* the! 😊"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "sad",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "cry",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मम्मी! वो छेद तीन हज़ार के थे!",
+    "cap": "Mummy! Wo chhed|*₹3,000* ke the! 😭"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "fist",
+     "enter": "left"
+    },
+    {
+     "who": "golu",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तीन हज़ार?! छेद के?!",
+    "cap": "*₹3,000?!*|*CHHED* ke?! 😡"
+   },
+   "fx": [
+    "whoosh",
+    [
+     "boom",
+     0.8
+    ]
+   ],
+   "shake": 0.8
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "think",
+     "act": "chin",
+     "then": {
+      "at": 0.7,
+      "mood": "smug",
+      "act": "pointup"
+     }
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "फिर तो मैं भी बेचूँगी!",
+    "cap": "Phir to *MAIN BHI*|bechungi! 🤑"
+   },
+   "fx": [
+    [
+     "ding",
+     0.7
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "देखो, डेनिम की वेबसाइट! रंग भी बदलो!",
+    "cap": "Dekho, *denim* ki *website!*|Rang bhi *badlo!* 👖"
+   },
+   "fx": [
+    "whoosh"
+   ],
+   "overlay": {
+    "type": "clip",
+    "clip": "denim-collection-play"
+   },
+   "min": 3.5
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "टेम्पलेट सिर्फ़ निन्यानवे, प्लस जीएसटी!",
+     "cap": "Template sirf|*₹99 + GST!*",
+     "speed": 1.05
+    },
+    {
+     "who": "aunty",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन से!",
+     "cap": "*alphaff.in* se! 😎"
+    }
+   ],
+   "fx": [
+    [
+     "ding",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मेरी पैंट किसने काट दी?!",
+    "cap": "Meri *PANT*|kisne *KAAT DI?!* 😱"
+   },
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9,
+   "label": "Agle din",
+   "lift": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "काटी नहीं! अब तीन हज़ार की है!",
+    "cap": "Kaati nahi! Ab|*₹3,000* ki hai! 😎"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "music": "none",
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "चमन लाल! ये पैंट किसने काटी?!",
+    "cap": "Chaman Lal! Ye pant|kisne *KAATI?!* 😡"
+   },
+   "fx": [
+    "thud"
+   ],
+   "label": "Office mein",
+   "setOpts": {
+    "sign": "OFFICE"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "crowd",
+   "music": "win",
+   "chars": [
+    {
+     "who": "boss",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "namaste"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "मेरी भी काट दो ना!",
+    "cap": "*MERI BHI*|kaat do na! 🥹"
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.1
+    ],
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "post": 0.8,
+   "setOpts": {
+    "sign": "OFFICE"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी वेबसाइट चुनो! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "overlay": {
+    "type": "cta",
+    "title": "Denim website|*template*",
+    "pill": "alphaff.in",
+    "price": "₹99 + GST"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
