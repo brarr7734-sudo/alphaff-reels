@@ -4,6 +4,8 @@
 import sys,json,os,hashlib,subprocess,numpy as np,soundfile as sf,shutil
 HERE=os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 FPS=24; SR=44100
+# YouTube Shorts (ids that start with y) are saved in higher quality: YouTube compresses them again
+def quality(id): return dict(jpg=98,preset='slow',crf='15',audio='256k') if id.startswith('y') else dict(jpg=92,preset='medium',crf='21',audio='160k')
 # voice: {voice id: weight} (see tts.py: 0-4 women, 5-9 men), speed, pitch in semitones
 VOICE={'narrator':({9:1},1.01,0),'promo':({2:1},1.01,0),'rahul':({5:.5,1:.5},1.01,1.5),'vicky':({8:.6,3:.4},1.01,1.2),'golu':({5:.7,4:.3},0.97,-.5),'bobby':({1:.6,8:.4},1.01,2.5),
  'simran':({4:1},1.01,1.5),'anu':({0:1},1.01,1.8),'aunty':({3:.6,0:.4},0.98,-1),'priya':({1:1},0.99,0),
@@ -32,9 +34,10 @@ def plan(st):
     st['lines']=lines; st['dur']=t; return st
 def film(st,a,b,o):
     from playwright.sync_api import sync_playwright
+    q=quality(os.path.basename(o))
     with sync_playwright() as p:
-        br=launch(p); pg=page(br); ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','21','-pix_fmt','yuv420p','-r',str(FPS),o+'.tmp.mp4'],stdin=subprocess.PIPE)
-        for f in range(a,b): pg.evaluate(f'seek({f/FPS+.0005})'); ff.stdin.write(pg.screenshot(type='jpeg',quality=92))
+        br=launch(p); pg=page(br); ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r',str(FPS),'-i','-','-c:v','libx264','-preset',q['preset'],'-crf',q['crf'],'-pix_fmt','yuv420p','-r',str(FPS),o+'.tmp.mp4'],stdin=subprocess.PIPE)
+        for f in range(a,b): pg.evaluate(f'seek({f/FPS+.0005})'); ff.stdin.write(pg.screenshot(type='jpeg',quality=q['jpg']))
         ff.stdin.close(); assert ff.wait()==0; os.replace(o+'.tmp.mp4',o); br.close()
 def launch(p):
     exe=next((x for x in('/usr/bin/google-chrome','/usr/bin/chromium','/usr/bin/chromium-browser') if os.path.exists(x)),None)
@@ -60,7 +63,7 @@ def main():
     ps=[subprocess.Popen([sys.executable,'build.py',f,'--part',str(k)]) for k in(0,1)]
     import mixer; mixer.mix(st,f'out/{id}.wav')
     assert all(p.wait()==0 for p in ps); open(f'out/{id}.txt','w').write(f"file '{id}.0.mp4'\nfile '{id}.1.mp4'\n")
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-i',f'out/{id}.txt','-i',f'out/{id}.wav','-map','0:v','-map','1:a','-c:v','copy','-af','alimiter=limit=0.75:attack=2:release=80:level=0','-c:a','aac','-b:a','160k','-movflags','+faststart','-shortest',f'out/{id}.mp4'],check=True)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-i',f'out/{id}.txt','-i',f'out/{id}.wav','-map','0:v','-map','1:a','-c:v','copy','-af','alimiter=limit=0.75:attack=2:release=80:level=0','-c:a','aac','-b:a',quality(id)['audio'],'-movflags','+faststart','-shortest',f'out/{id}.mp4'],check=True)
     for x in('0.mp4','1.mp4','txt','wav'): os.remove(f'out/{id}.{x}')
     print('done',f'out/{id}.mp4',round(os.path.getsize(f'out/{id}.mp4')/1e6,1),'MB')
 L=lambda a,b,t:a+(b-a)*t

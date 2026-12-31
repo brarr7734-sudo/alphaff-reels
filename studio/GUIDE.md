@@ -139,3 +139,11 @@ The channel is there to sell two things: **name on Google (₹999)** and **templ
 - Ids start with `y`: y004, y005 and so on. Add the ideas to `ideas.md`.
 - **Title**: up to 70 letters, Hinglish, the hook as a question or shock, one emoji, `#shorts` at the end. **Description**: one funny line, one question, then the product with its full address, the honest line for ₹999 ("Google ko page dikhane mein kuch din se kuch hafte lagte hain"), 5 or 6 hashtags. Category 23 (comedy). Not made for kids: the videos are for adults who own a name or a shop.
 - Uploading: `yt_upload.md`.
+
+### Best quality and monetisation (Karan's wish, 31 December 2026)
+Karan wants the channel to earn from YouTube as well.
+- `build.py` saves every id that starts with `y` in higher quality (about 11 Mbit/s instead of 3 to 5). Upload that file as it is, never compress it again. A 30 second Short is about 40 MB. Only if an upload is refused because of its size, make a copy with `-crf 20` and tell Karan.
+- YouTube does not pay channels whose videos feel mass-produced or interchangeable. So a new Short must differ from the last six in place, pair of characters, kind of trouble and ending. Check them in `yt_log.json` and `stories/` before writing.
+- The story comes first: it must still be funny with the product taken out. Sell in one scene plus the end card.
+- Two good Shorts beat more weak ones. If a finished one has a dull hook, a wrong face, cut off text or bad sound, repair it before uploading.
+- Only our own stories, characters, voices and beats. Never clips or music of others.
