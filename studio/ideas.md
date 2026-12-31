@@ -99,3 +99,13 @@
 - B b025 "Raat ko torch lekar kise dhoondh rahe ho?!" Khazaana is an old car website (classic car template), the gulab jamun are gone
 - Y y012 "Phone mein ye Khatra kaun hai?!" Aunty calls the contact at 2 AM and her own phone rings, papa says it means "khaas tara", her page on Google shows her real name, he is saved as "Kabadi" (kamaal ka badiya aadmi), next day "Bada Khatra" is her mother
 - Y y013 "Daal ke dabbe mein paise kisne rakhe?!" It is mummy's bank with a website and a card (banking template), Golu and papa want a loan, papa pawns the TV remote, next day she finds money in the chawal: papa's own bank
+- A a053 "Tumhari daal kharab hai! 20 saal se!" New year kasam, papa speaks only the truth, also to customers of the dhaba, the website talks instead (free page), "shaadi karke pachhtaye?" "kal se shuru karunga"
+- A a054 Rahul part 11: "Aaj se main Rahul nahi hoon!" Vicky must do Rahul's homework, then Rahul's inaam also goes to Vicky, it is 100 sawaal, "Rahul YE hai!"
+- A a055 "Maine mummy ki heere ki angoothi kha li!" Papa shows a ring on a website (diamond template), the ring is on mummy's hand, it was mishri in the kheer
+- A a056 "Tumhe pyaar ki chitthi kisne likhi hai?!" The dakiya found the house through papa's Google page after 25 years, mummy wrote it herself, then one more from Sheela
+- A a057 "Hamare kamre mein ye kaun so raha hai?!" Hotel room given twice, the sleeper is the manager, booking app, then papa sleeps in the wrong room
+- A a058 "Papa dulhe ka suit dekh rahe hain!" Suit shop website (mens formal template), the darzi wants the money for papa's own wedding suit, 25 years udhaar
+- C c019 Board says "Naya SAAS Mubarak" instead of SAAL, website, a neighbour wants to exchange her saas
+- C c020 "Papa jail mein hain!" Level 3 of the family's own game, laddu chor, mummy does not let him out, game
+- B b026 "Papa ne padosi ki khidki tod di!" The ball is on the phone (basketball template), but papa threw the phone
+- B b027 "Mummy 60 ki speed se ja rahi hain!" Papa is happy, maayke?, cycle website (cycling template), then she really goes and there is no khaana

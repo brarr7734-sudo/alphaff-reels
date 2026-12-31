@@ -1,0 +1,283 @@
+{
+ "title": "Papa ne khidki tod di",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! पापा ने पड़ोसी की खिड़की तोड़ दी!",
+    "cap": "MUMMY! Papa<br>ne padosi ki|*KHIDKI TOD DI!* 🏀😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "इस उम्र में गेंद?! कहाँ है गेंद?!",
+    "cap": "Is umar mein *GEND?!*|Kahan hai gend?! 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "गेंद? गेंद तो फ़ोन में है!",
+    "cap": "Gend? Gend to|*PHONE MEIN hai!* 😳",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये देखो! निशाना लगाओ, और बास्केट!",
+    "cap": "Ye dekho!<br>Nishana lagao|aur... *BASKET!* 🏀",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "basketball-world-play",
+    "head": "Papa ka *match* 😂"
+   },
+   "min": 3.4,
+   "flash": 0.4,
+   "fx": [
+    [
+     "whoosh",
+     0.5
+    ],
+    [
+     "ding",
+     1.2
+    ],
+    [
+     "whoosh",
+     2.1
+    ],
+    [
+     "ding",
+     2.8
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "proud",
+     "act": "hips"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "स्पोर्ट्स दुकान की वेबसाइट! टेम्पलेट निन्यानवे का!",
+    "cap": "Sports dukaan<br>ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "think"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "गेंद फ़ोन में थी... तो खिड़की कैसे टूटी?",
+    "cap": "Gend phone<br>mein thi...|*khidki* kaise tooti? 🤨",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.4
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "angry",
+     "act": "showphone",
+     "enter": "pop"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "ये फ़ोन किसका है?! मेरी खिड़की से आया है!",
+    "cap": "Ye *PHONE kiska hai?!*|Meri khidki se aaya!",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "facepalm"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "जोश में... फ़ोन ही फेंक दिया!",
+    "cap": "Josh mein... *PHONE*|*hi phenk diya!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.4
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

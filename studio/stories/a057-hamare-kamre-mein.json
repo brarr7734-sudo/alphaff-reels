@@ -1,0 +1,275 @@
+{
+ "title": "Hamare kamre mein kaun",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हमारे कमरे में ये कौन सो रहा है?!",
+    "cap": "Hamare kamre mein|ye *KAUN SO<br>RAHA HAI?!*",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मुझे लगा तुम हो! मैंने गुड नाइट भी बोला!",
+    "cap": "Mujhe laga *TUM ho!*|Good night bhi bola!",
+    "speed": 1.07
+   },
+   "music": "panic"
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "sleepy"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "शोर मत करो जी! कमरा नंबर पाँच मेरा है!",
+    "cap": "*Shor mat karo* ji!|Ye kamra<br>*MERA* hai! 😴",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "पाँच नंबर तो हमारा है! मैनेजर को बुलाओ!",
+    "cap": "5 number to<br>HAMARA hai!|*Manager ko bulao!* 😡",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "thud",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "बोलो जी! मैनेजर मैं ही हूँ!",
+    "cap": "Bolo ji! *Manager*|*MAIN HI HOON!* 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.7
+    ]
+   ],
+   "shake": 0.7
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी बुकिंग ऐप बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "Apni *booking<br>app* banwao!|*alphaff.in* par bhejo",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "emoji": "🛏️",
+    "title": "Ek kamra,|*ek hi booking*",
+    "sub": "Kaun, kab, kis kamre mein",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "flash": 0.4
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "proud",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अब ऐप है जी! कमरा सिर्फ़ आपका!",
+    "cap": "Ab *app* hai ji!|Kamra sirf aapka! 📲",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "App ke baad",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पर मेरे पति कहाँ गए?!",
+    "cap": "Par mere *PATI*|kahan gaye?! 😳",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "label": "Raat ke 2 baje"
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "sleepy"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "बहन जी! मेरे कमरे में ये कौन सो रहा है?!",
+    "cap": "Behen ji! MERE<br>kamre mein|*ye kaun so raha hai?!*",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

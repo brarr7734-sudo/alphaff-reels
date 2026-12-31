@@ -1,0 +1,247 @@
+{
+ "title": "Papa jail mein hain",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मम्मी! पापा जेल में हैं!",
+    "cap": "MUMMY! Papa|*JAIL MEIN hain!* 😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "जेल?! क्या किया उन्होंने?!",
+    "cap": "JAIL?!|*Kya kiya unhone?!* 😭",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "फ्रिज से लड्डू चुराए! लेवल तीन में!",
+    "cap": "Fridge se<br>*laddu* churaye!|*LEVEL 3* mein! 😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "ये हमारा अपना गेम है! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "1. *Idea* bhejo",
+    "emoji": "🎮",
+    "title": "Hamara|*apna game!*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर आपके गेम पर काम शुरू!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. Kaam *shuru!*",
+    "emoji": "🏃",
+    "title": "Aapka game,|aapke rules",
+    "sub": "Laddu chor bhi chalenge",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "अब तो छुड़ा लो! भूख लगी है!",
+    "cap": "Ab to *chhuda lo!*|Bhookh lagi hai! 😭",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "label": "2 ghante baad"
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अंदर ही रहो! घर में शांति है!",
+    "cap": "*Andar hi raho!*|Ghar mein *shaanti!* 😎",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना गेम बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna *game*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

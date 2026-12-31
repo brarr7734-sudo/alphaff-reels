@@ -1,0 +1,303 @@
+{
+ "title": "Papa dulhe ka suit silwa rahe",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "मम्मी! पापा दूल्हे का सूट देख रहे हैं!",
+    "cap": "MUMMY! Papa<br>*DULHE KA*|*SUIT* dekh rahe hain!",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "दूल्हा?! किसकी शादी है?!",
+    "cap": "DULHA?!|*Kiski shaadi hai?!* 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "love",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "काला अच्छा लगेगा, या सफ़ेद?",
+    "cap": "*Kaala* achha lagega|ya *safed?* 😍",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "देखो! किताब खोलो, और सूट चुनो!",
+    "cap": "Dekho! Kitaab kholo|aur *suit chuno!* 📖",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "overlay": {
+    "type": "clip",
+    "clip": "mens-formal-wear-play",
+    "head": "Dulha... *phone mein* 😂"
+   },
+   "min": 3.4,
+   "fx": [
+    [
+     "ding",
+     0.4
+    ],
+    [
+     "pop",
+     1.5
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "scared",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "अपनी दुकान के लिए है! टेम्पलेट निन्यानवे का!",
+    "cap": "Apni *dukaan*<br>ke liye hai!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "beat"
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "love"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "हाय! तो पहला सूट तुम ही पहनना!",
+    "cap": "Haaye! To pehla suit|*tum hi pehenna!* 🥰",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "pop"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "पहले पुराने सूट के पैसे दो जी!",
+    "cap": "Pehle *PURANE SUIT*|ke paise do ji! 😤",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "think",
+     "act": "chin"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "angry",
+     "act": "pointup"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "पुराना? कौन सा पुराना?",
+     "cap": "Purana? *Kaunsa<br>purana?* 🤨",
+     "speed": 1.07
+    },
+    {
+     "who": "harjeet",
+     "text": "शादी वाला! पच्चीस साल से उधार है!",
+     "cap": "*Shaadi wala!*|25 saal ka udhaar! 📒",
+     "speed": 1.07,
+     "gap": 0.12
+    }
+   ],
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी शादी उधार के सूट में हुई?!",
+    "cap": "Meri shaadi<br>*UDHAAR KE*|*SUIT mein* hui?! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

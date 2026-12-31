@@ -1,0 +1,290 @@
+{
+ "title": "Mummy saath ki speed se",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा! मम्मी साठ की स्पीड से जा रही हैं!",
+    "cap": "PAPA! Mummy<br>*60 KI SPEED*|se ja rahi hain! 🚴😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कहाँ? मायके?! सच में?!",
+    "cap": "Kahan? *MAAYKE?!*|Sach mein?! 😍",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips",
+     "enter": "pop"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मैं तो यहीं हूँ!",
+    "cap": "Main to *YAHIN* hoon!",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "shake": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "देखो! पैडल मारो, स्पीड बढ़ाओ!",
+    "cap": "Dekho! *Pedal* maaro,|speed badhao! 🔥",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "cycling-studio-play",
+    "head": "Mummy ki *cycle* 😂"
+   },
+   "min": 3.4,
+   "flash": 0.4,
+   "fx": [
+    [
+     "tick",
+     0.4
+    ],
+    [
+     "tick",
+     0.9
+    ],
+    [
+     "tick",
+     1.4
+    ],
+    [
+     "tick",
+     1.9
+    ],
+    [
+     "whoosh",
+     2.4
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "proud"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "साइकिल जिम की वेबसाइट! टेम्पलेट निन्यानवे का!",
+    "cap": "Cycle gym ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "crossed"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मायका सुनकर इतने खुश क्यों थे?!",
+    "cap": "*Maayka* sunkar itne|*KHUSH kyun the?!* 🤨",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "boom",
+     1.2
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "wave",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ठीक है! अब सच में जा रही हूँ!",
+    "cap": "Theek hai! Ab<br>*SACH MEIN*|ja rahi hoon! 😎",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "setOpts": {
+    "sign": "MAAYKA 5 KM"
+   },
+   "fx": [
+    "whoosh"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "cry",
+     "act": "belly"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "रुको! आज खाना कौन बनाएगा?!",
+    "cap": "RUKO! Aaj *KHAANA*|*kaun banayega?!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.5
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

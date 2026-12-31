@@ -1,0 +1,318 @@
+{
+ "title": "Papa ke naam pyaar ki chitthi",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तुम्हें प्यार की चिट्ठी किसने लिखी है?!",
+    "cap": "Tumhe *PYAAR<br>KI CHITTHI*|kisne likhi hai?! 💌😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "चिट्ठी?! मुझे तो बिजली का बिल आता है!",
+    "cap": "Chitthi?!<br>Mujhe to sirf|*bijli ka bill* aata hai! 😰",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "simran",
+     "at": "C",
+     "mood": "tease",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "simran",
+    "text": "लिखा है, मेरे सोनू! तुम्हारी बहुत याद आती है!",
+    "cap": "Likha hai:<br>*Mere SONU!*|Bahut *yaad* aati hai!",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "happy",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "डाकिया जी! ये घर कैसे मिला?!",
+    "cap": "Daakiya ji! Aapko|*ye ghar* kaise mila?!",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "setOpts": {
+    "sign": "GALI NO. 4"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "proud",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "गूगल पर जी! नाम, गाँव, सब लिखा था!",
+    "cap": "*Google par* ji! Naam,|gaon, sab likha tha!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "GALI NO. 4"
+   },
+   "overlay": {
+    "type": "result",
+    "query": "sonu rampura",
+    "title": "Sonu, Rampura",
+    "desc": "Gali no. 4. Neela darwaza.",
+    "at": 0.05
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page<br>*₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "setOpts": {
+    "sign": "GALI NO. 4"
+   },
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "रुको... ये लिखाई तो मेरी है!",
+    "cap": "Ruko... ye likhai to|*MERI hai!!* 😳",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9
+  },
+  {
+   "set": "street",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "पच्चीस साल से ढूँढ रहा था जी!",
+    "cap": "*25 saal* se ghar|dhoondh raha tha! 😭",
+    "speed": 1.07
+   },
+   "music": "win",
+   "setOpts": {
+    "sign": "GALI NO. 4"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "love"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "love"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तो तुम मुझसे इतना प्यार करती थी?",
+    "cap": "To tum mujhse itna|*pyaar* karti thi? 🥹",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "wave"
+    },
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "एक और है जी! शीला की!",
+    "cap": "Ek aur hai ji!|*SHEELA KI!* 💌😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.9
+    ],
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "shake": 0.9,
+   "post": 0.5
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम गूगल पर डालो। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

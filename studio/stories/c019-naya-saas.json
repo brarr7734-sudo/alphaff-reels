@@ -1,0 +1,241 @@
+{
+ "title": "Naya SAAS mubarak",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये नई सास कौन आ रही है?!",
+    "cap": "Ye *NAYI SAAS*|kaun aa rahi hai?! 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "setOpts": {
+    "sign": "NAYA SAAS MUBARAK"
+   },
+   "label": "Naya SAAS Mubarak 🎉",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "साल! मैंने नया साल लिखवाया था!",
+    "cap": "*SAAL!* Maine<br>naya SAAL|likhwaya tha! 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "NAYA SAAS MUBARAK"
+   },
+   "overlay": {
+    "type": "text",
+    "emoji": "🎉",
+    "title": "Naya *SAAS*|Mubarak",
+    "sub": "Galti se chhap gaya",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   },
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "वेबसाइट बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर काम बताओ।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "head": "1. Apna *kaam* batao",
+    "emoji": "🎊",
+    "title": "Website par|*sahi likho*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "2. *Price* tay karo",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "सात दिन में वेबसाइट तैयार!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "head": "3. *7 din* mein ready",
+    "emoji": "🚀",
+    "title": "Naya *SAAL*|mubarak!",
+    "sub": "Saas wahi purani",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "happy",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "भैया, नई सास मिलेगी? मेरी वाली बदलनी है!",
+    "cap": "Bhaiya, *NAYI<br>SAAS* milegi?|Meri wali *badalni* hai!",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "setOpts": {
+    "sign": "NAYA SAAL MUBARAK"
+   },
+   "label": "7 din baad",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बहन जी, सास का एक्सचेंज नहीं होता!",
+    "cap": "Saas ka *EXCHANGE*|nahi hota! 😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "NAYA SAAL MUBARAK"
+   },
+   "fx": [
+    [
+     "laugh",
+     1.4
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

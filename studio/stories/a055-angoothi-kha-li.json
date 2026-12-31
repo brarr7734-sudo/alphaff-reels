@@ -1,0 +1,322 @@
+{
+ "title": "Mummy ki angoothi kha li",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "cry",
+     "act": "belly"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "पापा! मैंने मम्मी की हीरे की अंगूठी खा ली!",
+    "cap": "Papa! Maine<br>mummy ki|*HEERE KI ANGOOTHI*|kha li! 😭",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "क्या?! दो लाख तेरे पेट में?!",
+    "cap": "KYA?! *2 LAKH*|tere pet mein?! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "shock",
+     "act": "shrug"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "खीर में थी! चमक रही थी!",
+    "cap": "*Kheer* mein thi!|Chamak rahi thi! ✨",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "uncle",
+     "at": "L",
+     "mood": "scared"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी अंगूठी कहाँ है?!",
+    "cap": "Meri *angoothi*|kahan hai?! 😡",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "ये रही! देखो कैसे चमक रही है!",
+    "cap": "Ye rahi! Dekho kaise|*chamak* rahi hai! 💍",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "overlay": {
+    "type": "clip",
+    "clip": "diamond-jewellery-store-play",
+    "head": "Angoothi... *phone mein* 😂"
+   },
+   "min": 3.4,
+   "fx": [
+    [
+     "sparkle",
+     0.4
+    ],
+    [
+     "sparkle",
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "fist"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "ये तो वेबसाइट है!",
+     "cap": "Ye to *WEBSITE* hai!!",
+     "speed": 1.07
+    },
+    {
+     "who": "uncle",
+     "text": "ज्वेलरी की! टेम्पलेट निन्यानवे का!",
+     "cap": "Jewellery ki!|Template *₹99* + GST!",
+     "speed": 1.07,
+     "gap": 0.12
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    "scratch",
+    [
+     "ding",
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointup"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पर मेरी अंगूठी तो मेरे हाथ में है!",
+    "cap": "Par angoothi to mere|*HAATH MEIN hai!* 🙄",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "shock",
+     "act": "belly"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "तो... मैंने क्या खाया?!",
+    "cap": "To... *MAINE KYA*|*KHAYA?!* 😳",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.5
+    ]
+   ],
+   "shake": 0.5
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "laugh",
+     "act": "point"
+    },
+    {
+     "who": "golu",
+     "at": "R",
+     "mood": "love",
+     "act": "belly"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "मिश्री थी, बुद्धू!",
+     "cap": "*Mishri* thi, buddhu! 😂",
+     "speed": 1.07
+    },
+    {
+     "who": "golu",
+     "text": "एक कटोरी और!",
+     "cap": "*Ek katori aur!* 😋",
+     "speed": 1.07,
+     "gap": 0.12
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.0
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

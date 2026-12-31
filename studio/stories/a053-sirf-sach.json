@@ -1,0 +1,301 @@
+{
+ "title": "Papa aaj sirf sach bolenge",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "smug",
+     "act": "crossed"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "तुम्हारी दाल खराब है! बीस साल से!",
+    "cap": "Tumhari *DAAL<br>KHARAB* hai!|20 saal se!",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "क्या बोला?! फिर से बोलो!",
+    "cap": "KYA bola?!|*Phir se bolo!* 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "laugh",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "नए साल की कसम! पापा आज झूठ नहीं बोलेंगे!",
+    "cap": "Naye saal ki *kasam!*|Papa aaj jhooth|nahi bolenge! 😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "happy"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "pointup"
+    }
+   ],
+   "lines": [
+    {
+     "who": "priya",
+     "text": "अंकल, खाना ताज़ा है?",
+     "cap": "Uncle, khaana<br>*taaza* hai?",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "नहीं! परसों का है!",
+     "cap": "*Nahi!* Parson<br>ka hai! 😇",
+     "speed": 1.07,
+     "gap": 0.12
+    }
+   ],
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   },
+   "fx": [
+    [
+     "scratch",
+     1.6
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा चुप! अब वेबसाइट बोलेगी! नाम लिखो!",
+    "cap": "Papa *chup!*<br>Ab website|bolegi! Naam likho!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-dhaba-type",
+    "head": "alphaff.in*/free*"
+   },
+   "min": 2.5,
+   "flash": 0.4
+  },
+  {
+   "set": "shop",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपनी दुकान की वेबसाइट फ्री में देखो!",
+    "cap": "*alphaff.in* par apni|website *free dekho!*",
+    "speed": 1.07
+   },
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-dhaba-site",
+    "head": "Dukaan ke *naam* ke saath!"
+   },
+   "min": 3,
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "shop",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "सच बोलूँ? देखना फ्री है, बनवाना नहीं!",
+    "cap": "Sach bolun?<br>*Dekhna* free hai,|banwana nahi! 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "setOpts": {
+    "sign": "SHARMA DHABA"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अब सच बताओ। शादी करके पछताए?",
+    "cap": "Ab *sach* batao...|shaadi karke<br>*pachhtaye?* 🤨",
+    "speed": 1.07
+   },
+   "music": "none",
+   "label": "Raat ko",
+   "fx": [
+    [
+     "boom",
+     0.2
+    ]
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "कसम... कल से शुरू करूँगा!",
+    "cap": "Kasam... *kal se*|shuru karunga! 😰",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "laugh"
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.4
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
