@@ -150,3 +150,13 @@ Karan wants the channel to earn from YouTube as well.
 - The story comes first: it must still be funny with the product taken out. Sell in one scene plus the end card.
 - Two good Shorts beat more weak ones. If a finished one has a dull hook, a wrong face, cut off text or bad sound, repair it before uploading.
 - Only our own stories, characters, voices and beats. Never clips or music of others.
+
+### Magic tricks (Karan's wish, 31 December 2026)
+Karan wants Shorts that work like short visual magic videos: something impossible happens in front of your eyes. From now on **every new Short is built around one impossible picture**, also the ones that sell. Example: `stories/y014-papa-phone-mein.json`.
+- The trick must be understood without sound and be visible in the first 2 seconds. A new impossible thing every 4 to 5 seconds, each bigger than the last. Then the magic goes wrong, and the last picture leads back to the first.
+- The product is part of the trick (something comes out of the website on the big phone, a name flies out). In the pitch say plainly what is really sold: a template cannot do magic.
+- Think of our own tricks. Never copy a trick, video, name or face of a real creator, and never put a creator's name in a title or tag. Do not use the phone trick more than once a week.
+- No tricks a child could copy and get hurt: fire, knives, electricity, heights, swallowing things.
+- Tools, per scene: `"props":[{"type":"phone","at3":[1,0,0.4]}]`. Types: `phone` (giant open phone, a character can stand in it; `ripple`:[seconds], `off`: second or true, `on`, `bg`:[top colour, bottom colour], `w`, `h`), `samosa`, `gulab`, `ladoo`, `note`, `gift`, `burst` (sparks, `at` second). All take `s` (size), `show`:[from,to] and `keys`:[[second,{x,y,z,s,rx,ry,rz},"back" or "lin"],...].
+- Characters take `keys` too (fly, shrink, grow, jump), `show`:[from,to], `small`, and `id` for a second copy of the same person. In a phone at x 1.0: `"at":[1.0,-0.55],"small":0.68`. `cam` may be [distance, height, look height], for person plus phone [18.5,3.2,2.75].
+- New props: write them in `src/engine.js` (PROPS), then run `bash build_engine.sh`.

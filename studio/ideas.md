@@ -109,3 +109,5 @@
 - C c020 "Papa jail mein hain!" Level 3 of the family's own game, laddu chor, mummy does not let him out, game
 - B b026 "Papa ne padosi ki khidki tod di!" The ball is on the phone (basketball template), but papa threw the phone
 - B b027 "Mummy 60 ki speed se ja rahi hain!" Papa is happy, maayke?, cycle website (cycling template), then she really goes and there is no khaana
+
+- Y y014 MAGIC "Papa phone mein ghus gaye!" Golu's samosa comes out of a giant phone, papa's gulab jamun grows too big, he jumps into the phone to hide from mummy: "main to wallpaper hoon", she switches it off: "koi charger to laga do!" No product, only the tag
