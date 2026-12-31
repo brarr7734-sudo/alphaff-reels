@@ -1,0 +1,431 @@
+{
+ "title": "Phone mein ye Khatra kaun hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "night",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "phone"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "फ़ोन में ये ख़तरा कौन है?!",
+    "cap": "Phone mein ye|*KHATRA* kaun hai?! 😡",
+    "speed": 0.88
+   },
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9,
+   "pre": 0.05,
+   "lift": 0.3,
+   "label": "Raat ke 2 baje"
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वो? वो तो मेरे बॉस हैं!",
+    "cap": "Wo? Wo to mere|*BOSS* hain! 😰"
+   },
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "low",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? अभी फ़ोन लगाती हूँ!",
+    "cap": "Achha? *ABHI*|phone lagati hoon! 😏"
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "music": "panic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "नहीं! मत लगाओ! मत लगाओ!",
+    "cap": "*NAHI!* Mat lagao!|*MAT LAGAO!* 😱"
+   },
+   "fx": [
+    "whoosh",
+    [
+     "buzz",
+     0.5
+    ],
+    [
+     "buzz",
+     1.2
+    ],
+    [
+     "buzz",
+     1.8
+    ]
+   ],
+   "overlay": {
+    "type": "text",
+    "emoji": "📞",
+    "title": "*KHATRA*|calling...",
+    "sub": "Tring tring... tring tring...",
+    "bg": "linear-gradient(160deg,#B3123F,#0a1033 70%)",
+    "size": 84
+   }
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "music": "none",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये तो मेरा फ़ोन बज रहा है!",
+    "cap": "Ye to *MERA* phone|baj raha hai! 😳",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "buzz",
+     0.1
+    ],
+    [
+     "boom",
+     1.1
+    ]
+   ],
+   "shake": 1.1
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "love",
+     "act": "namaste"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ख़तरा मतलब... ख़ास तारा!",
+    "cap": "KHATRA matlab...|*KHA*as *TARA!* 🌟",
+    "speed": 0.88
+   },
+   "fx": [
+    [
+     "sparkle",
+     1.0
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "mid",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरा असली नाम, गूगल पर देखो!",
+    "cap": "Mera *ASLI* naam|*Google par* dekho! 😤",
+    "speed": 0.92
+   },
+   "fx": [
+    [
+     "ding",
+     0.1
+    ]
+   ],
+   "overlay": {
+    "type": "result",
+    "query": "sunita devi rampura",
+    "title": "Sunita Devi, Rampura",
+    "desc": "Achaar ki malkin. Khatra bilkul nahi.",
+    "at": 0.05
+   }
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "music": "beat",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "lines": [
+    {
+     "who": "promo",
+     "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपना पेज!",
+     "cap": "*alphaff.in* par|apna page!"
+    },
+    {
+     "who": "promo",
+     "text": "सिर्फ़ नौ सौ निन्यानवे रुपये में!",
+     "cap": "Sirf *₹999* mein! 🔍"
+    }
+   ],
+   "fx": [
+    "whoosh"
+   ],
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   }
+  },
+  {
+   "set": "night",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "papa",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "happy",
+     "then": {
+      "at": 0.6,
+      "mood": "scared"
+     }
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "और मैं? कबाड़ी?!",
+    "cap": "Aur main?|*KABADI?!* 😡",
+    "speed": 0.9
+   },
+   "fx": [
+    [
+     "thud",
+     0.1
+    ],
+    [
+     "boom",
+     0.8
+    ]
+   ],
+   "shake": 0.8
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam",
+     "shades": "drop"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "कबाड़ी मतलब, कमाल का बढ़िया आदमी!",
+    "cap": "KABADI matlab... *KA*maal|ka *BADI*ya aadmi! 😎",
+    "speed": 0.9
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "music": "tense",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      -1.12,
+      0
+     ],
+     "mood": "angry",
+     "act": "phone"
+    },
+    {
+     "who": "papa",
+     "at": [
+      1.15,
+      0
+     ],
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "और ये बड़ा ख़तरा कौन है?!",
+    "cap": "Aur ye *BADA*|*KHATRA* kaun hai?! 😡",
+    "speed": 0.9
+   },
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9,
+   "label": "Agle din",
+   "lift": 0.3
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "music": "comic",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वो... तुम्हारी मम्मी!",
+    "cap": "Wo... tumhari|*MUMMY!* 😰"
+   },
+   "fx": [
+    [
+     "scratch",
+     0.05
+    ],
+    [
+     "laugh",
+     1.3
+    ]
+   ],
+   "post": 0.8
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "music": "win",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपने असली नाम का पेज बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": ""
+   },
+   "fx": [],
+   "overlay": {
+    "type": "cta",
+    "title": "Khatra nahi,|*asli naam!*",
+    "pill": "alphaff.in",
+    "price": "Apna page · ₹999"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

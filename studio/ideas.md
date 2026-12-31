@@ -97,3 +97,5 @@
 - C c018 "Mera chashma kisne pehan rakha hai?!" Parchi mix, papa wears it and thinks he is the boss, app
 - B b024 "Papa ne suraj bujha diya!" The switch of a chappal website (sandal template), then the light really goes: bijli bill
 - B b025 "Raat ko torch lekar kise dhoondh rahe ho?!" Khazaana is an old car website (classic car template), the gulab jamun are gone
+- Y y012 "Phone mein ye Khatra kaun hai?!" Aunty calls the contact at 2 AM and her own phone rings, papa says it means "khaas tara", her page on Google shows her real name, he is saved as "Kabadi" (kamaal ka badiya aadmi), next day "Bada Khatra" is her mother
+- Y y013 "Daal ke dabbe mein paise kisne rakhe?!" It is mummy's bank with a website and a card (banking template), Golu and papa want a loan, papa pawns the TV remote, next day she finds money in the chawal: papa's own bank

@@ -16,3 +16,4 @@ The free page clips (`free-...`) are not templates and do not count, but change 
 - 2026-12-30: perfume-boutique (a043); ice-cream-world (a044); luxury-ring-collection (b022); headphone-showroom (b023)
 - 2026-12-31: denim-collection (y011, YouTube)
 - 2026-12-31: smartwatch-store (a048); music-studio (a052); sandal-showroom (b024); classic-car-museum (b025)
+- 2027-01-01: digital-banking-website (y013, YouTube)
