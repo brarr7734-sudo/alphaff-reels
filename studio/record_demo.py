@@ -37,6 +37,7 @@ T={
 'space-explorer':(3.6,[(.4,'tap','.go',0)]),
 'sunglasses-studio':(3.5,[(.2,'drag','.play-box',0,3.2)]),
 'denim-collection':(3.4,[(.5,'tap','.sw',1),(1.3,'tap','.sw',2),(2.1,'tap','.sw',3)],740),
+'haircare-store':(3.6,[(.4,'tap','.go',0),(1.5,'tap','.go',0),(2.5,'tap','.go',0)],820),
 }
 def rec(b,n,FF):
     secs,acts=T[n][:2]; vh=(T[n]+(640,))[2]; t0=time.time(); c=b.new_context(viewport={'width':round(vh*.5625),'height':vh},device_scale_factor=1280/vh,has_touch=True,is_mobile=True); pg=c.new_page(); pg.clock.install()

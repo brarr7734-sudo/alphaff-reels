@@ -24,25 +24,26 @@ export{canvasTex,mesh,sph};
 const blushTex=()=>canvasTex(64,64,(g)=>{const r=g.createRadialGradient(32,32,2,32,32,32);r.addColorStop(0,'rgba(235,80,70,.55)');r.addColorStop(1,'rgba(235,80,70,0)');g.fillStyle=r;g.fillRect(0,0,64,64)});
 const tieTex=(a,b)=>canvasTex(64,128,(g)=>{g.fillStyle=a;g.fillRect(0,0,64,128);g.strokeStyle=b;g.lineWidth=9;for(let i=-2;i<8;i++){g.beginPath();g.moveTo(-10,i*26);g.lineTo(74,i*26+40);g.stroke()}});
 
+const knit=(c,d)=>{const t=canvasTex(512,512,(g,w,h)=>{g.fillStyle=c;g.fillRect(0,0,w,h);g.strokeStyle=d;g.lineWidth=15;for(const y of[190,300]){g.beginPath();for(let i=0;i<=32;i++)g.lineTo(i*16,y+(i%2?24:-24));g.stroke()}g.fillStyle=d;g.fillRect(0,140,w,10);g.fillRect(0,340,w,10);g.globalAlpha=.10;g.fillStyle='#000';for(let x=0;x<w;x+=8)g.fillRect(x,0,3,h)});return t};
 export class Char{
   constructor(o){this.o=o={skin:'#C98A5E',hair:'#17110F',style:'quiff',iris:'#3a2012',fat:1,shirt:'#F4F6FB',pants:'#1E2C5E',tie:['#B3123F','#F2C14E'],girl:false,...o};
     const g=this.g=new T.Group(),skin=this.skin=mat(o.skin,.62),hair=this.hairM=mat(o.hair,.48);
     const body=this.body=new T.Group();g.add(body);
     // torso
     const pr=[[0,.98],[.5,1],[.585,1.12],[.57,1.3],[.6,1.6],[.64,1.9],[.6,2.1],[.44,2.24],[.25,2.33],[0,2.36]].map(([x,y])=>new T.Vector2(x*(1+(o.fat-1)*Math.exp(-(((y-1.5)/.45)**2))),y));
-    const lg=new T.LatheGeometry(new T.SplineCurve(pr).getPoints(40).map(p=>(p.x=Math.max(0,p.x),p)),40);lg.scale(1,1,.74);lg.computeVertexNormals();body.add(mesh(lg,mat(o.shirt,.82)));
+    const lg=new T.LatheGeometry(new T.SplineCurve(pr).getPoints(40).map(p=>(p.x=Math.max(0,p.x),p)),40);lg.scale(1,1,.74);lg.computeVertexNormals();body.add(mesh(lg,o.sweater?new T.MeshStandardMaterial({map:knit(o.shirt,o.sweater),roughness:.95}):mat(o.shirt,.82)));
     const f=o.fat;
     const pz=(y)=>.74*(y>2.1?.5:.62)*(1+(f-1)*Math.exp(-(((y-1.5)/.45)**2)));
     if(o.tie){const tg=new T.PlaneGeometry(.2,.92,4,16),p=tg.attributes.position;for(let i=0;i<p.count;i++){const v=(p.getY(i)+.46)/.92,y=1.32+v*.9;p.setXYZ(i,p.getX(i)*(v<.12?v/.12:L(1.05,.55,v)),y,(pz(y)+.05+(y<1.5?.03:0)+(y>2.12?-(y-2.12)*.5:0)))}tg.computeVertexNormals();body.add(mesh(tg,new T.MeshStandardMaterial({map:tieTex(...o.tie),roughness:.6,side:2})));body.add(mesh(sph,mat(o.tie[0],.6),[0,2.2,pz(2.09)+.03],[.1,.09,.07]))}
-    for(const s of[-1,1]){const cg=new T.BoxGeometry(.3,.17,.05,3,3,1);const c=mesh(cg,mat(o.shirt,.8),[s*.17,2.27,.3],1);c.rotation.set(-.55,s*.5,-s*.5);body.add(c)}
-    const belt=mesh(new T.TorusGeometry(.575*(1+(f-1)*.55),.055,10,40),mat('#2a1a14',.5),[0,1.14,0],[1,.74,1]);belt.rotation.x=Math.PI/2;belt.scale.set(1,.74,1.4);body.add(belt);
-    body.add(mesh(new T.BoxGeometry(.17,.12,.05),mat('#d8b04a',.3,{metalness:.6}),[0,1.14,.45*(1+(f-1)*.6)]));
+    if(!o.sweater)for(const s of[-1,1]){const cg=new T.BoxGeometry(.3,.17,.05,3,3,1);const c=mesh(cg,mat(o.shirt,.8),[s*.17,2.27,.3],1);c.rotation.set(-.55,s*.5,-s*.5);body.add(c)}
+    if(o.sweater){const hm=mesh(new T.TorusGeometry(.56*(1+(f-1)*.55),.1,12,40),mat(o.shirt,.95),[0,1.08,0]);hm.rotation.x=Math.PI/2;hm.scale.set(1,.76,1.2);const nk=mesh(new T.TorusGeometry(.27,.085,12,30),mat(o.shirt,.95),[0,2.31,0]);nk.rotation.x=Math.PI/2;nk.scale.set(1,.85,1.2);body.add(hm,nk)}const belt=mesh(new T.TorusGeometry(.575*(1+(f-1)*.55),.055,10,40),mat('#2a1a14',.5),[0,1.14,0],[1,.74,1]);belt.rotation.x=Math.PI/2;belt.scale.set(1,.74,1.4);if(!o.sweater)body.add(belt);
+    if(!o.sweater)body.add(mesh(new T.BoxGeometry(.17,.12,.05),mat('#d8b04a',.3,{metalness:.6}),[0,1.14,.45*(1+(f-1)*.6)]));
     body.add(mesh(new T.CylinderGeometry(.2,.24,.4,20),skin,[0,2.42,0]));
     // skirt or hips
     if(o.girl){const sk=new T.CylinderGeometry(.5,.82,.75,28,4,true),p=sk.attributes.position;for(let i=0;i<p.count;i++){const a=Math.atan2(p.getZ(i),p.getX(i)),k=1+.045*Math.sin(a*14);p.setX(i,p.getX(i)*k);p.setZ(i,p.getZ(i)*k*.85)}sk.computeVertexNormals();body.add(mesh(sk,mat(o.pants,.8,{side:2}),[0,.82,0]))}
     else body.add(mesh(sph,mat(o.pants,.8),[0,1.02,0],[.57*(1+(f-1)*.6),.26,.44*(1+(f-1)*.6)]));
     // limbs (rebuilt every frame)
-    this.limbs={};for(const s of['L','R']){this.limbs['sl'+s]=mesh(tube([V(0,0,0),V(0,.5,0),V(0,1,0)],u=>.1,10,12),mat(o.shirt,.82));this.limbs['ar'+s]=mesh(tube([V(0,0,0),V(0,.5,0),V(0,1,0)],u=>.1,16,12),skin);this.limbs['lg'+s]=mesh(tube([V(0,0,0),V(0,.5,0),V(0,1,0)],u=>.1,14,14),o.girl?skin:mat(o.pants,.8));this.limbs['sh'+s]=mesh(sph,mat('#15141b',.35),[0,0,0],[.2,.14,.32]);for(const k of['sl','ar'])body.add(this.limbs[k+s]);g.add(this.limbs['lg'+s],this.limbs['sh'+s]);this['h'+s]=this.hand(s==='L'?1:-1);body.add(this['h'+s])}
+    this.limbs={};for(const s of['L','R']){this.limbs['sl'+s]=mesh(tube([V(0,0,0),V(0,.5,0),V(0,1,0)],u=>.1,10,12),mat(o.shirt,.82));this.limbs['ar'+s]=mesh(tube([V(0,0,0),V(0,.5,0),V(0,1,0)],u=>.1,16,12),o.sweater?mat(o.shirt,.95):skin);this.limbs['lg'+s]=mesh(tube([V(0,0,0),V(0,.5,0),V(0,1,0)],u=>.1,14,14),o.girl?skin:mat(o.pants,.8));this.limbs['sh'+s]=mesh(sph,mat('#15141b',.35),[0,0,0],[.2,.14,.32]);for(const k of['sl','ar'])body.add(this.limbs[k+s]);g.add(this.limbs['lg'+s],this.limbs['sh'+s]);this['h'+s]=this.hand(s==='L'?1:-1);body.add(this['h'+s])}
     // head
     const nk=this.neck=new T.Group();nk.position.set(0,2.42,0);body.add(nk);const h=this.head=new T.Group();h.position.set(0,.95,.04);nk.add(h);
     h.add(mesh(headGeo(),skin));

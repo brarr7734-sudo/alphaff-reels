@@ -10,9 +10,9 @@ def quality(id): return dict(jpg=98,preset='slow',crf='15',audio='256k') if id.s
 VOICE={'narrator':({9:1},1.01,0),'promo':({2:1},1.01,0),'rahul':({5:.5,1:.5},1.01,1.5),'vicky':({8:.6,3:.4},1.01,1.2),'golu':({5:.7,4:.3},0.97,-.5),'bobby':({1:.6,8:.4},1.01,2.5),
  'simran':({4:1},1.01,1.5),'anu':({0:1},1.01,1.8),'aunty':({3:.6,0:.4},0.98,-1),'priya':({1:1},0.99,0),
  'uncle':({7:.6,5:.4},0.95,-.8),'papa':({8:1},0.95,-1),'harjeet':({5:1},0.97,-.5),'sir':({7:1},0.93,-.5),'boss':({6:1},0.95,0)}
-def tts(who,text,speed=1.0):
+def tts(who,text,speed=1.0,pitch=0):
     from tts import say,ENGINE,SR as VR
-    sp,s,semi=VOICE[who]; key=hashlib.md5(json.dumps([ENGINE,sorted(sp.items()),s,semi,text,speed]).encode()).hexdigest()[:16]; f=f'cache/{key}.wav'; os.makedirs('cache',exist_ok=True)
+    sp,s,semi=VOICE[who]; semi+=pitch; key=hashlib.md5(json.dumps([ENGINE,sorted(sp.items()),s,semi,text,speed]).encode()).hexdigest()[:16]; f=f'cache/{key}.wav'; os.makedirs('cache',exist_ok=True)
     if not os.path.exists(f):
         a,_=say(text,sp,s*speed); nz=np.where(np.abs(a)>.012)[0]; a=a[max(0,nz[0]-1100):nz[-1]+3100]; a=a/np.abs(a).max()*.9; sf.write(f+'.tmp.wav',a,VR)
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f+'.tmp.wav','-af',f'rubberband=pitch={2**(semi/12):.4f}:formant=shifted,aresample={SR}',f],check=True); os.remove(f+'.tmp.wav')
@@ -23,7 +23,7 @@ def plan(st):
         s['t0']=round(t,3); c=t+s.get('pre',.12 if i else .2)
         ls=s.get('lines') or ([s['line']] if s.get('line') else [])
         for l in ls:
-            f=tts(l['who'],l['text'],l.get('speed',1)); x,_=sf.read(f); n=SR//FPS; e=np.array([np.sqrt((x[k:k+n]**2).mean()) for k in range(0,len(x),n)]); e=e/np.percentile(e,95)
+            f=tts(l['who'],l['text'],l.get('speed',1),l.get('pitch',0)); x,_=sf.read(f); n=SR//FPS; e=np.array([np.sqrt((x[k:k+n]**2).mean()) for k in range(0,len(x),n)]); e=e/np.percentile(e,95)
             c+=l.get('gap',0); lines.append(dict(who=l['who'],cap=l.get('cap',''),t0=round(c,3),t1=round(c+len(x)/SR,3),env=[round(float(min(1.15,v)),2) for v in e],file=f,scene=i,fx=l.get('fx'))); c+=len(x)/SR+.1
         t=max(c+s.get('post',.1),s['t0']+s.get('min',1.2)); t=round(round(t*FPS)/FPS,4); s['t1']=t
         o=s.get('overlay') or {}

@@ -111,3 +111,4 @@
 - B b027 "Mummy 60 ki speed se ja rahi hain!" Papa is happy, maayke?, cycle website (cycling template), then she really goes and there is no khaana
 
 - Y y014 MAGIC "Papa phone mein ghus gaye!" Golu's samosa comes out of a giant phone, papa's gulab jamun grows too big, he jumps into the phone to hide from mummy: "main to wallpaper hoon", she switches it off: "koi charger to laga do!" No product, only the tag
+- Y y015 MAGIC "Papa chhote ho gaye!" Mummy washed his sweater in hot water, it shrinks and papa with it, a hair spray website makes him too tall (haircare template), the conductor wants two tickets, so the sweater is washed again: "Is bachche ki moochhein hain?!" "Apne papa par gaya hai, aadha ticket!"
