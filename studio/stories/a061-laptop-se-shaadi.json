@@ -1,0 +1,309 @@
+{
+ "title": "Shaadi laptop se karni hai",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "love"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "माँ! मुझे शादी लैपटॉप से करनी है!",
+    "cap": "MAA! Mujhe shaadi|*LAPTOP SE*<br>karni hai! 💻",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "लैपटॉप से?! लड़के कम हैं क्या?!",
+    "cap": "*LAPTOP SE?!*|Ladke kam<br>hain kya?! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "love",
+     "act": "chin"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "ये सुनता है! और जवाब भी देता है!",
+    "cap": "Ye *sunta* hai!|Aur *JAWAAB* bhi<br>deta hai! 😍",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "पूछा बैटरी कितनी है? बोला, बाईस घंटे!",
+    "cap": "Poochha: *battery?*|Bola: *22 GHANTE!* 🔋",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "laptop-showroom-play",
+    "head": "Priya ka *dulha* 😂"
+   },
+   "min": 3.7,
+   "fx": [
+    [
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "sad",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तेरे पापा तो खाना खाते ही सो जाते हैं!",
+    "cap": "Tere papa to|khaate hi *SO*<br>jaate hain! 😩",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "love"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "लैपटॉप शॉप की वेबसाइट! टेम्पलेट निन्यानवे का!",
+    "cap": "Laptop shop ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मुझसे पूछो! मैं भी जवाब देता हूँ!",
+    "cap": "*MUJHSE poochho!*|Main bhi jawaab<br>deta hoon! 😤",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अच्छा? नई साड़ी कब दिलाओगे?",
+    "cap": "Achha? *NAYI SAREE*|kab dilaoge? 🤨",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "लोडिंग... लोडिंग...",
+    "cap": "Loading...<br>*loading...* 😵",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "tick",
+     0
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     1.0
+    ]
+   ]
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "point"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "laugh"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "बेटी! एक लैपटॉप मेरे लिए भी!",
+    "cap": "Beti! *EK LAPTOP*|mere liye bhi! 💅",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

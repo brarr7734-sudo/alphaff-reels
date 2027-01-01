@@ -1,0 +1,301 @@
+{
+ "title": "Rahul part 12: mummy exam degi",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "pointup"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सर! मैं ही राहुल हूँ!",
+    "cap": "Sir! *MAIN HI<br>RAHUL HOON!*",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "label": "PART 12",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "राहुल?! पर आप तो आंटी हो!",
+    "cap": "Rahul?! Par aap|to *AUNTY* ho! 😱",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "scratch",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "happy",
+     "act": "hips"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "राहुल को बुखार है! पेपर मैं दूँगी!",
+    "cap": "Rahul ko *bukhaar* hai!|PAPER *main dungi!* 📝",
+    "speed": 1.07
+   },
+   "music": "panic"
+  },
+  {
+   "set": "school",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "smug",
+     "act": "showphone",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "vicky",
+    "text": "सर, गूगल देखो! राहुल तो लड़का है!",
+    "cap": "Sir, *Google* dekho!|Rahul to *LADKA* hai!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "overlay": {
+    "type": "result",
+    "query": "rahul rampura",
+    "title": "Rahul, Rampura",
+    "desc": "Class 8. Ladka hai. Mummy alag hain.",
+    "at": 0.05
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "vicky",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page<br>*₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.4
+  },
+  {
+   "set": "school",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "proud",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पेपर दो! सब्ज़ी का हिसाब रोज़ करती हूँ!",
+    "cap": "Paper do! *Sabzi*|ka hisaab roz<br>karti hoon! 🍅",
+    "speed": 1.07
+   },
+   "music": "filmy"
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "sir",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "sir",
+    "text": "सौ में से सौ?!",
+    "cap": "*100 mein se 100?!* 😳",
+    "speed": 1.07
+   },
+   "music": "none",
+   "label": "1 ghante baad",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "L",
+     "mood": "happy",
+     "act": "celebrate",
+     "enter": "left"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "proud",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "वाह मम्मी! अब रोज़ आप ही आना!",
+    "cap": "Waah mummy! Ab *ROZ*|aap hi aana! 🥳",
+    "speed": 1.07
+   },
+   "music": "win"
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "point"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ठीक है! मैं स्कूल, तू घर पर बर्तन!",
+    "cap": "Theek hai! Main *school,*|tu ghar par *BARTAN!*",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     1.3
+    ]
+   ],
+   "shake": 1.3
+  },
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "L",
+     "mood": "cry",
+     "act": "namaste"
+    },
+    {
+     "who": "sir",
+     "at": "R",
+     "mood": "laugh"
+    }
+   ],
+   "line": {
+    "who": "rahul",
+    "text": "नहीं! सर, मैं ही राहुल हूँ!",
+    "cap": "Nahi! Sir, *MAIN HI<br>RAHUL HOON!* 😭",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.0
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "rahul",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज बनवाओ। लिंक बायो में है। पार्ट तेरह चाहिए?",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

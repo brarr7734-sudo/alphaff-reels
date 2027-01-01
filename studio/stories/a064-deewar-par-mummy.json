@@ -1,0 +1,340 @@
+{
+ "title": "Deewar par mummy",
+ "tag": "alphaff.in",
+ "tune": 1,
+ "scenes": [
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मेरी नई दीवार पर ये किसने बनाया?!",
+    "cap": "Meri *NAYI DEEWAR* par|ye *KISNE<br>BANAYA?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी... ये आप हो!",
+    "cap": "Mummy...<br>*YE AAP HO!* 🥺",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.8
+    ]
+   ],
+   "shake": 0.8,
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मैं?! मेरे तीन दाँत हैं क्या?!",
+    "cap": "*MAIN?!* Mere|*3 DAANT* hain kya?!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "overlay": {
+    "type": "text",
+    "emoji": "🤪",
+    "title": "Meri *mummy*|by Bobby",
+    "sub": "3 daant, 2 choti, bahut pyaar",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)"
+   },
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "love",
+     "act": "celebrate",
+     "enter": "left"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "वाह! ये तो कला है! पचास हज़ार दूँगी!",
+    "cap": "Waah! Ye to KALA hai!|*₹50,000* dungi! 🎨",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    [
+     "sparkle",
+     0.6
+    ]
+   ],
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "ये मेरी गैलरी! टॉर्च मारो, फिर लाइट जलाओ!",
+    "cap": "Ye meri *gallery!*|Torch maaro,<br>phir *LIGHT!* 🔦",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "digital-art-gallery-play",
+    "head": "Bobby ki *gallery*"
+   },
+   "min": 3.6,
+   "fx": [
+    [
+     "ding",
+     2.5
+    ]
+   ],
+   "flash": 0.4,
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "गैलरी की वेबसाइट! टेम्पलेट निन्यानवे का!",
+    "cap": "Gallery ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "love",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "पचास हज़ार?! बेटा, दूसरी दीवार भी!",
+    "cap": "₹50,000?! Beta,|*DOOSRI*<br>*DEEWAR BHI!* 🤑",
+    "speed": 1.07
+   },
+   "music": "win",
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "room",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "happy",
+     "act": "point"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "बस, अब दीवार निकाल दो! घर ले जानी है!",
+    "cap": "Bas, ab *DEEWAR*|*NIKAAL DO!*|Ghar le jaani hai!",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.9
+    ]
+   ],
+   "shake": 0.9,
+   "setOpts": {
+    "poster": "(o_O)",
+    "poster2": "MUMMY"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "shock",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "hips"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "घर की दीवार कहाँ गई?!",
+     "cap": "Ghar ki *DEEWAR*|*KAHAN gayi?!* 😱",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "बिक गई! हवा अच्छी आती है!",
+     "cap": "*BIK GAYI!*|Hawa achhi<br>aati hai! 😎",
+     "speed": 1.07,
+     "gap": 0.12
+    }
+   ],
+   "music": "comic",
+   "label": "Agle din",
+   "fx": [
+    [
+     "laugh",
+     3.0
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "RAMPURA"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

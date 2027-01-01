@@ -1,0 +1,407 @@
+{
+ "title": "Dulhan shaadi se bhaag rahi hai",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "scared",
+     "act": "celebrate",
+     "id": "dulhan",
+     "look": {
+      "shirt": "#c8102e",
+      "pants": "#a00d28"
+     }
+    },
+    {
+     "who": "harjeet",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "जल्दी चलो! मैं शादी से भाग रही हूँ!",
+    "cap": "Jaldi chalo! Main|*SHAADI SE BHAAG*<br>rahi hoon! 👰",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "भाग रही हो?! दूल्हा मुझे पकड़ेगा जी!",
+    "cap": "BHAAG rahi ho?!|*Dulha MUJHE*<br>pakdega ji! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "scared",
+     "act": "shrug"
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "smug",
+     "act": "showphone",
+     "id": "dulhan",
+     "look": {
+      "shirt": "#c8102e",
+      "pants": "#a00d28"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "harjeet",
+     "text": "मेरा पता किसने दिया?!",
+     "cap": "Mera pata<br>*kisne diya?!*",
+     "speed": 1.07
+    },
+    {
+     "who": "priya",
+     "text": "आपकी वेबसाइट ने!",
+     "cap": "Aapki *WEBSITE* ne!",
+     "speed": 1.07,
+     "gap": 0.08
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     1.6
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "हाँ जी! मैंने बस अपना नाम लिखा था!",
+    "cap": "Haan ji! Bas apna|*naam likha* tha!",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "free-car-type",
+    "head": "alphaff.in*/free*"
+   },
+   "min": 2.5,
+   "flash": 0.4,
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अल्फ़ा एफ़ एफ़ डॉट इन पर अपनी वेबसाइट फ्री में देखो!",
+    "cap": "*alphaff.in* par apni|website *free dekho!*",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "clip",
+    "clip": "free-car-site",
+    "head": "Dukaan ke *naam* ke saath!"
+   },
+   "min": 3,
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "scared",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "अब बताओ! भागकर जाना कहाँ है?",
+    "cap": "Ab batao! Bhaag kar|*JAANA*<br>*KAHAN hai?* 😰",
+    "speed": 1.07
+   },
+   "music": "none",
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "love",
+     "act": "belly",
+     "id": "dulhan",
+     "look": {
+      "shirt": "#c8102e",
+      "pants": "#a00d28"
+     }
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "मोमो खाने! सुबह से भूखी हूँ!",
+    "cap": "*MOMO KHAANE!*|Subah se<br>bhookhi hoon! 🥟",
+    "speed": 1.07
+   },
+   "music": "win",
+   "fx": [
+    "scratch",
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "boss",
+     "at": "L",
+     "mood": "happy",
+     "act": "pointup",
+     "id": "dulha",
+     "look": {
+      "shirt": "#f3e3bd",
+      "pants": "#e9d6a6"
+     }
+    },
+    {
+     "who": "priya",
+     "at": "R",
+     "mood": "shock",
+     "id": "dulhan",
+     "look": {
+      "shirt": "#c8102e",
+      "pants": "#a00d28"
+     }
+    }
+   ],
+   "line": {
+    "who": "boss",
+    "text": "भैया, एक प्लेट! बारात को मत बताना!",
+    "cap": "Bhaiya, ek plate!|*BARAAT ko mat<br>batana!* 🤫",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "label": "Momo ki dukaan",
+   "setOpts": {
+    "sign": "MOMOS CORNER"
+   }
+  },
+  {
+   "set": "shop",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "shock",
+     "act": "point",
+     "id": "dulhan",
+     "look": {
+      "shirt": "#c8102e",
+      "pants": "#a00d28"
+     }
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "shock",
+     "id": "dulha",
+     "look": {
+      "shirt": "#f3e3bd",
+      "pants": "#e9d6a6"
+     }
+    }
+   ],
+   "lines": [
+    {
+     "who": "priya",
+     "text": "आप?! मेरा दूल्हा यहाँ?!",
+     "cap": "*AAP?!*|Mera *DULHA*<br>yahan?! 😳",
+     "speed": 1.07
+    },
+    {
+     "who": "boss",
+     "text": "तुम भी भाग आई?!",
+     "cap": "*Tum bhi*<br>bhaag aayi?!",
+     "speed": 1.07,
+     "gap": 0.1
+    }
+   ],
+   "music": "none",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "MOMOS CORNER"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "laugh"
+    },
+    {
+     "who": "priya",
+     "at": "L",
+     "mood": "scared",
+     "act": "celebrate",
+     "id": "dulhan",
+     "look": {
+      "shirt": "#c8102e",
+      "pants": "#a00d28"
+     }
+    },
+    {
+     "who": "boss",
+     "at": "R",
+     "mood": "scared",
+     "act": "celebrate",
+     "id": "dulha",
+     "look": {
+      "shirt": "#f3e3bd",
+      "pants": "#e9d6a6"
+     }
+    }
+   ],
+   "line": {
+    "who": "priya",
+    "text": "जल्दी चलो! शादी छूट जाएगी!",
+    "cap": "Jaldi chalo! *SHAADI*<br>chhoot jayegi! 😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "SINGH MOTORS"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "priya",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

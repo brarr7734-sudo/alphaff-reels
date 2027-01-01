@@ -1,0 +1,293 @@
+{
+ "title": "Bachche baahar, joote andar",
+ "tag": "alphaff.in",
+ "tune": 5,
+ "scenes": [
+  {
+   "set": "school",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "L",
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "बहन जी! बच्चे को बाहर क्यों छोड़ दिया?!",
+    "cap": "Behen ji! *BACHCHE KO*|*BAAHAR* kyun<br>chhod diya?! 😱",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "setOpts": {
+    "board": "Bachche BAAHAR",
+    "board2": "Joote ANDAR",
+    "board3": "- Harjeet Tuition"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "school",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "बोर्ड पर लिखा है! बच्चे बाहर, जूते अंदर!",
+    "cap": "BOARD par likha hai!|*Bachche baahar,*<br>joote andar! 👟",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "overlay": {
+    "type": "text",
+    "emoji": "🪧",
+    "title": "*Bachche* baahar,|*joote* andar",
+    "sub": "Ulta chhap gaya",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   },
+   "fx": [
+    "scratch"
+   ],
+   "setOpts": {
+    "board": "Bachche BAAHAR",
+    "board2": "Joote ANDAR",
+    "board3": "- Harjeet Tuition"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "golu",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "happy",
+     "act": "celebrate"
+    },
+    {
+     "who": "simran",
+     "at": "L",
+     "mood": "laugh"
+    },
+    {
+     "who": "rahul",
+     "at": "R",
+     "mood": "happy",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "बोर्ड सही है! हमें बाहर ही रहने दो!",
+    "cap": "Board *SAHI* hai!|Hamein *baahar hi*<br>rehne do! 🥳",
+    "speed": 1.07
+   },
+   "music": "win",
+   "setOpts": {
+    "sign": "HARJEET TUITION"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "वेबसाइट बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर काम बताओ।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "emoji": "📚",
+    "title": "Website par|*sahi likho*",
+    "sub": "alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)",
+    "head": "1. Apna *kaam* batao"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle",
+    "head": "2. *Price* tay karo"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "सात दिन में वेबसाइट तैयार!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "emoji": "🚀",
+    "title": "*Bachche* andar,|joote baahar!",
+    "sub": "Ab sab seedha",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)",
+    "head": "3. *7 din* mein ready"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": [
+      0,
+      -0.5
+     ],
+     "mood": "scared"
+    },
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "shock",
+     "act": "point"
+    },
+    {
+     "who": "bobby",
+     "at": "R",
+     "mood": "happy",
+     "act": "wave"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "जूते तो मेरे हैं, पर ये बच्चा किसका है?!",
+    "cap": "Joote to *MERE* hain,|par ye *BACHCHA*<br>*KISKA hai?!* 😳",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "label": "Chhutti ke time",
+   "fx": [
+    [
+     "pop",
+     0.1
+    ]
+   ],
+   "setOpts": {
+    "board": "Bachche ANDAR",
+    "board2": "Joote BAAHAR",
+    "board3": "- Harjeet Tuition"
+   }
+  },
+  {
+   "set": "school",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "harjeet",
+     "at": "C",
+     "mood": "happy",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "harjeet",
+    "text": "जूते देखकर ही तो दिया था जी!",
+    "cap": "*JOOTE DEKH KAR*|hi to diya tha ji! 😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.2
+    ]
+   ],
+   "setOpts": {
+    "board": "Bachche ANDAR",
+    "board2": "Joote BAAHAR",
+    "board3": "- Harjeet Tuition"
+   },
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी दुकान का नाम लिखो, वेबसाइट फ्री में देखो। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni website|*free mein dekho*",
+    "price": "Link in bio 👇",
+    "pill": "alphaff.in/free"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

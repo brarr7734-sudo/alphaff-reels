@@ -1,0 +1,309 @@
+{
+ "title": "Plate par kutte ka naam",
+ "tag": "alphaff.in",
+ "tune": 4,
+ "scenes": [
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "प्लेट पर कुत्ते का नाम है, मेरा नहीं?!",
+    "cap": "Plate par *KUTTE*<br>ka naam hai,|*MERA NAHI?!* 😡",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "label": "PAPA · BOBBY · TOMMY 🐶",
+   "setOpts": {
+    "sign": "PAPA + BOBBY + TOMMY"
+   },
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "जगह कम थी! और टॉमी छोटा नाम है!",
+    "cap": "*Jagah kam* thi!|Tommy chhota<br>naam hai! 😰",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "setOpts": {
+    "sign": "PAPA + BOBBY + TOMMY"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "तो बीस साल से खाना टॉमी बनाता है?!",
+    "cap": "To 20 saal se *khaana*|*TOMMY*<br>*banata hai?!* 😤",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ],
+   "shake": 0.1,
+   "setOpts": {
+    "sign": "PAPA + BOBBY + TOMMY"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "pointup",
+     "enter": "pop"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "crossed"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी, प्लेट छोड़ो! गूगल पर नाम डालो!",
+    "cap": "Mummy, plate chhodo!|*GOOGLE par*<br>naam daalo!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ],
+   "setOpts": {
+    "sign": "PAPA + BOBBY + TOMMY"
+   }
+  },
+  {
+   "set": "street",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना पेज, नौ सौ निन्यानवे में! अल्फ़ा एफ़ एफ़ डॉट इन।",
+    "cap": "Apna page<br>*₹999* mein!|*alphaff.in*",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "setOpts": {
+    "sign": "PAPA + BOBBY + TOMMY"
+   },
+   "overlay": {
+    "type": "site",
+    "page": "name"
+   },
+   "flash": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "proud",
+     "act": "hips",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "सुनीता शर्मा! घर की मालकिन!",
+    "cap": "*SUNITA SHARMA!*|Ghar ki *maalkin!* 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "Kuch hafte baad",
+   "overlay": {
+    "type": "result",
+    "query": "sunita sharma rampura",
+    "title": "Sunita Sharma, Rampura",
+    "desc": "Ghar ki maalkin. Kutta: Tommy.",
+    "at": 0.05
+   },
+   "fx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "sad",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "वाह! और मेरा नाम कहाँ है?",
+    "cap": "Waah! Aur *MERA*|naam kahan hai? 🥺",
+    "speed": 1.07
+   },
+   "music": "sad"
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "नीचे देखो! कुत्ते के बाद!",
+    "cap": "Neeche dekho!|*KUTTE KE BAAD!* 😏",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "overlay": {
+    "type": "result",
+    "query": "sunita sharma rampura",
+    "title": "Sunita Sharma, Rampura",
+    "desc": "Kutta: Tommy. Pati: ek hai.",
+    "at": 0.05
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "L",
+     "mood": "cry",
+     "act": "handshead"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "smug",
+     "act": "crossed"
+    }
+   ],
+   "lines": [
+    {
+     "who": "papa",
+     "text": "प्लेट से भी मेरा नाम गया?!",
+     "cap": "Plate se bhi|*MERA naam gaya?!* 😭",
+     "speed": 1.07
+    },
+    {
+     "who": "aunty",
+     "text": "जगह कम थी!",
+     "cap": "*Jagah kam thi!* 💅",
+     "speed": 1.07,
+     "gap": 0.12
+    }
+   ],
+   "music": "none",
+   "label": "SUNITA · TOMMY 🐶",
+   "fx": [
+    "scratch",
+    [
+     "laugh",
+     2.3
+    ]
+   ],
+   "post": 0.45,
+   "setOpts": {
+    "sign": "SUNITA + TOMMY"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना नाम गूगल पर डालो। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna naam|*Google par*",
+    "price": "₹999 · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "title": "Papa hotel mein rehne chale gaye",
+ "tag": "alphaff.in",
+ "tune": 6,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "shock",
+     "act": "celebrate"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! पापा होटल में रहने चले गए!",
+    "cap": "MUMMY! Papa *HOTEL*|*mein rehne*<br>chale gaye! 🏨",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "होटल?! मुझे छोड़कर?!",
+    "cap": "HOTEL?!|*Mujhe*<br>*CHHOD KAR?!* 😭",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "tease",
+     "act": "shrug"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "पापा बोले, होटल में नींद अच्छी आती है!",
+    "cap": "Papa bole, hotel mein|*NEEND* achhi<br>aati hai! 😴",
+    "speed": 1.07
+   },
+   "music": "comic"
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "लैंप जलाओ! आहा... होटल जैसा कमरा!",
+    "cap": "Lamp jalao! Aaha...|*hotel jaisa kamra!* ✨",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "overlay": {
+    "type": "clip",
+    "clip": "luxury-bedroom-design-play",
+    "head": "Papa ka *hotel* 😂"
+   },
+   "min": 3.4,
+   "fx": [
+    [
+     "ding",
+     0.9
+    ]
+   ],
+   "flash": 0.4
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "point"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "phone"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "ये तो फ़ोन है! और बिस्तर मेरा है!",
+    "cap": "Ye to *PHONE* hai!|Aur *bistar*<br>*MERA* hai! 😡",
+    "speed": 1.07
+   },
+   "music": "none",
+   "fx": [
+    "scratch",
+    [
+     "boom",
+     0.3
+    ]
+   ],
+   "shake": 0.2
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "showphone"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बेडरूम शॉप की वेबसाइट! टेम्पलेट निन्यानवे का!",
+    "cap": "Bedroom shop ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "होटल है? तो ये लो बिल!",
+    "cap": "Hotel hai? To ye lo<br>*BILL!* 🧾",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "overlay": {
+    "type": "text",
+    "emoji": "🧾",
+    "title": "Hotel bill:|*₹5,000*",
+    "sub": "Chai ₹200 · Roti ₹800<br>Kharrate ₹4,000",
+    "bg": "linear-gradient(160deg,#b3123f,#0a1033 70%)"
+   },
+   "min": 2.6,
+   "fx": [
+    [
+     "thud",
+     0.3
+    ]
+   ]
+  },
+  {
+   "set": "night",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "खर्राटों के चार हज़ार?!",
+    "cap": "*KHARRATON KE*|*₹4,000?!* 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ]
+   ],
+   "shake": 0.1
+  },
+  {
+   "set": "night",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "point",
+     "shades": true
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "cry"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "और चेक आउट, सुबह पाँच बजे!",
+    "cap": "Aur *CHECK OUT*<br>subah 5 baje! 😎",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.4
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "टेम्पलेट सिर्फ़ निन्यानवे रुपये, प्लस जीएसटी। लिंक बायो में!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

@@ -112,3 +112,13 @@
 
 - Y y014 MAGIC "Papa phone mein ghus gaye!" Golu's samosa comes out of a giant phone, papa's gulab jamun grows too big, he jumps into the phone to hide from mummy: "main to wallpaper hoon", she switches it off: "koi charger to laga do!" No product, only the tag
 - Y y015 MAGIC "Papa chhote ho gaye!" Mummy washed his sweater in hot water, it shrinks and papa with it, a hair spray website makes him too tall (haircare template), the conductor wants two tickets, so the sweater is washed again: "Is bachche ki moochhein hain?!" "Apne papa par gaya hai, aadha ticket!"
+- A a059 "Papa ne aapki roti ko 1 star diya!" The family's own food app (app), menu is only lauki, his account is closed, then she gives the pati 1 star
+- A a060 Rahul part 12: "Main hi Rahul hoon!" says mummy, she takes his exam, his Google page says ladka hai, she gets 100, so she goes to school and he washes the dishes
+- A a061 "Maa! Mujhe shaadi laptop se karni hai!" It listens and answers (laptop template), papa wants to answer too: nayi saree kab? "loading...", mummy wants a laptop as well
+- A a062 "Plate par kutte ka naam hai, mera nahi?!" Jagah kam thi, her own Google page names Tommy first and pati second, next day papa is off the plate: jagah kam thi
+- A a063 "Main shaadi se bhaag rahi hoon!" The bride found Singh Motors by its website (free page), she only wants momos, the dulha is there too, "shaadi chhoot jayegi!"
+- A a064 "Nayi deewar par ye kisne banaya?!" "Mummy, ye aap ho", a visitor pays 50,000 (art gallery template) and takes the whole wall
+- C c021 Board says "bachche baahar, joote andar", the children like it, website, then the wrong child goes with the right joote
+- C c022 "Papa ne aapko villain bana diya!" Mummy se bacho, the family's own game, she wins, then the real level: homework
+- B b028 "Papa hotel mein rehne chale gaye!" It is a bedroom website (bedroom template), mummy makes the bill, kharrate 4,000, check out 5 AM
+- B b029 "Main papa ko button se chala raha hoon!" Gaming website (gaming template), papa was acting for 20 rupees, mummy's button: bartan

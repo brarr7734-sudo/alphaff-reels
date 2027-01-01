@@ -1,0 +1,302 @@
+{
+ "title": "Papa button se chalte hain",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "happy",
+     "act": "phone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "मम्मी! मैं पापा को बटन से चला रहा हूँ!",
+    "cap": "MUMMY! Main papa ko|*BUTTON SE* chala<br>raha hoon! 🎮",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "scared",
+     "act": "celebrate"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "बचाओ! मेरे हाथ अपने आप उठ रहे हैं!",
+    "cap": "Bachao! Mere HAATH|*APNE AAP*<br>uth rahe hain! 😱",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "buzz",
+     0
+    ],
+    [
+     "buzz",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "shock",
+     "act": "handshead"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अरे! कौन सा बटन है?! दिखाओ!",
+    "cap": "Arey! *KAUN SA*<br>*BUTTON* hai?! 😨",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "ये देखो! हरा, लाल, बैंगनी! दबाओ!",
+    "cap": "Ye dekho! Hara, laal,|baingani! *DABAO!* 🔥",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "clip",
+    "clip": "gaming-universe-play",
+    "head": "Papa ka *remote* 😂"
+   },
+   "min": 3.5,
+   "fx": [
+    [
+     "ding",
+     0.3
+    ],
+    [
+     "ding",
+     1.3
+    ],
+    [
+     "ding",
+     2.3
+    ]
+   ],
+   "flash": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "L",
+     "mood": "smug",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "bobby",
+    "text": "गेमिंग शॉप की वेबसाइट! टेम्पलेट निन्यानवे का!",
+    "cap": "Gaming shop ki website!|Template *₹99* + GST!",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "tease",
+     "act": "pointcam"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "मैं तो एक्टिंग कर रहा था! बीस रुपये में!",
+    "cap": "Main to *ACTING* kar|raha tha!<br>*₹20 mein!* 🤫",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    "scratch"
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "phone"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अब मेरा बटन! जाओ, बर्तन धोओ!",
+    "cap": "Ab *MERA button!*|Jao, *BARTAN dho!* 😏",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "buzz",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "papa",
+     "at": "C",
+     "mood": "smug",
+     "act": "shrug"
+    }
+   ],
+   "line": {
+    "who": "papa",
+    "text": "ये वाला बटन तो ख़राब है!",
+    "cap": "Ye wala button to|*KHARAB hai!* 😌",
+    "speed": 1.07
+   },
+   "music": "none"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "angry",
+     "act": "hips"
+    },
+    {
+     "who": "papa",
+     "at": "R",
+     "mood": "scared",
+     "act": "celebrate"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "तो आज खाना भी ख़राब है!",
+     "cap": "To aaj *KHAANA* bhi<br>kharab hai!",
+     "speed": 1.07
+    },
+    {
+     "who": "papa",
+     "text": "चल गया! बटन चल गया!",
+     "cap": "Chal gaya!|*BUTTON*<br>*CHAL GAYA!* 😭",
+     "speed": 1.07,
+     "gap": 0.08
+    }
+   ],
+   "music": "comic",
+   "fx": [
+    [
+     "boom",
+     0.2
+    ],
+    [
+     "laugh",
+     3.0
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "bobby",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "आप क्या बेचते हो? टेम्पलेट का लिंक बायो में है!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "100+ website|*templates*",
+    "price": "₹99 + GST · Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

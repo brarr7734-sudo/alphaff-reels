@@ -1,0 +1,272 @@
+{
+ "title": "Mummy game ki villain",
+ "tag": "alphaff.in",
+ "tune": 2,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "shock",
+     "act": "celebrate"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "मम्मी! पापा ने आपको विलेन बना दिया!",
+    "cap": "MUMMY! Papa ne aapko|*VILLAIN bana diya!* 😈",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "विलेन?! मैंने क्या किया?!",
+    "cap": "*VILLAIN?!*|Maine kya kiya?! 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "laugh",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "गेम में! मम्मी आती है, सब भागते हैं!",
+    "cap": "*GAME* mein!|Mummy aati hai,<br>*sab bhaagte hain!* 😂",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "ये हमारा अपना गेम है! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "emoji": "🏃",
+    "title": "Mummy se|*bacho!*",
+    "sub": "Idea: alphaff.in par bhejo",
+    "bg": "linear-gradient(160deg,#b3123f,#0a1033 70%)",
+    "head": "1. *Idea* bhejo"
+   },
+   "flash": 0.6
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "व्हाट्सएप पर कीमत तय करो।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "emoji": "💬",
+    "title": "WhatsApp|par baat",
+    "sub": "Kaam shuru hone se pehle",
+    "head": "2. *Price* tay karo"
+   }
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "फिर आपके गेम पर काम शुरू!",
+    "cap": "",
+    "speed": 1.07
+   },
+   "overlay": {
+    "type": "text",
+    "emoji": "🎮",
+    "title": "Aapka game,|*aapka villain*",
+    "sub": "Mummy, boss ya padosi",
+    "bg": "linear-gradient(160deg,#7d2bb0,#0a1033 70%)",
+    "head": "3. Kaam *shuru!*"
+   }
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "phone",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "मैं जीत गई! सब के सब आउट!",
+    "cap": "*MAIN JEET GAYI!*|Sab ke sab OUT! 😎",
+    "speed": 1.07
+   },
+   "music": "win",
+   "label": "2 ghante baad",
+   "fx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "crowd",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "angry",
+     "act": "pointcam"
+    },
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "scared"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "aunty",
+     "text": "अब असली लेवल! होमवर्क दिखाओ!",
+     "cap": "Ab *ASLI level!*|*HOMEWORK dikhao!* 📚",
+     "speed": 1.07
+    },
+    {
+     "who": "golu",
+     "text": "पापा, भागो!",
+     "cap": "*PAPA, BHAAGO!* 😱",
+     "speed": 1.07,
+     "gap": 0.08
+    }
+   ],
+   "music": "panic",
+   "fx": [
+    [
+     "boom",
+     0.1
+    ],
+    [
+     "laugh",
+     2.9
+    ]
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपना गेम बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apna *game*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}

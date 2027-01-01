@@ -1,0 +1,281 @@
+{
+ "title": "Papa ne roti ko 1 star diya",
+ "tag": "alphaff.in",
+ "tune": 3,
+ "scenes": [
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "shock",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "पापा ने आपकी रोटी को एक स्टार दिया!",
+    "cap": "Papa ne aapki|ROTI ko<br>*1 STAR diya!* ⭐",
+    "speed": 1.07
+   },
+   "music": "tense",
+   "fx": [
+    "boom"
+   ],
+   "shake": 0.1,
+   "pre": 0.05
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "angry",
+     "act": "fist"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "एक स्टार?! बीस साल की मेहनत को?!",
+    "cap": "*1 STAR?!*|20 saal ki<br>mehnat ko?! 😡",
+    "speed": 1.07
+   },
+   "music": "panic",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "mid",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "smug",
+     "act": "phone",
+     "enter": "pop"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "नमक कम था! और डिलीवरी लेट थी!",
+    "cap": "*Namak* kam tha!|Aur delivery<br>*LATE* thi! 😤",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "pop",
+     0
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "L",
+     "mood": "proud",
+     "act": "showphone"
+    },
+    {
+     "who": "aunty",
+     "at": "R",
+     "mood": "angry",
+     "act": "hips"
+    }
+   ],
+   "line": {
+    "who": "golu",
+    "text": "ये हमारी अपनी ऐप है! घर का खाना, घर की रेटिंग!",
+    "cap": "Ye hamari<br>*apni APP* hai!|Ghar ka khaana,<br>ghar ki rating!",
+    "speed": 1.07
+   },
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "studio",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ! अल्फ़ा एफ़ एफ़ डॉट इन पर आइडिया भेजो।",
+    "cap": "Apni *app*<br>banwao!|*alphaff.in* par bhejo",
+    "speed": 1.07
+   },
+   "music": "beat",
+   "overlay": {
+    "type": "text",
+    "emoji": "🫓",
+    "title": "Ghar ki|*apni app*",
+    "sub": "Menu, order, rating",
+    "bg": "linear-gradient(160deg,#c2410c,#0a1033 70%)"
+   },
+   "flash": 0.4
+  },
+  {
+   "set": "home",
+   "cam": "wide",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "shock"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "आज का मेन्यू... सिर्फ़ लौकी?!",
+    "cap": "Aaj ka menu...|*SIRF LAUKI?!* 😨",
+    "speed": 1.07
+   },
+   "music": "none",
+   "label": "Raat ko",
+   "overlay": {
+    "type": "text",
+    "emoji": "🥒",
+    "title": "Aaj ka menu:|*LAUKI*",
+    "sub": "Kal bhi. Parson bhi.",
+    "bg": "linear-gradient(160deg,#0a7d5a,#0a1033 70%)"
+   },
+   "fx": [
+    [
+     "boom",
+     0.9
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "low",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "C",
+     "mood": "smug",
+     "act": "crossed",
+     "shades": true
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "खाना बंद! आपका अकाउंट भी बंद!",
+    "cap": "Khaana band!|Aapka *ACCOUNT*<br>*bhi BAND!* 😎",
+    "speed": 1.07
+   },
+   "music": "filmy",
+   "fx": [
+    [
+     "thud",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "home",
+   "cam": "close",
+   "chars": [
+    {
+     "who": "uncle",
+     "at": "C",
+     "mood": "cry",
+     "act": "namaste"
+    }
+   ],
+   "line": {
+    "who": "uncle",
+    "text": "पाँच स्टार! दस स्टार! सौ स्टार!",
+    "cap": "*5* star! *10* star!|*100 STAR!* 😭",
+    "speed": 1.07
+   },
+   "music": "sad"
+  },
+  {
+   "set": "home",
+   "cam": "two",
+   "chars": [
+    {
+     "who": "aunty",
+     "at": "L",
+     "mood": "smug",
+     "act": "phone"
+    },
+    {
+     "who": "uncle",
+     "at": "R",
+     "mood": "scared"
+    }
+   ],
+   "line": {
+    "who": "aunty",
+    "text": "अब मैं रेटिंग दूँगी! पति, एक स्टार!",
+    "cap": "Ab *main* rating dungi!|PATI: *1 STAR!* ⭐",
+    "speed": 1.07
+   },
+   "music": "comic",
+   "fx": [
+    [
+     "laugh",
+     1.6
+    ]
+   ],
+   "words": [
+    "HA",
+    "HA"
+   ],
+   "post": 0.45
+  },
+  {
+   "set": "studio",
+   "cam": "title",
+   "chars": [
+    {
+     "who": "golu",
+     "at": "C",
+     "mood": "happy",
+     "act": "pointdown"
+    }
+   ],
+   "line": {
+    "who": "promo",
+    "text": "अपनी ऐप बनवाओ। लिंक बायो में है।",
+    "cap": "",
+    "speed": 1.07
+   },
+   "music": "win",
+   "overlay": {
+    "type": "cta",
+    "title": "Apni *app*|banwao",
+    "price": "Order: Link in bio 👇"
+   },
+   "post": 0.7,
+   "flash": 0.7
+  }
+ ]
+}
